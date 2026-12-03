@@ -184,7 +184,7 @@ latest_result <- function(races) {
 }
 
 #' Context notes for one block: a new district map, an open seat, Iowa's 35%
-#' convention rule. Notes are plain facts; link targets come from `page_href`.
+#' convention rule, a hand-written race_note. Notes are plain facts; link targets come from `page_href`.
 #' @param block_races The block's rows of legislator_races()
 #' @param races All of the person's races (for their earlier wins)
 #' @param results The race table (for the seat's previous holder)
@@ -233,6 +233,11 @@ block_notes <- function(block_races, races, results, page_href = \(id) NULL) {
       "No candidate in the %s primary won 35%% of the vote, so a party convention chose the nominee.",
       party))))
   }
+
+  # Hand-written notes (legislative_results_notes.csv), e.g. where these
+  # totals differ from the canvass
+  hand <- if ("race_note" %in% names(main)) unique(na.omit(main$race_note)) else character()
+  for (text in hand) notes <- c(notes, list(list(text = text)))
   notes
 }
 
@@ -247,6 +252,9 @@ election_digest <- function(people_id, results) {
     # moving the fields above; appended only when set, so other pages' digests
     # stay as they were
     mutate(row = if_else(races$write_in, paste0(row, "\twrite-in"), row)) |>
+    # Likewise a hand-written race note
+    mutate(row = if (!"race_note" %in% names(races)) row
+                 else if_else(is.na(races$race_note), row, paste0(row, "\t", races$race_note))) |>
     pull(row)
   rlang::hash(sort(rows))
 }

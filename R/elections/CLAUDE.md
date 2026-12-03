@@ -24,7 +24,9 @@ legislative_results/                    House and Senate results for legislator 
                                         also reads the hand-entered specials (legislative_results_special.csv,
                                         county rows; sources in data/elections/raw/special_results/sources.csv)
                                         and hand fixes (legislative_results_corrections.csv: misspellings,
-                                        unmarked write-ins)
+                                        unmarked write-ins); legislative_results_notes.csv adds a public
+                                        race_note per race (shown on the Elections tab; e.g. where totals
+                                        differ from the canvass)
   03_match_legislators.R                candidates ↔ LegiScan people_id → data/general/candidate_legislators.csv;
                                         adds people_id, incumbent, open_seat to legislative_results.rds
 legislator_history.R                    a legislator's races from the race table (legislator_races(), tenure_text(),

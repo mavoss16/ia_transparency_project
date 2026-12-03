@@ -9,6 +9,9 @@
 #           fixes per race and candidate: correct_name for a misspelling the
 #           spelling merge can't catch, write_in = TRUE for a write-in the
 #           results don't mark; with a note)
+#         data/elections/processed/legislative_results_notes.csv (a public note
+#           per race, shown on the Elections tab: where the totals here differ
+#           from the canvass, and why; `source` is for maintainers)
 # Output: data/elections/processed/legislative_results.rds, one row per
 #   year × type × chamber × district × party (primaries) × candidate
 #   (a second special for the same seat in one year would need election_date
@@ -19,7 +22,8 @@
 #     candidate ("Write-in" sums every write-in), party, party_source,
 #     votes, race_votes (all candidates and write-ins), pct (of race_votes),
 #     rank, winner, unopposed, no_candidate, convention, margin, margin_pct,
-#     write_in, counties, race_counties, source_url
+#     write_in, counties, race_counties, source_url, race_note (NA unless the
+#     notes file has one; repeated on each of the race's rows)
 #
 # write_in: a named candidate who was a write-in, not on the ballot. A ballot
 # candidate is printed in every county of the district, so a name that
@@ -70,6 +74,7 @@ library(lubridate)
 INPUT    <- here("data/elections/processed/legislative_results_precinct.rds")
 SPECIALS <- here("data/elections/processed/legislative_results_special.csv")
 CORRECTIONS <- here("data/elections/processed/legislative_results_corrections.csv")
+RACE_NOTES  <- here("data/elections/processed/legislative_results_notes.csv")
 OUTPUT   <- here("data/elections/processed/legislative_results.rds")
 
 PRIMARY_THRESHOLD <- 0.35  # Iowa Code 43.65: below this, a convention nominates
@@ -153,6 +158,12 @@ read_corrections <- function(path = CORRECTIONS) {
   readr::read_csv(path, col_types = readr::cols(year = "i", district = "i", write_in = "l", .default = "c"))
 }
 
+# Public notes, one row per race (primary_party empty for generals)
+read_race_notes <- function(path = RACE_NOTES) {
+  readr::read_csv(path, col_types = readr::cols(year = "i", district = "i", .default = "c")) |>
+    select(year, type, chamber, district, primary_party, race_note = note)
+}
+
 # Write-in tallies under the files' own labels: "Write-in" in any case, and in
 # some 2018 and 2020 primaries "Scattering" (Story), "Blank" / "(Blank)" and
 # "No Name"
@@ -161,7 +172,7 @@ WRITE_IN_LABEL <- regex("^\\(?(write[- ]?in|scattering|blank|no name)\\)?$", ign
 WRITE_IN_MARK <- regex("\\s*\\((w|write[- ]?in)\\)$", ignore_case = TRUE)
 
 build_race_table <- function(precinct = readRDS(INPUT), specials = read_specials(),
-                             corrections = read_corrections()) {
+                             corrections = read_corrections(), race_notes = read_race_notes()) {
   race_cols <- c("year", "type", "chamber", "district", "primary_party")
   races <- bind_rows(precinct, specials) |>
     mutate(
@@ -271,10 +282,12 @@ build_race_table <- function(precinct = readRDS(INPUT), specials = read_specials
       source_url    = coalesce(special_url, source_url),
       district_map  = district_map(year)
     ) |>
+    left_join(race_notes, by = c("year", "type", "chamber", "district", "primary_party"),
+              relationship = "many-to-one") |>
     select(year, type, election_date, district_map, chamber, district, primary_party,
            candidate, party, party_source, votes, race_votes, pct, rank,
            winner, unopposed, no_candidate, convention, margin, margin_pct,
-           write_in, counties, race_counties, source_url) |>
+           write_in, counties, race_counties, source_url, race_note) |>
     arrange(year, type, chamber, district, primary_party, rank)
 
   saveRDS(races, OUTPUT)
