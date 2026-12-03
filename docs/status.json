@@ -1,5 +1,5 @@
 {
-  "last_render": "2026-12-02T02:26:14Z",
+  "last_render": "2026-12-03T00:16:19Z",
   "session": "ga91",
   "bills": {
     "rendered": 0,
@@ -7,7 +7,7 @@
     "failed_items": []
   },
   "legislators": {
-    "rendered": 0,
+    "rendered": 97,
     "failed": 0,
     "failed_items": []
   },
