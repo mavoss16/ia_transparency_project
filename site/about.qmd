@@ -1,53 +1,64 @@
 ---
 title: "About"
+description: "What the Iowa Transparency Project is, where its data comes from, how often it updates, and how to report a correction."
 format:
   html:
-    echo: false
-    message: false
-    warning: false
     toc: true
 ---
 
-```{r}
-source(here::here("R/legislature/session.R"))
-ga <- CURRENT_GA
-last_updated <- file.mtime(ga_csv("bills", ga))
-last_updated_str <- format(last_updated, "%B %d, %Y at %I:%M %p %Z")
-```
+The Iowa Transparency Project makes public information about Iowa politics easier to find and read, and shows how it connects: which bills a legislator sponsored and how they voted, which organizations lobbied on a bill and what happened to it, and how each legislator's elections went.
 
-## What This Site Is
+It is an independent, nonpartisan project. It is not affiliated with the Iowa Legislature, the Secretary of State, any party, campaign or advocacy group, and it takes no position on any bill or candidate.
 
-This site tracks legislation in the **Iowa `r ga_label(ga)` (`r ga_years(ga)`)**, covering the Iowa House and Senate. It provides browsable pages for individual bills and legislators, including vote records, bill histories, sponsor information, and legislator voting summaries.
+## What's here
 
-The site is built as a static website using [Quarto](https://quarto.org/) and R, and is hosted on GitHub Pages.
+- **[Legislation](legislation/index.qmd)**: every bill and resolution in the current General Assembly, with its status, history, sponsors, roll call votes and lobbying declarations.
+- **[Legislators](legislators/index.qmd)**: a page for each member of the House and Senate, with their committees, sponsored bills, voting record, the members they vote with most, and their election results.
+- **[Lobbying](lobbying/index.qmd)**: the organizations that declared a position on bills, which bills they declared on, and how those bills fared.
+- **[Weekly activity](activity/index.qmd)**: what moved in the Legislature each week of the session.
 
-## Data Sources
+Earlier General Assemblies (starting with the 90th, 2023–2024) are kept as archives, reachable from the session switcher on each section's index.
 
-All legislative data is sourced from **[LegiScan](https://legiscan.com/)**, a nonpartisan legislative tracking service that aggregates data from state legislatures across the United States. LegiScan provides:
+## Where the data comes from
 
-- **Bill metadata** — bill numbers, titles, subjects, and current status
-- **Bill history** — a record of actions taken on each bill (introductions, committee referrals, floor votes, etc.)
-- **Roll call votes** — individual legislator votes on floor amendments and final passage
-- **Legislator profiles** — party affiliation, district, and contact information
-- **Sponsor relationships** — which legislators sponsored or co-sponsored each bill
+All of it is public record. This site collects, combines and presents it; it does not create any of it.
 
-LegiScan data is accessed via their [API](https://legiscan.com/legiscan). Raw data is stored locally and processed into summaries before the site is rendered.
+| Data | Source |
+|---|---|
+| Bills, bill history, sponsors, roll call votes, legislators, committees | [LegiScan](https://legiscan.com/IA), a nonpartisan service that compiles data from state legislatures, through its API |
+| Lobbyist declarations, and related or renumbered bills | The [Iowa Legislature](https://www.legis.iowa.gov/)'s website |
+| Election results for legislative races | The [Iowa Secretary of State](https://sos.iowa.gov/)'s certified results and the state's [election night reporting site](https://electionresults.iowa.gov/) |
 
-## How Often Data Is Updated
+The official record is the Legislature's and the Secretary of State's. If anything here disagrees with them, they are right; please [tell us](#corrections-and-contact).
 
-The data pipeline runs automatically **every day at midnight CT** via a scheduled GitHub Actions workflow. Each run:
+## How often it updates
 
-1. Fetches updated data from the LegiScan API
-2. Processes votes and legislator statistics
-3. Re-renders any bill or legislator pages that have changed
-4. Publishes the updated site to GitHub Pages
+- **Bills, votes and legislators** update once a day during the session. The automated run usually finishes in the morning but can be several hours later, so the newest actions may take up to a day to appear. Each section shows when it was last updated.
+- **Lobbying declarations** update once a week.
+- **Election results** are added once the results are certified, not on election night.
 
-**Data was last fetched on `r last_updated_str`.**
+Between sessions there is little new to fetch, so pages change rarely.
 
-## Attribution
+## How to read the measures
 
-- Legislative data: [LegiScan](https://legiscan.com/) ([terms of use](https://legiscan.com/terms))
-- Site framework: [Quarto](https://quarto.org/)
-- Hosting: [GitHub Pages](https://pages.github.com/)
+Some figures on the site are worked out from the source data rather than copied from it. The rules are the same for every bill, legislator and organization.
 
-This site is an independent project and is not affiliated with the Iowa Legislature or any government agency. Legislative information should be verified against official sources at [legis.iowa.gov](https://www.legis.iowa.gov/).
+- **Bill status** is the furthest stage a bill has reached (introduced, passed subcommittee, passed committee, passed one chamber, passed both chambers, then signed or vetoed), read from its official history.
+- **Renumbered bills** are counted once. When a committee replaces a bill with a new one under a new number, the site treats the versions as one group, under the final number.
+- **Voting similarity** between two legislators is the share of floor votes on which they voted the same way, out of the votes both cast. Absences don't count, and a pair needs at least 20 shared votes to get a score.
+- **Lobbying positions** (For, Against, Undecided) are the ones organizations filed with the Legislature. An organization that declared more than once on the same bill group is counted at its latest declaration. Outcome rates are shown next to the rate for all bills, because a high pass rate means little on its own.
+
+None of these measures says whether a bill, vote or position is good or bad.
+
+## Corrections and contact
+
+If something is wrong, out of date or confusing, email **[contact@iowatransparencyproject.org](mailto:contact@iowatransparencyproject.org)**. Please include the page address and what you think it should say.
+
+The code that builds this site is public on [GitHub](https://github.com/mavoss16/ia_transparency_project).
+
+## Credits
+
+- Legislative data: [LegiScan](https://legiscan.com/), used under its [terms of use](https://legiscan.com/terms).
+- Lobbying declarations: the [Iowa Legislature](https://www.legis.iowa.gov/).
+- Election results: the [Iowa Secretary of State](https://sos.iowa.gov/).
+- Built with [R](https://www.r-project.org/) and [Quarto](https://quarto.org/); hosted on [GitHub Pages](https://pages.github.com/).

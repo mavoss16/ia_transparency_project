@@ -35,14 +35,20 @@ website:
       #   text: Elections
       # - href: campaign_finance/index.qmd
       #   text: Campaign Finance
-      # - href: about.qmd
-      #   text: About
+    # Pages rendered before a navbar change keep the old navbar until they
+    # re-render; R/patch_rendered_pages.R adds the About link to them.
+    right:
+      - href: about.qmd
+        text: About
   search: true
 
 format:
   html:
     theme: [cosmo, custom.scss]
     css: styles.css
+    # Cloudflare Web Analytics (cookieless). Pages rendered before this was
+    # added get it from patch_analytics() in R/patch_rendered_pages.R.
+    include-in-header: _analytics.html
     # Index pages read better full-width with no right TOC rail (redesign);
     # the detail templates opt back in with toc: true in their own front matter.
     toc: false

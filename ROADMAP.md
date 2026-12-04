@@ -29,8 +29,8 @@ Phase 1 of the [multi-session plan](notes/legislature/2026-10-24_multi-session-p
 - [ ] Home: tally dash `#b5b2a8` fails contrast (`site/index.qmd`); gloss LegiScan jargon in activity rows; funnel restructure (deferred by choice).
 - [ ] Legislators index: Senate is the default tab; consider House.
 - [ ] The Undecided lobbying swatch `#cfccc2` (`IA_PALETTE$lobby_undecided`) is below 3:1 on the background.
-- [ ] **Decide** analytics: the live site has none. Wire `google-analytics.html` (repo root) into `_quarto.yml` or delete it. A cookieless option (Cloudflare Web Analytics; DNS is already there) suits the neutral-reference brand better than Google.
-- [ ] Trust surface: `site/about.qmd` is not in the navbar and is out of date (says all data is LegiScan's and updates run at midnight; no lobbying or elections sources). Rewrite it, add it to the navbar, add a methodology page for the derived measures (bill status rules, bill groups, legislator similarity, lobbying positions and outcome rates), and give readers a contact or corrections route.
+- [ ] Methodology page for the derived measures (bill status rules, bill groups, legislator similarity, lobbying positions and outcome rates, lobby heat). The About page has a short version under "How to read the measures"; link the full page from there.
+- [ ] Before sharing with testers: decide what to ask them (finding their own legislators, whether the derived measures make sense without explanation, which connection matters most) and how to collect answers.
 - [ ] Stale-data alert: scheduled runs start hours late and a frozen session commits nothing by design, so a missing commit doesn't signal a failure. Alert when the data-through date is older than expected while a session is live.
 - [ ] Write `DESIGN.md` once the visual direction is settled.
 - [ ] Feature idea: "enter your town → your two legislators" (highest-leverage feature for newcomers; scope with `/impeccable shape`).

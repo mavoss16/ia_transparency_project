@@ -62,6 +62,7 @@ Not committed: `data/campaign_finance/{source,processed}/` and the `.duckdb`, `d
 - Raw source files strictly separate from processed data. Processed formats: legislature `.rds`; campaign finance Parquet + DuckDB; elections `.rds` for combined shapefiles.
 - Pipeline scripts numbered by stage (`01_`, `02_`, …) within `R/{domain}/`; one-off downloaders in `R/{domain}/download/` without numbers. When a script's first-line comment or usage example names its own file, update it on a rename.
 - Each domain gets its own `R/{domain}/render.R`, called from `R/render_all.R`. Original monorepo plan: `notes/project/2026-03-06_migration-plan.md`.
+- Each rendered page carries its own navbar and `<head>`, so a change to either in `site/_quarto.yml` reaches existing pages only when they re-render (frozen sessions never do). Add a matching patch to `R/patch_rendered_pages.R` and run it on `docs/`. `about.qmd` and `status.qmd` render only in a full project render; render them by hand after editing (`quarto render about.qmd` from `site/`, then `finish_site_output()`).
 - Every entry point that renders pages ends with `finish_site_output()` (`R/site_index.R`), because Quarto's own `sitemap.xml` and `search.json` hold only the latest batch. A new page type needs a case in `site_page_kind()` for a useful search result.
 - Prefix test/scratch scripts with `_` (e.g. `_test_download_5.R`).
 - Archive deprecated code in an `archive/` subdirectory rather than deleting it.

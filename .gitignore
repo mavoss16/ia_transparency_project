@@ -13,6 +13,8 @@ renv/staging/
 
 # Quarto local render artifacts under site/ (docs/ is the published GH Pages output and IS tracked)
 site/**/*.html
+# ...except header includes, which renders need (see _quarto.yml)
+!site/_analytics.html
 site/**/*_files/
 site/.quarto/
 /.quarto/
