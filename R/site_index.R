@@ -100,11 +100,13 @@ build_search_records <- function(pages) {
     mutate(
       ga = general_assembly_label(path),
       title = str_remove(page_title, SITE_TITLE_SUFFIX),
-      section = if_else(kind == "bill", str_glue("{str_to_title(eyebrow)} ({str_remove_all(title, ' ')})"), ""),
+      # The number from the path: titles also name the session ("HF 2150 · 90th General Assembly")
+      section = if_else(kind == "bill", str_glue("{str_to_title(eyebrow)} ({str_remove(basename(path), '[.]html$')})"), ""),
       text = case_when(
-        kind == "bill" ~ join_parts(pill, ga, heading),
+        kind == "bill" ~ join_parts(pill, heading),  # the title names the session
         kind == "legislator" ~ join_parts(str_to_title(pill), str_remove(profile_meta, " · Iowa$")),
-        kind %in% c("committee", "organization") ~ join_parts(str_to_sentence(eyebrow), ga),
+        kind == "committee" ~ str_to_sentence(eyebrow),  # the title names the session
+        kind == "organization" ~ join_parts(str_to_sentence(eyebrow), ga),
         kind == "week" ~ "Weekly legislative activity",
         .default = coalesce(first_paragraph, "")
       ),

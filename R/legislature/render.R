@@ -304,7 +304,11 @@ legislator_data_digests <- function(ga = CURRENT_GA) {
     keyed_rows(records, "people_id", "r"),
     keyed_rows(read_votes("legislator_stats"), "people_id", "t"),
     if (!is.null(similarity)) keyed_rows(similarity, "people_id_a", "m"),
-    keyed_rows(turnover, "people_id", "o")
+    keyed_rows(turnover, "people_id", "o"),
+    # Career pages of members whose latest session is this one show a "no
+    # longer in the Legislature" notice once it's no longer current; only
+    # those digests carry CURRENT_GA, so the switch re-renders just them
+    if (ga < CURRENT_GA) keyed_rows(members |> transmute(people_id, current_ga = CURRENT_GA), "people_id", "c")
   )
   shared <- c(
     keyed_rows(members |> select(people_id, name, party, district, role), "people_id", "p")$row,
@@ -576,6 +580,31 @@ render_legislator_archives <- function(force = FALSE, sessions = legislator_sess
   }
 
   invisible(list(success = success_count, failed = length(failed_items), failed_items = failed_items))
+}
+
+#' Stand-in for the current session's archived Legislation index
+#'
+#' Bill pages link their breadcrumb to their own session's index,
+#' `legislation/ga{N}.html`, so the link stays right after the session is
+#' frozen and never re-renders. An earlier session's index is rendered there
+#' by render_session_archives(); the current session's lives at index.html
+#' until the switch, so ga{CURRENT}.html redirects to it. The switch renders
+#' the real page over the stub; a real page is never overwritten here.
+#' @param ga The current General Assembly
+write_session_index_stub <- function(ga = CURRENT_GA) {
+  path <- file.path(OUTPUT_DIR, "legislation", paste0(ga_slug(ga), ".html"))
+  if (file.exists(path) && !any(grepl('http-equiv="refresh"', readLines(path, n = 6, warn = FALSE), fixed = TRUE))) {
+    return(invisible(NULL))
+  }
+  dir.create(dirname(path), recursive = TRUE, showWarnings = FALSE)
+  writeLines(c(
+    "<!doctype html>",
+    "<html lang=\"en\"><head><meta charset=\"utf-8\">",
+    "<title>Legislation</title><link rel=\"canonical\" href=\"index.html\">",
+    "<meta http-equiv=\"refresh\" content=\"0; url=index.html\">",
+    "</head><body><p>The current session's legislation is at <a href=\"index.html\">index.html</a>.</p></body></html>"
+  ), path)
+  invisible(path)
 }
 
 #' Redirect stubs for legislators whose page filename changed between
@@ -862,6 +891,7 @@ render_all_organizations <- function(slugs = NULL, force = FALSE, deadline = Inf
 #'   Bills not reached stay out of the manifest, so the next run picks them up.
 render_all_bills <- function(limit = NULL, force = FALSE, deadline = Inf, ga = CURRENT_GA) {
   ensure_dirs(ga)
+  write_session_index_stub()
   manifest <- load_manifest()
 
   # Most recently active first: when the time budget stops a run partway

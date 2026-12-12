@@ -12,6 +12,7 @@
 #   patch_rendered_pages()        # all patches; then commit docs/
 
 library(here)
+source(here("R/legislature/session.R"))  # ga_label(), ga_years(), ga_slug()
 library(purrr)
 library(readr)
 library(stringr)
@@ -57,6 +58,32 @@ add_analytics <- function(html, snippet) {
   str_replace(html, fixed("</head>"), paste0(snippet, "\n</head>"))
 }
 
+#' Name the session on a bill or committee page rendered before 2026-12-12,
+#' as the templates now do: in the <title>, in a bill's breadcrumb (linking
+#' its own session's Legislation index) and first in a committee's meta row.
+#' Bill numbers and committee names repeat across sessions, and frozen pages
+#' never re-render.
+#' @param html The page
+#' @param ga Its General Assembly (from the ga{N}/ folder)
+add_session_label <- function(html, ga) {
+  label <- ga_label(ga)
+  if (!str_detect(html, fixed(paste0(" · ", label, " – ")))) {
+    html <- str_replace(html, "<title>([^<]*?) – Iowa Transparency Project</title>",
+                        paste0("<title>\\1 · ", label, " – Iowa Transparency Project</title>"))
+  }
+  crumb <- '<p><a href="../index.html">Legislation</a> / '
+  if (str_detect(html, paste0(str_replace_all(crumb, "([.()])", "\\\\\\1"), "[A-Z]"))) {
+    html <- str_replace(html, fixed(crumb),
+                        paste0(crumb, '<a href="../', ga_slug(ga), '.html">', label, "</a> / "))
+  }
+  session_item <- paste0("<span>", label, " (", ga_years(ga), ")</span>")
+  if (str_detect(html, '<span class="ia-bill-eyebrow">[A-Z]+ COMMITTEE</span>') &&
+      !str_detect(html, fixed(session_item))) {
+    html <- str_replace(html, '(<div class="ia-bill-meta">)(\\r?\\n)', paste0("\\1\\2", session_item, "\\2"))
+  }
+  html
+}
+
 patch_pages <- function(paths, patch) {
   changed <- 0L
   for (p in paths) {
@@ -87,10 +114,21 @@ patch_analytics <- function(paths = rendered_pages(), include = ANALYTICS_INCLUD
   invisible(n)
 }
 
+patch_session_labels <- function(paths = rendered_pages()) {
+  session_pages <- str_subset(paths, "/(legislation|committees)/ga\\d+/[^/]+\\.html$")
+  gas <- as.integer(str_match(session_pages, "/ga(\\d+)/")[, 2])
+  n <- sum(map2_int(split(session_pages, gas), as.integer(names(split(session_pages, gas))),
+                    \(p, g) patch_pages(p, \(html) add_session_label(html, g))))
+  message("Session named on ", n, " of ", length(session_pages), " bill and committee pages")
+  invisible(n)
+}
+
 patch_rendered_pages <- function(docs_dir = here("docs")) {
   paths <- rendered_pages(docs_dir)
   patch_about_link(paths)
   patch_analytics(paths)
-  # Patching doesn't change any page's text, so search.json needs no rebuild.
+  patch_session_labels(paths)
+  # The session labels change page titles: rebuild search.json and the
+  # sitemap with finish_site_output() (R/site_index.R) afterwards.
   invisible(NULL)
 }

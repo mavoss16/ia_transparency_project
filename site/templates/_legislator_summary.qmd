@@ -5,20 +5,21 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 
 :::: {.g-col-7}
 ```{r}
+n_fmt <- \(x) format(x, big.mark = ",")  # the 90th GA had 1,200+ floor votes
 div(class = "ia-stats-2col",
   ui_stat_grid(
-    ui_stat_card("Bills Sponsored", total_sponsored,
-                 sprintf("%d sole · %d co-sponsored", n_sole, n_co)),
+    ui_stat_card("Bills Sponsored", n_fmt(total_sponsored),
+                 sprintf("%s sole · %s co-sponsored", n_fmt(n_sole), n_fmt(n_co))),
     ui_stat_card("Party Alignment",
                  if (has_stats) sprintf("%.1f%%", 100 * leg_stats$with_party_pct) else "—",
-                 if (has_stats) sprintf("%d with party · %d against",
-                                        leg_stats$votes_with_party, leg_stats$votes_against_party)
+                 if (has_stats) sprintf("%s with party · %s against",
+                                        n_fmt(leg_stats$votes_with_party), n_fmt(leg_stats$votes_against_party))
                  else "No floor votes recorded"),
     ui_stat_card("Participation",
                  if (has_stats) sprintf("%.1f%%", 100 * leg_stats$participation_rate) else "—",
                  "Of eligible floor votes"),
-    ui_stat_card("Votes Cast", n_votes_cast,
-                 sprintf("Of %d floor votes this session", n_floor_votes))
+    ui_stat_card("Votes Cast", n_fmt(n_votes_cast),
+                 sprintf("Of %s floor votes this session", n_fmt(n_floor_votes)))
   )
 )
 ```

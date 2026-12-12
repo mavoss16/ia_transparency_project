@@ -1,5 +1,5 @@
 ---
-pagetitle: "`r source(here::here('R/legislature/session.R')); p <- jsonlite::read_json(file.path(ga_paths(resolve_ga(params$ga))$people_json, paste0(params$people_id, '.json')))$person; n <- stringr::str_replace_all(p$name, ' And ', ' and '); paste(if (p$role == 'Sen') 'Senate' else 'House', n, if (!grepl('Committee$', n)) 'Committee')`"
+pagetitle: "`r source(here::here('R/legislature/session.R')); p <- jsonlite::read_json(file.path(ga_paths(resolve_ga(params$ga))$people_json, paste0(params$people_id, '.json')))$person; n <- stringr::str_replace_all(p$name, ' And ', ' and '); paste(if (p$role == 'Sen') 'Senate' else 'House', n, if (!grepl('Committee$', n)) 'Committee', '·', ga_label(resolve_ga(params$ga)))`"
 format:
   html:
     echo: false
@@ -66,6 +66,8 @@ div(class = "ia-card",
   ),
   h1(class = "ia-bill-title", display_name),
   div(class = "ia-bill-meta",
+    # Committees exist per session and their names repeat across sessions
+    span(paste0(ga_label(ga), " (", ga_years(ga), ")")),
     span(plural(nrow(referred_bills), "bill"), " referred"),
     span(plural(nrow(sponsored_bills), "bill"), " sponsored"),
     span(plural(nrow(committee_votes), "committee vote"))

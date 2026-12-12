@@ -39,6 +39,15 @@ past_sessions <- legislator_sessions() |>
   arrange(desc(ga))
 career_filename <- get_legislator_filename(params$people_id, people_full)
 
+# A member whose latest session is an earlier one has left the Legislature;
+# without this the page reads as a sitting member's. The digest
+# (legislator_data_digests()) re-renders these pages when CURRENT_GA moves on.
+left_legislature <- ga < CURRENT_GA
+left_notice <- if (left_legislature) {
+  sprintf("No longer in the Legislature. Last served in the %s (%s); the record below is from that session.",
+          ga_label(ga), ga_years(ga))
+}
+
 district_extra <- tagList(ui_latest_result(races), elections_tab_script())
 ```
 
@@ -50,9 +59,10 @@ district_extra <- tagList(ui_latest_result(races), elections_tab_script())
 ui_profile_header(
   name       = legislator$name,
   party      = legislator$party,
-  role_label = role_label,
+  role_label = if (left_legislature) paste("Former", role_label) else role_label,
   district   = legislator$district,
-  notice     = succession_notice,
+  notice     = if (!is.null(c(succession_notice, left_notice)))
+                 paste(c(succession_notice, left_notice), collapse = "<br>"),
   links      = links_div,
   tenure     = tenure_text(races, legislator$name, chamber_name(legislator$role), "line")
 )

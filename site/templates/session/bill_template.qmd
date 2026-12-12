@@ -1,5 +1,5 @@
 ---
-pagetitle: "`r sub('([A-Za-z]+)', '\\1 ', params$bill_num)`"
+pagetitle: "`r source(here::here('R/legislature/session.R')); paste(sub('([A-Za-z]+)', '\\1 ', params$bill_num), '·', ga_label(resolve_ga(params$ga)))`"
 format:
   html:
     echo: false
@@ -193,7 +193,7 @@ if (nrow(bill_group_info) > 0 && bill_group_info$group_size > 1) {
 
 
 ::: {.ia-breadcrumb}
-[Legislation](../index.html) / `r sub('([A-Za-z]+)', '\\1 ', params$bill_num)`
+[Legislation](../index.html) / [`r ga_label(ga)`](../`r ga_slug(ga)`.html) / `r sub('([A-Za-z]+)', '\\1 ', params$bill_num)`
 :::
 
 ```{r}

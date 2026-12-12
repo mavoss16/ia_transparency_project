@@ -25,6 +25,7 @@ library(stringr)
 library(here)
 
 source(here("R/legislature/session.R"))
+source(here("R/legislature/utils.R"))  # get_legislator_filename()
 
 MIN_SHARED_VOTES  <- 20   # minimum shared votes to report a similarity score
 TOP_N_OVERALL     <- 5    # most similar legislators to keep per person
@@ -156,17 +157,6 @@ compute_legislator_similarity <- function(
     filter(people_id %in% leg_ids) |>
     select(people_id, party)
 
-  # Helper: generate URL-safe legislator filename for linking
-  make_filename <- function(pid, ppl) {
-    person <- ppl[ppl$people_id == pid, ]
-    if (nrow(person) == 0) return(as.character(pid))
-    prefix <- if (person$role[1] == "Sen") "sen" else "rep"
-    first  <- str_replace_all(tolower(person$name[1]), "[^a-z0-9]+", "-")
-    # Split on last hyphen segment for last name
-    parts  <- str_split(first, "-")[[1]]
-    paste0(prefix, "-", first, "-", pid)
-  }
-
   top_n_rows <- map_dfr(leg_ids, function(pid) {
     pid_chr <- as.character(pid)
     scores  <- sim_mat[pid_chr, ]
@@ -223,9 +213,14 @@ compute_legislator_similarity <- function(
   })
 
   # Join display info for both legislators in each pair
+  people_full <- read_csv(people_path, show_col_types = FALSE)  # first/last names for filenames
   leg_info <- people |>
     filter(people_id %in% leg_ids) |>
-    mutate(filename = map_chr(people_id, make_filename, ppl = pick(everything())))
+    # The same filename the pages are written under (first_name + last_name).
+    # A copy here built it from `name` until 2026-12-12, so links to members
+    # whose display name differs ("Jeff" for Jeffrey Reichman) 404ed.
+    mutate(filename = map_chr(people_id, get_legislator_filename,
+                              people_df = people_full))
 
   top_n_final <- top_n_rows |>
     left_join(
