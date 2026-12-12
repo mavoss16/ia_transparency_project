@@ -2,7 +2,8 @@
 #
 # Orchestrator for the Iowa Legislature data pipeline.
 # Runs all steps in order: download → process votes → bill relationships →
-# weekly activity → render site
+# weekly activity → validate → render site. Validation is a gate: if it
+# fails, render is skipped and the daily workflow commits nothing.
 #
 # Usage (interactive):
 #   source("R/legislature/run_pipeline.R")
@@ -11,7 +12,7 @@
 #   run_pipeline(stop_on_error = TRUE)      # halt on first failure
 #
 # Usage (scheduled / command line):
-#   Rscript R/run_pipeline.R
+#   Rscript R/legislature/run_pipeline.R
 #   # Exit code 0 = all steps succeeded, 1 = at least one step failed
 
 library(here)
@@ -119,6 +120,16 @@ PIPELINE_STEPS <- list(
     run = function() {
       source(here("R/legislature/06_weekly_activity.R"), local = TRUE)
       build_bill_actions()
+    }
+  ),
+  # The gate: a failed check stops the pipeline here, whatever stop_on_error
+  # says, so bad data is neither rendered nor (in CI) committed
+  validate = list(
+    name = "Validate pipeline outputs",
+    gate = TRUE,
+    run = function() {
+      source(here("R/legislature/validate.R"), local = TRUE)
+      validate_legislature_data()
     }
   ),
   render = list(
@@ -231,7 +242,7 @@ save_run_summary <- function(results, run_id, pipeline_start) {
 #'
 #' @param steps Character vector of step names to run. Default runs all steps in order:
 #'   "download", "generate_csvs", "process_votes", "legislator_similarity",
-#'   "bill_relationships", "weekly_activity", "render".
+#'   "bill_relationships", "weekly_activity", "validate", "render".
 #'   Use a subset to run only specific steps.
 #' @param stop_on_error If TRUE, stop the pipeline on the first failure.
 #'   If FALSE (default), continue to the next step and report failures at the end.
@@ -323,6 +334,11 @@ run_pipeline <- function(
     } else {
       message(sprintf("*** [%s] %s FAILED (%.1f min): %s ***\n",
                       format(step_end, "%H:%M:%S"), step$name, result$duration, result$error))
+      if (isTRUE(step$gate)) {
+        message("Stopping pipeline: validation failed, so nothing is rendered.")
+        results[[step_key]] <- result
+        break
+      }
       if (stop_on_error) {
         message("Stopping pipeline (stop_on_error = TRUE).")
         results[[step_key]] <- result
@@ -368,7 +384,7 @@ run_pipeline <- function(
 }
 
 # =============================================================================
-# Run when called from command line: Rscript R/run_pipeline.R
+# Run when called from command line: Rscript R/legislature/run_pipeline.R
 # =============================================================================
 
 if (sys.nframe() == 0) {

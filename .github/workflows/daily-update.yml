@@ -33,6 +33,11 @@ jobs:
         # here for 2 hours on 2026-11-11; fail fast instead.
         timeout-minutes: 20
 
+      # The status rules and pill pairs carry editorial weight; if a test
+      # fails, nothing runs (tests/testthat/)
+      - name: Run tests
+        run: Rscript -e 'testthat::test_dir("tests/testthat", reporter = "summary", stop_on_failure = TRUE)'
+
       - name: Run pipeline
         env:
           LEGISCAN_API_KEY: ${{ secrets.LEGISCAN_API_KEY }}
@@ -58,6 +63,13 @@ jobs:
       - name: Commit and push updates
         if: always()  # keep partial render progress even if a later step failed
         run: |
+          # The validation gate (R/legislature/validate.R) leaves this file when
+          # a check failed: commit nothing, so bad data never reaches main
+          if [ -f logs/legislature/VALIDATION_FAILED ]; then
+            echo "::error::Validation failed; not committing. Failed checks:"
+            cat logs/legislature/VALIDATION_FAILED
+            exit 1
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add docs/ data/ legiscan/ render_manifest.csv

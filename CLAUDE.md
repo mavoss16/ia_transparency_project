@@ -39,6 +39,7 @@ ROADMAP.md             open work, by milestone and domain
 PRODUCT.md             product and design strategy
 .impeccable/critique/  design critique snapshots
 render_manifest.csv    incremental-render manifest (legislature)
+tests/testthat/        testthat tests (status rules, pill pairs); CI runs them before the daily pipeline
 ```
 
 Not committed: `data/campaign_finance/{source,processed}/` and the `.duckdb`, `data/elections/raw/`, `data/legislature/archive/{Floor Votes,Journals}/` (PDFs for the archived old pipeline), `logs/`, and Quarto output under `site/`.
@@ -64,7 +65,7 @@ Not committed: `data/campaign_finance/{source,processed}/` and the `.duckdb`, `d
 - Each domain gets its own `R/{domain}/render.R`, called from `R/render_all.R`. Original monorepo plan: `notes/project/2026-03-06_migration-plan.md`.
 - Each rendered page carries its own navbar and `<head>`, so a change to either in `site/_quarto.yml` reaches existing pages only when they re-render (frozen sessions never do). Add a matching patch to `R/patch_rendered_pages.R` and run it on `docs/`. `about.qmd` and `status.qmd` render only in a full project render; render them by hand after editing (`quarto render about.qmd` from `site/`, then `finish_site_output()`).
 - Every entry point that renders pages ends with `finish_site_output()` (`R/site_index.R`), because Quarto's own `sitemap.xml` and `search.json` hold only the latest batch. A new page type needs a case in `site_page_kind()` for a useful search result.
-- Prefix test/scratch scripts with `_` (e.g. `_test_download_5.R`).
+- Prefix test/scratch scripts with `_` (e.g. `_test_download_5.R`). Real tests go in `tests/testthat/` (`test-*.R`); run them with `testthat::test_dir("tests/testthat")`. A failing test stops the daily run.
 - Archive deprecated code in an `archive/` subdirectory rather than deleting it.
 - Strong preference for tidyverse functions, with the base R pipe `|>`.
 - Notes go in the matching `notes/{domain}/` folder. Two kinds: **session logs** (`YYYY-MM-DD_topic.md`, written once and not revised) and **plans or decision docs** (updated in place as decisions land). Link them from `ROADMAP.md` items rather than copying their detail.
