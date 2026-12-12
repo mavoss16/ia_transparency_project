@@ -53,10 +53,11 @@ div(class = "ia-hero-row",
   div(
     h1("Legislation"),
     HTML(sprintf(
-      "<p class='ia-lead'>The %s %s <strong>%s</strong> bills and resolutions.</p>",
+      "<p class='ia-lead'>The %s %s <strong>%s</strong> bills and resolutions. <a href='../committees/%s'>See them by committee</a>.</p>",
       if (archived) paste0(ga_label(ga), " (", ga_years(ga), ")") else ga_label(ga),
       if (archived) "introduced" else "has introduced",
-      format(n_bills, big.mark = ","))),
+      format(n_bills, big.mark = ","),
+      session_index_href(ga))),
     session_nav("legislation", ga)
   )
 )

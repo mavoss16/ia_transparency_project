@@ -1,0 +1,98 @@
+---
+pagetitle: "`r source(here::here('R/legislature/session.R')); paste('Committees -', ga_label(resolve_ga(params$ga)))`"
+params:
+  ga: null  # null = CURRENT_GA at index.html; an earlier session renders to ga91.html (render_session_archives())
+format:
+  html:
+    echo: false
+    message: false
+    warning: false
+    toc: false
+---
+
+```{r}
+library(readr)
+library(dplyr)
+library(purrr)
+library(stringr)
+library(htmltools)
+source(here::here("R/legislature/utils.R"))
+source(here::here("R/legislature/ui_helpers.R"))
+
+ga <- resolve_ga(params$ga)
+archived <- ga != CURRENT_GA
+```
+
+```{r}
+# Keep these reads in step with SESSION_INDEX_DATA$committees in render.R
+bills <- read_csv(ga_csv("bills", ga), show_col_types = FALSE)
+people <- read_csv(ga_csv("people", ga), show_col_types = FALSE)
+sponsors <- read_csv(ga_csv("sponsors", ga), show_col_types = FALSE)
+referrals <- read_ga_csv("referrals", ga)
+
+committees <- committee_pages(people)
+
+# Per committee: every bill referred (once each), those still there, and
+# bills it sponsored. No committee-vote count: LegiScan's vote descriptions
+# name the wrong committee for many votes (see ROADMAP.md)
+committee_stats <- committees |>
+  mutate(
+    referred = map_int(committee_id, \(id) n_distinct(referrals$bill_id[referrals$committee_id == id])),
+    pending  = map_int(committee_id, \(id) sum(bills$committee_id == id, na.rm = TRUE)),
+    sponsored = map_int(people_id, \(id) sum(sponsors$people_id == id))
+  )
+n_referred <- n_distinct(referrals$bill_id)
+```
+
+```{r}
+div(class = "ia-hero-row",
+  div(
+    h1("Committees"),
+    HTML(sprintf(
+      "<p class='ia-lead'>Most bills go to a committee after they are introduced, and a committee vote decides whether they reach the floor. In the %s, <strong>%s</strong> bills and resolutions %s referred to the House and Senate's %s committees.</p>",
+      if (archived) paste0(ga_label(ga), " (", ga_years(ga), ")") else ga_label(ga),
+      format(n_referred, big.mark = ","),
+      if (archived) "were" else "have been",
+      nrow(committees))),
+    session_nav("committees", ga)
+  )
+)
+```
+
+```{r}
+committee_table <- function(chamber_name) {
+  df <- committee_stats |>
+    filter(chamber == chamber_name) |>
+    arrange(display_name)
+  out <- tibble(
+    committee = map2(df$filename, df$display_name,
+                     \(f, n) tags$a(href = paste0(committee_dir_href(ga, up = 1), f, ".html"), n)),
+    referred = format(df$referred, big.mark = ","),
+    pending = format(df$pending, big.mark = ","),
+    sponsored = format(df$sponsored, big.mark = ",")
+  )
+  labels <- c(committee = "Committee", referred = "Bills referred",
+              pending = "Still in committee",
+              sponsored = "Bills sponsored")
+  # Once a session is over, nothing is waiting in committee in any sense
+  # readers would want; the column only matters while bills can still move
+  if (archived) out <- select(out, -pending)
+  ui_table(out, labels = labels[names(out)],
+           numeric = c("referred", "pending", "sponsored"),
+           row_header = "committee",
+           empty = paste("No", chamber_name, "committees are on record for this session."))
+}
+
+div(class = "ia-card",
+  h2("House"),
+  committee_table("House")
+)
+div(class = "ia-card",
+  h2("Senate"),
+  committee_table("Senate")
+)
+```
+
+::: {.ia-sources}
+Committees and referrals from LegiScan. "Bills referred" counts each bill once, however many times it went to the committee. A bill drafted by a committee starts there without a referral, so it counts under "Bills sponsored" instead.
+:::

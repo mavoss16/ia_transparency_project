@@ -326,13 +326,17 @@ committee_data_digests <- function(ga = CURRENT_GA) {
   bills <- read("bills")
   sponsors <- read("sponsors")
   rollcalls <- read("rollcalls")
+  referrals <- read("referrals")
   committees <- read("people") |> filter(is.na(first_name) | first_name == "", committee_id > 0)
 
   rows <- pmap(committees, \(people_id, name, role, committee_id, ...) {
     sponsored <- sponsors$bill_id[sponsors$people_id == people_id]
+    referred <- referrals$bill_id[referrals$committee_id == committee_id]
+    # committee_id is in the bill rows hashed below, so "still in committee"
+    # moves the digest too
     page_bills <- bills |>
-      filter(committee_id == !!committee_id | bill_id %in% sponsored)
-    votes <- committee_rollcalls(rollcalls, name, role) |>
+      filter(committee_id == !!committee_id | bill_id %in% c(sponsored, referred))
+    votes <- committee_rollcalls(rollcalls, name, role, referred) |>
       left_join(select(bills, bill_id, bill_number, title), by = "bill_id")
     bind_rows(
       keyed_rows(mutate(page_bills, key = people_id), "key", "b"),
@@ -1134,7 +1138,7 @@ write_status <- function(render_time, bills_result, legislators_result, committe
 
 #' Section indexes that get a copy per earlier session (see session.R). The
 #' weekly activity archive isn't here: it lists every session on one page.
-SESSION_INDEX_SECTIONS <- c("legislation", "legislators", "lobbying")
+SESSION_INDEX_SECTIONS <- c("legislation", "legislators", "committees", "lobbying")
 
 #' Render one section index for an earlier session, beside the current one:
 #' site/legislation/index.qmd with ga = 91 -> docs/legislation/ga91.html.
@@ -1177,6 +1181,8 @@ SESSION_INDEX_DATA <- list(
                         ga_csv("rollcalls", ga),
                         file.path(ga_paths(ga)$votes, "legislator_stats.rds"),
                         vapply(available_gas(), \(g) ga_csv("people", g), character(1))),
+  committees  = \(ga) c(ga_csv("bills", ga), ga_csv("people", ga), ga_csv("sponsors", ga),
+                        ga_csv("referrals", ga)),
   lobbying    = \(ga) file.path(ga_paths(ga)$lobbying,
                                 paste0(c("clients", "organization_bills", "organization_outcomes",
                                          "outcome_baseline", "lobbyist_declarations"), ".rds"))

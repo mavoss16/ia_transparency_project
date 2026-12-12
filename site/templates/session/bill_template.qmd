@@ -157,12 +157,31 @@ stepper_stages <- status_track(params$bill_num, bill_status)
 stepper_reached <- sum(STATUS_LEVELS[stepper_stages] <= STATUS_LEVELS[bill_status])
 if (is.na(stepper_reached)) stepper_reached <- 1L
 
+# Committee pages, to link the committees a bill was referred to (and a
+# committee sponsor). Referrals come from the bill JSON, so the bill's
+# change_hash covers them.
+committee_index <- committee_pages(people)
+committee_link <- function(committee_id) {
+  cm <- committee_index[match(committee_id, committee_index$committee_id), ]
+  if (is.na(cm$filename)) return(NULL)  # no people record, so no page
+  a(href = paste0(committee_dir_href(ga, up = 2), cm$filename, ".html"),
+    paste(cm$chamber, cm$display_name))
+}
+referrals <- bill |> pluck("referrals") |> items_to_df()
+referral_links <- if (!is.null(referrals) && nrow(referrals) > 0) {
+  distinct(referrals, committee_id)$committee_id |> map(committee_link) |> compact()
+} else list()
+
 # Primary sponsor display (committee-aware)
 sponsor_display <- if (!is.null(sponsors) && nrow(sponsors) > 0) {
   is_committee <- is.na(sponsors$first_name[1]) || sponsors$first_name[1] == ""
   if (is_committee) {
     chamber <- if (sponsors$role[1] == "Sen") "Senate" else "House"
-    paste(chamber, sponsors$name[1], "Committee")
+    sponsor_committee <- committee_index |> filter(people_id == sponsors$people_id[1])
+    if (nrow(sponsor_committee) == 1) committee_link(sponsor_committee$committee_id)
+    else paste(chamber, str_replace_all(sponsors$name[1], " And ", " and "),
+               # "Administrative Rules Review Committee" already says it
+               if (!str_detect(sponsors$name[1], "Committee$")) "Committee")
   } else {
     sprintf("%s (%s-%s)", sponsors$name[1], sponsors$party[1], sponsors$district[1])
   }
@@ -200,6 +219,10 @@ if (nrow(bill_group_info) > 0 && bill_group_info$group_size > 1) {
 # Bill header card: eyebrow + status pill, cleaned serif title, meta row, stepper
 meta_row <- tagList(
   span(strong("Sponsor"), HTML("&nbsp;"), sponsor_display),
+  if (length(referral_links) > 0)
+    span(strong(if (length(referral_links) == 1) "Committee" else "Committees"), HTML("&nbsp;"),
+         # joined as one string: separate tags get a space before each comma
+         HTML(paste(map_chr(referral_links, as.character), collapse = ", "))),
   if (!is.na(effective_txt)) span(strong("Effective"), HTML("&nbsp;"), str_squish(effective_txt)),
   if (!is.na(formerly_txt))  span(strong("Formerly"),  HTML("&nbsp;"), str_remove(str_squish(formerly_txt), "\\.$")),
   span(strong("Last action"), HTML("&nbsp;"), last_action_txt),

@@ -35,6 +35,7 @@ committee_data <- read_json(file.path(ga_paths(ga)$people_json, paste0(params$pe
 bills <- read_csv(ga_csv("bills", ga), show_col_types = FALSE)
 sponsors <- read_csv(ga_csv("sponsors", ga), show_col_types = FALSE)
 rollcalls <- read_ga_csv("rollcalls", ga)
+referrals <- read_ga_csv("referrals", ga)
 
 # Determine chamber
 chamber_name <- if (committee_data$role == "Sen") "Senate" else "House"
@@ -42,19 +43,28 @@ committee_name <- committee_data$name
 committee_id <- committee_data$committee_id
 display_name <- str_replace_all(committee_name, " And ", " and ")
 
+# Every bill ever referred here (bills.csv's committee_id is only where a
+# bill sits now, 0 once it leaves)
+# (outside filter(): there committee_id would mean the bills column)
+referred_ids <- referrals$bill_id[referrals$committee_id == committee_id]
 referred_bills <- bills |>
-  filter(committee_id == !!committee_id) |>
+  filter(bill_id %in% referred_ids) |>
   arrange(desc(last_action_date))
+n_pending <- sum(referred_bills$committee_id == committee_id, na.rm = TRUE)
 
 sponsored_bills <- sponsors |>
   filter(people_id == params$people_id) |>
   left_join(bills, by = "bill_id") |>
   arrange(desc(last_action_date))
 
-committee_votes <- committee_rollcalls(rollcalls, committee_name, committee_data$role) |>
+committee_votes <- committee_rollcalls(rollcalls, committee_name, committee_data$role, referred_ids) |>
   left_join(bills |> select(bill_id, bill_number, title), by = "bill_id") |>
   arrange(desc(date))
 ```
+
+::: {.ia-breadcrumb}
+[Committees](../`r session_index_href(ga)`) / `r ga_label(ga)` / `r chamber_name` `r display_name`
+:::
 
 ```{r}
 fmt_date <- \(d) str_squish(format(d, "%b %e, %Y"))
@@ -69,8 +79,9 @@ div(class = "ia-card",
     # Committees exist per session and their names repeat across sessions
     span(paste0(ga_label(ga), " (", ga_years(ga), ")")),
     span(plural(nrow(referred_bills), "bill"), " referred"),
+    if (ga == CURRENT_GA) span(format(n_pending, big.mark = ","), " still in committee"),
     span(plural(nrow(sponsored_bills), "bill"), " sponsored"),
-    span(plural(nrow(committee_votes), "committee vote"))
+    span(plural(nrow(committee_votes), "confirmed committee vote"))
   )
 )
 ```
@@ -139,8 +150,13 @@ bill_list(sponsored_bills, "This committee has not sponsored any bills.")
 ## Committee votes
 
 ```{r}
+# Shown under the table, or alone when nothing is confirmed
+votes_note <- div(class = "ia-footnote",
+  "Only votes on bills referred to this committee are shown. LegiScan, the source of this data, ",
+  "often credits a committee vote to the wrong committee, so a vote is listed here only when ",
+  "the bill's referrals confirm it. Votes on bills the committee drafted itself are not shown.")
 if (nrow(committee_votes) == 0) {
-  ui_empty("No committee votes recorded.")
+  tagList(ui_empty("No confirmed committee votes."), votes_note)
 } else {
   votes_df <- committee_votes |>
     transmute(
@@ -152,7 +168,7 @@ if (nrow(committee_votes) == 0) {
       # Absent and not voting, as the journals record them
       not_voting = nv + absent
     )
-  reactable::reactable(
+  tagList(reactable::reactable(
     votes_df,
     columns = list(
       bill_number = reactable::colDef(show = FALSE),
@@ -167,7 +183,7 @@ if (nrow(committee_votes) == 0) {
     searchable = TRUE,
     defaultPageSize = 25,
     highlight = TRUE
-  )
+  ), votes_note)
 }
 ```
 

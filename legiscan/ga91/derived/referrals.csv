@@ -1,0 +1,3955 @@
+bill_id,committee_id,chamber,date,name
+1915577,1484,Senate,2025-01-13,Rules and Administration
+1952140,1484,Senate,2025-02-10,Rules and Administration
+1993710,1486,Senate,2025-06-16,Transportation
+1917286,1455,House,2025-01-14,Education
+1917213,1455,House,2025-01-14,Education
+1933907,1467,House,2025-01-22,Transportation
+2022601,1452,House,2025-04-10,Appropriations
+2022601,1471,Senate,2025-04-21,Appropriations
+2022495,1452,House,2025-04-10,Appropriations
+2022495,1471,Senate,2025-04-23,Appropriations
+2022568,1452,House,2025-04-10,Appropriations
+2022457,1452,House,2025-04-10,Appropriations
+2022457,4682,Senate,2025-04-23,Health and Human Services
+2022535,1469,House,2025-04-10,Ways and Means
+2022635,1469,House,2025-04-10,Ways and Means
+2022635,1467,House,2025-05-15,Transportation
+2023634,1469,House,2025-04-14,Ways and Means
+2023634,1488,Senate,2025-04-22,Ways and Means
+2023652,1469,House,2025-04-14,Ways and Means
+2023652,1488,Senate,2025-04-23,Ways and Means
+2023720,1469,House,2025-04-14,Ways and Means
+2023720,1488,Senate,2025-06-16,Ways and Means
+2023751,1469,House,2025-04-14,Ways and Means
+1934220,1469,House,2025-01-22,Ways and Means
+2023701,1469,House,2025-04-14,Ways and Means
+2023701,1488,Senate,2025-04-23,Ways and Means
+2023701,1474,Senate,2026-01-14,Education
+2023701,1488,Senate,2026-02-24,Ways and Means
+2023670,1469,House,2025-04-14,Ways and Means
+2023670,1460,House,2025-05-15,Judiciary
+2023685,1469,House,2025-04-14,Ways and Means
+2023736,1469,House,2025-04-14,Ways and Means
+2023736,1488,Senate,2025-05-09,Ways and Means
+2024977,1469,House,2025-04-17,Ways and Means
+2024957,1452,House,2025-04-17,Appropriations
+2024957,1488,Senate,2025-04-23,Ways and Means
+2024957,1486,Senate,2026-01-14,Transportation
+2024882,1452,House,2025-04-17,Appropriations
+2024842,1469,House,2025-04-17,Ways and Means
+2024842,1488,Senate,2025-05-12,Ways and Means
+2024842,1485,Senate,2026-01-28,State Government
+2024948,1469,House,2025-04-17,Ways and Means
+2024833,1469,House,2025-04-17,Ways and Means
+2024833,1488,Senate,2025-04-23,Ways and Means
+1934503,1455,House,2025-01-22,Education
+2024851,1469,House,2025-04-17,Ways and Means
+2024851,1488,Senate,2025-04-23,Ways and Means
+2024917,1469,House,2025-04-17,Ways and Means
+2024917,1488,Senate,2025-04-23,Ways and Means
+2024937,1469,House,2025-04-17,Ways and Means
+2024937,1488,Senate,2025-04-28,Ways and Means
+2024925,1469,House,2025-04-17,Ways and Means
+2024925,1488,Senate,2025-04-28,Ways and Means
+2024864,1469,House,2025-04-17,Ways and Means
+2025027,1452,House,2025-04-17,Appropriations
+2025003,1469,House,2025-04-17,Ways and Means
+2025003,1488,Senate,2025-05-12,Ways and Means
+2025009,1469,House,2025-04-17,Ways and Means
+2025009,1488,Senate,2025-04-23,Ways and Means
+2025021,1452,House,2025-04-17,Appropriations
+2024987,1469,House,2025-04-17,Ways and Means
+1933889,1455,House,2025-01-22,Education
+2024996,1469,House,2025-04-17,Ways and Means
+2024992,1469,House,2025-04-17,Ways and Means
+2024992,1488,Senate,2025-04-23,Ways and Means
+2025226,1452,House,2025-04-21,Appropriations
+2025226,1471,Senate,2025-04-28,Appropriations
+2026252,1469,House,2025-04-24,Ways and Means
+2026252,1488,Senate,2025-05-12,Ways and Means
+2026276,1469,House,2025-04-24,Ways and Means
+2026276,1488,Senate,2025-05-12,Ways and Means
+2026305,1469,House,2025-04-24,Ways and Means
+2026440,1452,House,2025-04-24,Appropriations
+2026440,1471,Senate,2025-05-12,Appropriations
+2026440,1479,Senate,2026-01-14,Judiciary
+2026906,1469,House,2025-04-28,Ways and Means
+2028411,1452,House,2025-05-05,Appropriations
+2028389,1452,House,2025-05-05,Appropriations
+1933974,4696,House,2025-01-22,Health and Human Services
+2028432,1452,House,2025-05-05,Appropriations
+2029196,1452,House,2025-05-07,Appropriations
+2030137,1469,House,2025-05-09,Ways and Means
+2029986,1452,House,2025-05-09,Appropriations
+2029905,1452,House,2025-05-09,Appropriations
+2030059,1452,House,2025-05-09,Appropriations
+2030455,1452,House,2025-05-12,Appropriations
+2030480,1452,House,2025-05-12,Appropriations
+2030503,1452,House,2025-05-12,Appropriations
+2030528,1452,House,2025-05-12,Appropriations
+1934242,4696,House,2025-01-22,Health and Human Services
+2030617,1469,House,2025-05-13,Ways and Means
+2030617,1488,Senate,2026-04-13,Ways and Means
+2030593,1469,House,2025-05-13,Ways and Means
+2030593,1462,House,2025-05-15,Local Government
+2030575,1469,House,2025-05-13,Ways and Means
+2030643,1469,House,2025-05-13,Ways and Means
+2030891,1469,House,2025-05-13,Ways and Means
+2031432,1452,House,2025-05-14,Appropriations
+1933929,1460,House,2025-01-22,Judiciary
+1934313,1463,House,2025-01-22,Natural Resources
+1934197,1464,House,2025-01-22,Public Safety
+1934419,1469,House,2025-01-22,Ways and Means
+1917306,1455,House,2025-01-14,Education
+1934086,1469,House,2025-01-22,Ways and Means
+1934288,1469,House,2025-01-22,Ways and Means
+1936859,4721,House,2025-01-23,Economic Growth and Technology
+1936837,1455,House,2025-01-23,Education
+1936969,1455,House,2025-01-23,Education
+1937145,5043,House,2025-01-23,Higher Education
+1937067,1466,House,2025-01-23,State Government
+1937055,1474,Senate,2025-02-03,Education
+1936942,1487,Senate,2025-02-03,Veterans Affairs
+1942182,1455,House,2025-01-27,Education
+1917428,4696,House,2025-01-14,Health and Human Services
+1942099,1455,House,2025-01-27,Education
+1942020,1455,House,2025-01-27,Education
+1941892,1455,House,2025-01-27,Education
+1941918,4696,House,2025-01-27,Health and Human Services
+1941993,4696,House,2025-01-27,Health and Human Services
+1942151,1460,House,2025-01-27,Judiciary
+1941969,1464,House,2025-01-27,Public Safety
+1942211,1466,House,2025-01-27,State Government
+1942050,1466,House,2025-01-27,State Government
+1942123,1467,House,2025-01-27,Transportation
+1917538,4696,House,2025-01-14,Health and Human Services
+1942238,1467,House,2025-01-27,Transportation
+1941939,1469,House,2025-01-27,Ways and Means
+1942264,1469,House,2025-01-27,Ways and Means
+1942628,4721,House,2025-01-27,Economic Growth and Technology
+1942709,1463,House,2025-01-27,Natural Resources
+1942982,1455,House,2025-01-27,Education
+1943005,1455,House,2025-01-27,Education
+1943080,4696,House,2025-01-27,Health and Human Services
+1943119,1460,House,2025-01-27,Judiciary
+1942889,1460,House,2025-01-27,Judiciary
+1917199,4696,House,2025-01-14,Health and Human Services
+1942965,1466,House,2025-01-27,State Government
+1942910,1469,House,2025-01-27,Ways and Means
+1943047,1469,House,2025-01-27,Ways and Means
+1943065,1452,House,2025-01-27,Appropriations
+1943151,1469,House,2025-01-27,Ways and Means
+1943151,1485,Senate,2025-02-03,State Government
+1945670,1455,House,2025-01-29,Education
+1945958,4696,House,2025-01-29,Health and Human Services
+1945849,4696,House,2025-01-29,Health and Human Services
+1947778,1451,House,2025-01-30,Agriculture
+1947997,1455,House,2025-01-30,Education
+1917140,1460,House,2025-01-14,Judiciary
+1948105,1455,House,2025-01-30,Education
+1947915,1456,House,2025-01-30,Environmental Protection
+1947805,4696,House,2025-01-30,Health and Human Services
+1948042,5043,House,2025-01-30,Higher Education
+1947821,5043,House,2025-01-30,Higher Education
+1948197,5043,House,2025-01-30,Higher Education
+1948028,1462,House,2025-01-30,Local Government
+1947927,1462,House,2025-01-30,Local Government
+1948185,1462,House,2025-01-30,Local Government
+1948240,1462,House,2025-01-30,Local Government
+1917157,1460,House,2025-01-14,Judiciary
+1947965,1466,House,2025-01-30,State Government
+1947952,1466,House,2025-01-30,State Government
+1948120,1467,House,2025-01-30,Transportation
+1947726,1460,House,2025-01-30,Judiciary
+1947748,1455,House,2025-04-03,Education
+1947888,1455,House,2025-05-15,Education
+1947903,1455,House,2025-01-30,Education
+1948146,1466,House,2025-01-30,State Government
+1917031,1460,House,2025-01-14,Judiciary
+1948131,1467,House,2025-01-30,Transportation
+1948066,1469,House,2025-01-30,Ways and Means
+1948263,1469,House,2025-01-30,Ways and Means
+1948090,1486,Senate,2025-02-24,Transportation
+1948012,1487,Senate,2025-02-24,Veterans Affairs
+1947875,1464,House,2025-04-03,Public Safety
+1947834,1486,Senate,2025-03-05,Transportation
+1948253,1469,House,2025-03-03,Ways and Means
+1917080,4722,House,2025-01-14,Labor and Workforce
+1948309,1453,House,2025-01-30,Commerce
+1948346,1453,House,2025-01-30,Commerce
+1948281,1453,House,2025-01-30,Commerce
+1948914,1455,House,2025-01-30,Education
+1948454,1455,House,2025-01-30,Education
+1948758,1466,House,2025-01-30,State Government
+1948568,1474,Senate,2025-03-20,Education
+1917414,1462,House,2025-01-14,Local Government
+1951714,1456,House,2025-02-03,Environmental Protection
+1951525,1460,House,2025-02-03,Judiciary
+1951505,1462,House,2025-02-03,Local Government
+1951483,5043,House,2025-02-03,Higher Education
+1951674,1463,House,2025-02-03,Natural Resources
+1951737,1469,House,2025-02-03,Ways and Means
+1951567,1469,House,2025-02-03,Ways and Means
+1951442,1469,House,2025-02-03,Ways and Means
+1951810,1455,House,2025-02-03,Education
+1917571,4696,House,2025-01-14,Health and Human Services
+1917505,1462,House,2025-01-14,Local Government
+1951879,4696,House,2025-02-03,Health and Human Services
+2072207,1453,House,2026-01-13,Commerce
+2072543,1455,House,2026-01-13,Education
+2072536,1455,House,2026-01-13,Education
+2072243,1455,House,2026-01-13,Education
+2072554,1455,House,2026-01-13,Education
+2072455,4696,House,2026-01-13,Health and Human Services
+2072455,1466,House,2026-01-13,State Government
+2072344,4696,House,2026-01-13,Health and Human Services
+2072321,4696,House,2026-01-13,Health and Human Services
+2072183,4696,House,2026-01-13,Health and Human Services
+1952026,1464,House,2025-02-03,Public Safety
+2072146,4696,House,2026-01-13,Health and Human Services
+2072220,4696,House,2026-01-13,Health and Human Services
+2072220,1469,House,2026-01-15,Ways and Means
+2072384,5043,House,2026-01-13,Higher Education
+2072384,1455,House,2026-01-21,Education
+2072293,1460,House,2026-01-13,Judiciary
+2072361,1460,House,2026-01-13,Judiciary
+2072175,1460,House,2026-01-13,Judiciary
+2072154,1460,House,2026-01-13,Judiciary
+2072213,4722,House,2026-01-13,Labor and Workforce
+2072375,1462,House,2026-01-13,Local Government
+2072417,1462,House,2026-01-13,Local Government
+1952089,1467,House,2025-02-03,Transportation
+2072225,1463,House,2026-01-13,Natural Resources
+2072190,1463,House,2026-01-13,Natural Resources
+2072262,1464,House,2026-01-13,Public Safety
+2072160,1464,House,2026-01-13,Public Safety
+2072313,1464,House,2026-01-13,Public Safety
+2072286,1466,House,2026-01-13,State Government
+2072431,1466,House,2026-01-13,State Government
+2072390,1469,House,2026-01-13,Ways and Means
+2072558,1469,House,2026-01-13,Ways and Means
+2072463,1453,House,2026-01-13,Commerce
+2072463,1466,House,2026-01-13,State Government
+1952046,1469,House,2025-02-03,Ways and Means
+2072234,4696,House,2026-01-13,Health and Human Services
+2072508,1464,House,2026-01-13,Public Safety
+2077822,1453,House,2026-01-14,Commerce
+2077992,1453,House,2026-01-14,Commerce
+2077722,1455,House,2026-01-14,Education
+2077980,4696,House,2026-01-14,Health and Human Services
+2077521,4696,House,2026-01-14,Health and Human Services
+2078162,1460,House,2026-01-14,Judiciary
+2077831,1463,House,2026-01-14,Natural Resources
+2078125,1453,House,2026-01-14,Commerce
+1951923,1455,House,2025-02-03,Education
+2077864,1460,House,2026-01-14,Judiciary
+2077489,1464,House,2026-01-14,Public Safety
+2077568,1466,House,2026-01-14,State Government
+2077537,1466,House,2026-01-14,State Government
+2077580,1466,House,2026-01-14,State Government
+2078148,1453,House,2026-01-14,Commerce
+2077950,1453,House,2026-01-14,Commerce
+2078223,1453,House,2026-01-14,Commerce
+2078026,4721,House,2026-01-14,Economic Growth and Technology
+2077776,1455,House,2026-01-14,Education
+1952118,1463,House,2025-02-03,Natural Resources
+2078014,1455,House,2026-01-14,Education
+2078180,1455,House,2026-01-14,Education
+2078102,1455,House,2026-01-14,Education
+2078035,4696,House,2026-01-14,Health and Human Services
+2077884,4696,House,2026-01-14,Health and Human Services
+2077599,4696,House,2026-01-14,Health and Human Services
+2077745,4696,House,2026-01-14,Health and Human Services
+2077917,5043,House,2026-01-14,Higher Education
+2077799,1460,House,2026-01-14,Judiciary
+2077875,1460,House,2026-01-14,Judiciary
+1952186,1467,House,2025-02-03,Transportation
+2077969,1462,House,2026-01-14,Local Government
+2077893,1462,House,2026-01-14,Local Government
+2078214,1462,House,2026-01-14,Local Government
+2077808,1463,House,2026-01-14,Natural Resources
+2077645,1463,House,2026-01-14,Natural Resources
+2077701,1464,House,2026-01-14,Public Safety
+2077656,1466,House,2026-01-14,State Government
+2077495,1466,House,2026-01-14,State Government
+2077730,1466,House,2026-01-14,State Government
+2077613,1466,House,2026-01-14,State Government
+1956372,4696,House,2025-02-05,Health and Human Services
+2077680,1467,House,2026-01-14,Transportation
+2077666,1469,House,2026-01-14,Ways and Means
+2078204,4696,House,2026-01-14,Health and Human Services
+2078116,1466,House,2026-01-14,State Government
+2078060,1466,House,2026-01-14,State Government
+2077555,1467,House,2026-01-14,Transportation
+2081282,1453,House,2026-01-15,Commerce
+2080823,1455,House,2026-01-15,Education
+2081112,1455,House,2026-01-15,Education
+2080651,1455,House,2026-01-15,Education
+1956240,1469,House,2025-02-05,Ways and Means
+2081084,1466,House,2026-01-15,State Government
+2081367,1453,House,2026-01-15,Commerce
+2081220,4721,House,2026-01-15,Economic Growth and Technology
+2081193,4696,House,2026-01-15,Health and Human Services
+2080762,4696,House,2026-01-15,Health and Human Services
+2080707,4696,House,2026-01-15,Health and Human Services
+2080966,1460,House,2026-01-15,Judiciary
+2080622,1460,House,2026-01-15,Judiciary
+2081422,4722,House,2026-01-15,Labor and Workforce
+2080850,1466,House,2026-01-15,State Government
+1959070,1452,House,2025-02-06,Appropriations
+2081742,4721,House,2026-01-15,Economic Growth and Technology
+2082079,1455,House,2026-01-15,Education
+2082304,1455,House,2026-01-15,Education
+2082029,4696,House,2026-01-15,Health and Human Services
+2081688,4696,House,2026-01-15,Health and Human Services
+2081631,4696,House,2026-01-15,Health and Human Services
+2081909,4696,House,2026-01-15,Health and Human Services
+2081581,4696,House,2026-01-15,Health and Human Services
+2081855,1460,House,2026-01-15,Judiciary
+2081969,1463,House,2026-01-15,Natural Resources
+1917622,1463,House,2025-01-14,Natural Resources
+1958641,1460,House,2025-02-06,Judiciary
+2082412,1467,House,2026-01-15,Transportation
+2082467,1467,House,2026-01-15,Transportation
+2082134,1467,House,2026-01-15,Transportation
+2082134,1486,Senate,2026-03-02,Transportation
+2081800,1467,House,2026-01-15,Transportation
+2082355,1472,Senate,2026-01-22,Commerce
+2083901,1453,House,2026-01-16,Commerce
+2083689,1455,House,2026-01-16,Education
+2083835,4696,House,2026-01-16,Health and Human Services
+2083718,4696,House,2026-01-16,Health and Human Services
+2083749,1460,House,2026-01-16,Judiciary
+1959062,1469,House,2025-02-06,Ways and Means
+2083932,1467,House,2026-01-16,Transportation
+2083779,1460,House,2026-01-16,Judiciary
+2083808,1463,House,2026-01-16,Natural Resources
+2083870,1467,House,2026-01-16,Transportation
+2087922,4696,House,2026-01-21,Health and Human Services
+2088125,1467,House,2026-01-21,Transportation
+2087799,1455,House,2026-01-21,Education
+2087724,1463,House,2026-01-21,Natural Resources
+2087740,1466,House,2026-01-21,State Government
+1959148,1455,House,2025-04-03,Education
+2088111,1455,House,2026-01-21,Education
+2087877,1455,House,2026-01-21,Education
+2087685,1455,House,2026-01-21,Education
+2087971,1455,House,2026-01-21,Education
+2088033,4696,House,2026-01-21,Health and Human Services
+2088049,1460,House,2026-01-21,Judiciary
+2088198,1460,House,2026-01-21,Judiciary
+2087986,1460,House,2026-01-21,Judiciary
+2088067,4722,House,2026-01-21,Labor and Workforce
+1959048,1453,House,2025-02-06,Commerce
+2088853,1464,House,2026-01-21,Public Safety
+2088001,1466,House,2026-01-21,State Government
+2087864,1468,House,2026-01-21,Veterans Affairs
+2088157,1460,House,2026-01-21,Judiciary
+2088782,1460,House,2026-01-21,Judiciary
+2088653,1462,House,2026-01-21,Local Government
+2088585,1463,House,2026-01-21,Natural Resources
+2088227,1464,House,2026-01-21,Public Safety
+2088899,1464,House,2026-01-21,Public Safety
+1958887,1455,House,2025-02-06,Education
+2089447,1466,House,2026-01-21,State Government
+2088706,1466,House,2026-01-21,State Government
+2088440,4696,House,2026-01-21,Health and Human Services
+2088465,1455,House,2026-01-21,Education
+2088367,1460,House,2026-01-21,Judiciary
+2088607,1460,House,2026-01-21,Judiciary
+2088317,1466,House,2026-01-21,State Government
+2088295,1467,House,2026-01-21,Transportation
+2089187,1462,House,2026-01-21,Local Government
+2089969,1466,House,2026-01-22,State Government
+1958998,1455,House,2025-02-06,Education
+2093563,4721,House,2026-01-26,Economic Growth and Technology
+2093406,1455,House,2026-01-26,Education
+2093376,1455,House,2026-01-26,Education
+2093438,1455,House,2026-01-26,Education
+2093432,4696,House,2026-01-26,Health and Human Services
+2093426,1460,House,2026-01-26,Judiciary
+2093394,4722,House,2026-01-26,Labor and Workforce
+2093403,1462,House,2026-01-26,Local Government
+2093416,1464,House,2026-01-26,Public Safety
+2093389,1464,House,2026-01-26,Public Safety
+1959117,4696,House,2025-02-06,Health and Human Services
+2093379,1466,House,2026-01-26,State Government
+2093420,1467,House,2026-01-26,Transportation
+2093383,1467,House,2026-01-26,Transportation
+2093467,1466,House,2026-01-26,State Government
+2093567,1466,House,2026-01-26,State Government
+2093507,1466,House,2026-01-26,State Government
+2094260,1451,House,2026-01-27,Agriculture
+2094233,1453,House,2026-01-27,Commerce
+2094311,4721,House,2026-01-27,Economic Growth and Technology
+1958826,4696,House,2025-02-06,Health and Human Services
+2094468,1455,House,2026-01-27,Education
+2094290,1455,House,2026-01-27,Education
+2094361,1455,House,2026-01-27,Education
+2094451,1456,House,2026-01-27,Environmental Protection
+2094432,1460,House,2026-01-27,Judiciary
+2094280,1460,House,2026-01-27,Judiciary
+2094301,1464,House,2026-01-27,Public Safety
+2094249,1466,House,2026-01-27,State Government
+2094330,1466,House,2026-01-27,State Government
+2094440,1467,House,2026-01-27,Transportation
+1959080,4696,House,2025-02-06,Health and Human Services
+2094341,1468,House,2026-01-27,Veterans Affairs
+2095613,1466,House,2026-01-28,State Government
+2095642,1469,House,2026-01-28,Ways and Means
+2095685,1455,House,2026-01-28,Education
+2095603,1455,House,2026-01-28,Education
+2095707,1469,House,2026-01-28,Ways and Means
+1958859,1453,House,2025-02-06,Commerce
+2095670,1479,Senate,2026-03-16,Judiciary
+2095652,1462,House,2026-01-28,Local Government
+2095645,1469,House,2026-01-28,Ways and Means
+2101387,1453,House,2026-01-29,Commerce
+2101405,1464,House,2026-01-29,Public Safety
+2101290,1466,House,2026-01-29,State Government
+2101274,1466,House,2026-01-29,State Government
+2101463,1467,House,2026-01-29,Transportation
+2101092,1469,House,2026-01-29,Ways and Means
+2101575,1479,Senate,2026-02-24,Judiciary
+1917521,1463,House,2025-01-14,Natural Resources
+1958722,1455,House,2025-02-06,Education
+2101447,4721,House,2026-01-29,Economic Growth and Technology
+2101257,4696,House,2026-01-29,Health and Human Services
+2101349,1460,House,2026-01-29,Judiciary
+2101519,1466,House,2026-01-29,State Government
+2101129,1469,House,2026-01-29,Ways and Means
+2101111,5043,House,2026-01-29,Higher Education
+1958692,1455,House,2025-02-06,Education
+2101007,1463,House,2026-01-29,Natural Resources
+2101611,1455,House,2026-01-29,Education
+2101038,4696,House,2026-01-29,Health and Human Services
+2101500,1463,House,2026-01-29,Natural Resources
+2101538,1468,House,2026-01-29,Veterans Affairs
+2102665,1455,House,2026-01-30,Education
+2102542,1455,House,2026-01-30,Education
+2102596,4696,House,2026-01-30,Health and Human Services
+1958727,1455,House,2025-02-06,Education
+2102661,4696,House,2026-01-30,Health and Human Services
+2102625,4696,House,2026-01-30,Health and Human Services
+2102739,1464,House,2026-01-30,Public Safety
+2102563,1469,House,2026-01-30,Ways and Means
+2102637,1469,House,2026-01-30,Ways and Means
+2102667,1469,House,2026-01-30,Ways and Means
+2102674,1474,Senate,2026-02-25,Education
+2102530,1472,Senate,2026-03-03,Commerce
+2102716,1472,Senate,2026-03-09,Commerce
+1958683,1455,House,2025-02-06,Education
+2102573,1464,House,2026-01-30,Public Safety
+2102725,4721,House,2026-01-30,Economic Growth and Technology
+2102692,1455,House,2026-01-30,Education
+2102606,5043,House,2026-01-30,Higher Education
+2103026,1463,House,2026-01-30,Natural Resources
+2102727,1466,House,2026-01-30,State Government
+2102568,1466,House,2026-01-30,State Government
+1958777,4696,House,2025-02-06,Health and Human Services
+2102707,1469,House,2026-01-30,Ways and Means
+2102699,1474,Senate,2026-02-25,Education
+2102618,1485,Senate,2026-02-25,State Government
+2102599,1464,House,2026-01-30,Public Safety
+2102555,1453,House,2026-01-30,Commerce
+1959131,4696,House,2025-02-06,Health and Human Services
+2102685,1474,Senate,2026-03-04,Education
+2103052,1469,House,2026-01-30,Ways and Means
+2102694,1479,Senate,2026-02-25,Judiciary
+2102536,4683,Senate,2026-02-24,Workforce
+2102589,1481,Senate,2026-03-02,Local Government
+2102538,4682,Senate,2026-03-02,Health and Human Services
+2104646,1453,House,2026-02-03,Commerce
+2104583,1453,House,2026-02-03,Commerce
+2104542,1453,House,2026-02-03,Commerce
+1959205,4696,House,2025-02-06,Health and Human Services
+2104629,1453,House,2026-02-03,Commerce
+2104667,1453,House,2026-02-03,Commerce
+2104730,4696,House,2026-02-03,Health and Human Services
+2105040,4696,House,2026-02-03,Health and Human Services
+2104749,4696,House,2026-02-03,Health and Human Services
+2104699,1455,House,2026-02-03,Education
+2104567,4722,House,2026-02-03,Labor and Workforce
+2104764,4722,House,2026-02-03,Labor and Workforce
+1958673,1460,House,2025-02-06,Judiciary
+2104600,1455,House,2026-02-03,Education
+2107209,1455,House,2026-02-04,Education
+2107175,1455,House,2026-02-04,Education
+2107360,1453,House,2026-02-04,Commerce
+2107342,1460,House,2026-02-04,Judiciary
+2107309,1460,House,2026-02-04,Judiciary
+2107524,1460,House,2026-02-04,Judiciary
+2107257,1460,House,2026-02-04,Judiciary
+2107246,1464,House,2026-02-04,Public Safety
+2107322,1468,House,2026-02-04,Veterans Affairs
+1959110,1460,House,2025-02-06,Judiciary
+2107300,1469,House,2026-02-04,Ways and Means
+2107164,1466,House,2026-02-04,State Government
+2107371,1455,House,2026-02-04,Education
+2108858,1453,House,2026-02-05,Commerce
+2108533,1453,House,2026-02-05,Commerce
+2108868,1455,House,2026-02-05,Education
+2108615,1455,House,2026-02-05,Education
+2108670,4696,House,2026-02-05,Health and Human Services
+2108670,1460,House,2026-02-06,Judiciary
+2109172,5043,House,2026-02-05,Higher Education
+2108767,1460,House,2026-02-05,Judiciary
+1958984,1460,House,2025-02-06,Judiciary
+2108548,1462,House,2026-02-05,Local Government
+2108602,1466,House,2026-02-05,State Government
+2108573,4682,Senate,2026-03-02,Health and Human Services
+2108481,1469,House,2026-02-05,Ways and Means
+2108644,1485,Senate,2026-02-24,State Government
+2108831,1481,Senate,2026-02-25,Local Government
+2108741,1485,Senate,2026-03-16,State Government
+2110484,1451,House,2026-02-06,Agriculture
+2110463,1451,House,2026-02-06,Agriculture
+1917360,1464,House,2025-01-14,Public Safety
+1958766,1462,House,2025-02-06,Local Government
+2110544,1462,House,2026-02-06,Local Government
+2110362,1464,House,2026-02-06,Public Safety
+2110293,1464,House,2026-02-06,Public Safety
+2110597,1466,House,2026-02-06,State Government
+2110597,1485,Senate,2026-02-24,State Government
+2110443,4682,Senate,2026-03-09,Health and Human Services
+2110413,1455,House,2026-02-06,Education
+2110351,1455,House,2026-02-06,Education
+2110397,1469,House,2026-02-06,Ways and Means
+2110549,1460,House,2026-02-06,Judiciary
+1959091,1464,House,2025-02-06,Public Safety
+2110405,1452,House,2026-02-06,Appropriations
+2110539,1453,House,2026-02-06,Commerce
+2110574,4721,House,2026-02-06,Economic Growth and Technology
+2110322,1456,House,2026-02-06,Environmental Protection
+2110304,4696,House,2026-02-06,Health and Human Services
+2110478,4696,House,2026-02-06,Health and Human Services
+2110317,1460,House,2026-02-06,Judiciary
+2110368,1460,House,2026-02-06,Judiciary
+2110524,4722,House,2026-02-06,Labor and Workforce
+2110334,4722,House,2026-02-06,Labor and Workforce
+1958915,1466,House,2025-02-06,State Government
+2110568,1462,House,2026-02-06,Local Government
+2110617,1466,House,2026-02-06,State Government
+2110428,1467,House,2026-02-06,Transportation
+2111192,1469,House,2026-02-06,Ways and Means
+2110348,1485,Senate,2026-02-24,State Government
+2110311,1452,House,2026-03-12,Appropriations
+1958974,1467,House,2025-02-06,Transportation
+2110491,1485,Senate,2026-03-02,State Government
+2110422,1452,House,2026-02-06,Appropriations
+2110606,1460,House,2026-02-06,Judiciary
+2110467,1460,House,2026-02-06,Judiciary
+2110435,1467,House,2026-02-06,Transportation
+2110516,2443,Senate,2026-03-10,Natural Resources and Environment
+2110580,1474,Senate,2026-03-04,Education
+2110375,1479,Senate,2026-03-16,Judiciary
+1959019,1468,House,2025-02-06,Veterans Affairs
+2110390,1469,House,2026-02-06,Ways and Means
+2110500,1469,House,2026-02-06,Ways and Means
+2110509,1469,House,2026-02-06,Ways and Means
+2111757,1469,House,2026-02-09,Ways and Means
+1958756,1469,House,2025-02-06,Ways and Means
+2111765,1452,House,2026-02-09,Appropriations
+2111635,1469,House,2026-02-09,Ways and Means
+2111611,1469,House,2026-02-09,Ways and Means
+1958875,1455,House,2025-02-06,Education
+2111672,1479,Senate,2026-03-05,Judiciary
+2111647,1474,Senate,2026-03-03,Education
+2112839,1455,House,2026-02-10,Education
+2113033,1453,House,2026-02-10,Commerce
+2112909,1455,House,2026-02-10,Education
+2113038,1462,House,2026-02-10,Local Government
+2113057,4696,House,2026-02-10,Health and Human Services
+2112965,1460,House,2026-02-10,Judiciary
+1958905,1460,House,2025-02-06,Judiciary
+2113042,1464,House,2026-02-10,Public Safety
+2113074,1464,House,2026-02-10,Public Safety
+2112848,1466,House,2026-02-10,State Government
+2113099,1466,House,2026-02-10,State Government
+2112987,1467,House,2026-02-10,Transportation
+2112858,1467,House,2026-02-10,Transportation
+2113079,4696,House,2026-02-10,Health and Human Services
+2112863,1460,House,2026-02-10,Judiciary
+2112832,4722,House,2026-02-10,Labor and Workforce
+2112808,1464,House,2026-02-10,Public Safety
+1959185,1460,House,2025-02-06,Judiciary
+2112935,1466,House,2026-02-10,State Government
+2113064,1455,House,2026-02-10,Education
+2112854,1455,House,2026-02-10,Education
+2112931,4696,House,2026-02-10,Health and Human Services
+2113070,4722,House,2026-02-10,Labor and Workforce
+2112826,4722,House,2026-02-10,Labor and Workforce
+2112844,1462,House,2026-02-10,Local Government
+2112903,1466,House,2026-02-10,State Government
+2112976,1466,House,2026-02-10,State Government
+2112976,1462,House,2026-02-12,Local Government
+2113004,1452,House,2026-02-10,Appropriations
+1958922,1460,House,2025-02-06,Judiciary
+2113047,1469,House,2026-02-10,Ways and Means
+2114008,1453,House,2026-02-11,Commerce
+2114046,1455,House,2026-02-11,Education
+2114096,1455,House,2026-02-11,Education
+2114105,4696,House,2026-02-11,Health and Human Services
+2113993,4696,House,2026-02-11,Health and Human Services
+2114124,5043,House,2026-02-11,Higher Education
+2114130,1460,House,2026-02-11,Judiciary
+2114113,1464,House,2026-02-11,Public Safety
+2114084,1466,House,2026-02-11,State Government
+1917467,1464,House,2025-01-14,Public Safety
+1959161,1460,House,2025-02-06,Judiciary
+2114109,1466,House,2026-02-11,State Government
+2114021,1466,House,2026-02-11,State Government
+2114135,1466,House,2026-02-11,State Government
+2114060,1466,House,2026-02-11,State Government
+2114081,1466,House,2026-02-11,State Government
+2114020,1467,House,2026-02-11,Transportation
+2114028,1469,House,2026-02-11,Ways and Means
+2114077,1460,House,2026-02-11,Judiciary
+2114062,1463,House,2026-02-11,Natural Resources
+2114093,1466,House,2026-02-11,State Government
+1958992,1460,House,2025-02-06,Judiciary
+2114014,1466,House,2026-02-11,State Government
+2114088,1466,House,2026-02-11,State Government
+2114013,1453,House,2026-02-11,Commerce
+2113994,1460,House,2026-02-11,Judiciary
+2114041,1466,House,2026-02-11,State Government
+2114984,1451,House,2026-02-12,Agriculture
+2115031,1451,House,2026-02-12,Agriculture
+2115035,1451,House,2026-02-12,Agriculture
+2115044,1451,House,2026-02-12,Agriculture
+1959177,1460,House,2025-02-06,Judiciary
+2114973,1455,House,2026-02-12,Education
+2115003,4696,House,2026-02-12,Health and Human Services
+2115092,1460,House,2026-02-12,Judiciary
+2114953,1460,House,2026-02-12,Judiciary
+2114967,1462,House,2026-02-12,Local Government
+2114945,1463,House,2026-02-12,Natural Resources
+2115064,4696,House,2026-02-12,Health and Human Services
+2115000,1460,House,2026-02-12,Judiciary
+2114987,1462,House,2026-02-12,Local Government
+2115061,1466,House,2026-02-12,State Government
+1958656,1460,House,2025-02-06,Judiciary
+2114947,1466,House,2026-02-12,State Government
+2115095,1466,House,2026-02-12,State Government
+2115012,1466,House,2026-02-12,State Government
+2114997,1468,House,2026-02-12,Veterans Affairs
+2115058,1472,Senate,2026-02-25,Commerce
+2115083,1455,House,2026-02-12,Education
+2115090,1460,House,2026-02-12,Judiciary
+2114962,1467,House,2026-02-12,Transportation
+2115029,4696,House,2026-02-12,Health and Human Services
+2114989,1467,House,2026-02-12,Transportation
+1959007,1460,House,2025-02-06,Judiciary
+2117329,1452,House,2026-02-16,Appropriations
+2117360,1452,House,2026-02-16,Appropriations
+2117388,1451,House,2026-02-16,Agriculture
+2117240,1451,House,2026-02-16,Agriculture
+2117374,1451,House,2026-02-16,Agriculture
+2117374,1469,House,2026-03-04,Ways and Means
+2117357,1451,House,2026-02-16,Agriculture
+2117339,1453,House,2026-02-16,Commerce
+2117252,1453,House,2026-02-16,Commerce
+2117336,1453,House,2026-02-16,Commerce
+2117318,1453,House,2026-02-16,Commerce
+1958939,1466,House,2025-02-06,State Government
+2117394,1455,House,2026-02-16,Education
+2117321,1455,House,2026-02-16,Education
+2117254,1455,House,2026-02-16,Education
+2117397,1455,House,2026-02-16,Education
+2117274,1455,House,2026-02-16,Education
+2117385,1460,House,2026-02-16,Judiciary
+2117379,4722,House,2026-02-16,Labor and Workforce
+2117367,4722,House,2026-02-16,Labor and Workforce
+2117243,4722,House,2026-02-16,Labor and Workforce
+2117277,1462,House,2026-02-16,Local Government
+1959040,1466,House,2025-02-06,State Government
+2117237,1463,House,2026-02-16,Natural Resources
+2117382,1466,House,2026-02-16,State Government
+2117333,1466,House,2026-02-16,State Government
+2117292,1466,House,2026-02-16,State Government
+2117304,1466,House,2026-02-16,State Government
+2117271,1466,House,2026-02-16,State Government
+2117289,1452,House,2026-02-16,Appropriations
+2117391,1452,House,2026-02-16,Appropriations
+2117234,1452,House,2026-02-16,Appropriations
+2117282,1453,House,2026-02-16,Commerce
+1958664,1469,House,2025-02-06,Ways and Means
+2117265,1455,House,2026-02-16,Education
+2117346,4696,House,2026-02-16,Health and Human Services
+2117349,1463,House,2026-02-16,Natural Resources
+2117342,1466,House,2026-02-16,State Government
+2117258,1466,House,2026-02-16,State Government
+2117314,1466,House,2026-02-16,State Government
+2117231,1467,House,2026-02-16,Transportation
+2117302,1467,House,2026-02-16,Transportation
+2117310,1468,House,2026-02-16,Veterans Affairs
+2117279,1468,House,2026-02-16,Veterans Affairs
+1959197,4683,Senate,2025-03-10,Workforce
+2117299,1468,House,2026-02-16,Veterans Affairs
+2117399,1468,House,2026-02-16,Veterans Affairs
+2117261,1469,House,2026-02-16,Ways and Means
+2117286,1467,House,2026-02-16,Transportation
+2117576,1466,House,2026-02-16,State Government
+2117487,1474,Senate,2026-02-25,Education
+1958838,1485,Senate,2025-03-06,State Government
+2117518,1485,Senate,2026-02-24,State Government
+2117541,1487,Senate,2026-03-05,Veterans Affairs
+2117573,1474,Senate,2026-03-02,Education
+2117542,1474,Senate,2026-03-04,Education
+2117530,1485,Senate,2026-02-24,State Government
+1917235,1464,House,2025-01-14,Public Safety
+2117410,1485,Senate,2026-02-25,State Government
+2117527,1485,Senate,2026-02-25,State Government
+1958741,1455,House,2025-02-06,Education
+2117476,1474,Senate,2026-03-04,Education
+2117462,2443,Senate,2026-02-25,Natural Resources and Environment
+2117473,4683,Senate,2026-03-04,Workforce
+2117408,4682,Senate,2026-02-24,Health and Human Services
+2117485,1479,Senate,2026-03-05,Judiciary
+2117714,4682,Senate,2026-02-25,Health and Human Services
+2117602,4682,Senate,2026-02-24,Health and Human Services
+1958795,1455,House,2025-02-06,Education
+2117710,1485,Senate,2026-02-24,State Government
+2117725,1479,Senate,2026-02-24,Judiciary
+2117631,4682,Senate,2026-02-25,Health and Human Services
+2117698,1469,House,2026-02-16,Ways and Means
+2117596,1469,House,2026-02-16,Ways and Means
+2117663,4682,Senate,2026-03-02,Health and Human Services
+2117669,1472,Senate,2026-03-03,Commerce
+1958805,1455,House,2025-02-06,Education
+2117643,1481,Senate,2026-02-25,Local Government
+2117635,1469,House,2026-02-16,Ways and Means
+2117650,1452,House,2026-02-16,Appropriations
+2117600,1474,Senate,2026-03-10,Education
+2117648,1474,Senate,2026-03-04,Education
+1958956,4696,House,2025-02-06,Health and Human Services
+2117628,1479,Senate,2026-03-05,Judiciary
+2117700,1474,Senate,2026-03-03,Education
+2117625,1474,Senate,2026-02-25,Education
+2117684,1469,House,2026-02-16,Ways and Means
+2117719,1453,House,2026-02-16,Commerce
+1958712,4696,House,2025-02-06,Health and Human Services
+2117696,1453,House,2026-02-16,Commerce
+2117604,1453,House,2026-02-16,Commerce
+2117717,4696,House,2026-02-16,Health and Human Services
+2117694,4696,House,2026-02-16,Health and Human Services
+2117694,1452,House,2026-02-20,Appropriations
+2117706,1460,House,2026-02-16,Judiciary
+2117712,1460,House,2026-02-16,Judiciary
+2117598,1460,House,2026-02-16,Judiciary
+2117723,1479,Senate,2026-03-05,Judiciary
+2117652,1452,House,2026-02-16,Appropriations
+1958850,1460,House,2025-02-06,Judiciary
+2117676,1460,House,2026-02-16,Judiciary
+2117633,1464,House,2026-02-16,Public Safety
+2117637,1452,House,2026-03-19,Appropriations
+2117645,1479,Senate,2026-03-02,Judiciary
+2117623,1469,House,2026-02-16,Ways and Means
+2117986,1452,House,2026-02-17,Appropriations
+2117950,1452,House,2026-02-17,Appropriations
+2118004,1462,House,2026-02-17,Local Government
+1959211,1467,House,2025-02-06,Transportation
+1959211,1452,House,2025-03-06,Appropriations
+2118842,4721,House,2026-02-18,Economic Growth and Technology
+2118752,1460,House,2026-02-18,Judiciary
+2118779,1460,House,2026-02-18,Judiciary
+2118866,1464,House,2026-02-18,Public Safety
+2118882,1469,House,2026-02-18,Ways and Means
+2118788,1469,House,2026-02-18,Ways and Means
+2118772,1469,House,2026-02-18,Ways and Means
+1958964,1467,House,2025-02-06,Transportation
+2118759,1472,Senate,2026-03-03,Commerce
+2118820,1472,Senate,2026-03-03,Commerce
+2118881,1479,Senate,2026-02-25,Judiciary
+2118821,4682,Senate,2026-03-10,Health and Human Services
+2118816,1467,House,2026-02-18,Transportation
+2118792,1452,House,2026-02-18,Appropriations
+2118790,1469,House,2026-02-18,Ways and Means
+1958747,1485,Senate,2025-06-16,State Government
+2118748,1474,Senate,2026-03-03,Education
+2119783,4696,House,2026-02-19,Health and Human Services
+2119915,1466,House,2026-02-19,State Government
+2119947,1469,House,2026-03-19,Ways and Means
+2119793,1470,Senate,2026-03-02,Agriculture
+1917378,1466,House,2025-01-14,State Government
+2119967,1460,House,2026-02-19,Judiciary
+2119954,1485,Senate,2026-03-16,State Government
+2119856,1455,House,2026-02-19,Education
+2119779,1455,House,2026-02-19,Education
+2119814,1469,House,2026-03-12,Ways and Means
+2119918,1485,Senate,2026-03-02,State Government
+2119984,1481,Senate,2026-03-05,Local Government
+1959626,1455,House,2025-02-06,Education
+2119791,1486,Senate,2026-03-05,Transportation
+2119849,1485,Senate,2026-03-10,State Government
+2119833,1479,Senate,2026-03-10,Judiciary
+2119946,1486,Senate,2026-03-05,Transportation
+2119785,1479,Senate,2026-03-16,Judiciary
+1960189,1455,House,2025-02-06,Education
+2120087,1452,House,2026-02-19,Appropriations
+2120363,4722,House,2026-02-19,Labor and Workforce
+2120021,1462,House,2026-02-19,Local Government
+2120116,1472,Senate,2026-03-03,Commerce
+2120068,1485,Senate,2026-03-09,State Government
+2120068,1488,Senate,2026-04-13,Ways and Means
+2120298,1485,Senate,2026-03-16,State Government
+1959966,5043,House,2025-02-06,Higher Education
+2120148,1479,Senate,2026-03-09,Judiciary
+2120263,4682,Senate,2026-03-02,Health and Human Services
+2120207,2443,Senate,2026-03-16,Natural Resources and Environment
+2120352,1479,Senate,2026-03-05,Judiciary
+2120280,1474,Senate,2026-03-05,Education
+1959565,1464,House,2025-02-06,Public Safety
+2121010,1464,House,2026-02-20,Public Safety
+2120971,1474,Senate,2026-03-03,Education
+2121023,1486,Senate,2026-03-16,Transportation
+2121062,1469,House,2026-03-12,Ways and Means
+1959511,1466,House,2025-02-06,State Government
+2120986,1479,Senate,2026-03-10,Judiciary
+2122138,1452,House,2026-02-23,Appropriations
+2122333,1452,House,2026-02-23,Appropriations
+2122350,1452,House,2026-02-23,Appropriations
+2122558,1469,House,2026-02-23,Ways and Means
+2122311,1469,House,2026-02-23,Ways and Means
+2122321,1469,House,2026-02-23,Ways and Means
+1959739,1466,House,2025-02-06,State Government
+2122329,1474,Senate,2026-03-10,Education
+2122461,1470,Senate,2026-03-16,Agriculture
+2122497,1486,Senate,2026-03-09,Transportation
+1959342,1469,House,2025-02-06,Ways and Means
+2122549,1474,Senate,2026-03-04,Education
+2122435,1474,Senate,2026-03-18,Education
+2122446,1452,House,2026-02-23,Appropriations
+2122540,1469,House,2026-02-23,Ways and Means
+2122229,1469,House,2026-03-19,Ways and Means
+1959793,1474,Senate,2025-03-19,Education
+2122606,1466,House,2026-02-23,State Government
+2122586,1485,Senate,2026-03-10,State Government
+2122582,1479,Senate,2026-03-05,Judiciary
+2122649,1479,Senate,2026-03-16,Judiciary
+2122595,1479,Senate,2026-03-05,Judiciary
+2122664,1479,Senate,2026-03-05,Judiciary
+2122617,1452,House,2026-02-23,Appropriations
+1917095,1469,House,2025-01-14,Ways and Means
+1959286,5043,House,2025-04-03,Higher Education
+2122642,1474,Senate,2026-03-04,Education
+2122612,1464,House,2026-02-23,Public Safety
+2122815,1469,House,2026-03-19,Ways and Means
+1964012,1452,House,2025-02-10,Appropriations
+2122871,1479,Senate,2026-03-05,Judiciary
+2122769,1452,House,2026-02-24,Appropriations
+2122891,1452,House,2026-02-24,Appropriations
+2122858,1469,House,2026-02-24,Ways and Means
+2122925,4682,Senate,2026-03-10,Health and Human Services
+2122757,1479,Senate,2026-03-05,Judiciary
+2122798,1479,Senate,2026-03-05,Judiciary
+1963684,1452,House,2025-02-10,Appropriations
+2122782,1479,Senate,2026-03-10,Judiciary
+2123480,1466,House,2026-02-24,State Government
+2123301,1469,House,2026-02-24,Ways and Means
+2123704,1464,House,2026-02-25,Public Safety
+2125186,1451,House,2026-02-26,Agriculture
+2127725,1469,House,2026-03-02,Ways and Means
+2130787,1453,House,2026-03-09,Commerce
+1963648,1455,House,2025-02-10,Education
+2130805,1453,House,2026-03-09,Commerce
+2130768,4696,House,2026-03-09,Health and Human Services
+2130824,1469,House,2026-03-09,Ways and Means
+2130838,1469,House,2026-03-09,Ways and Means
+2131291,1451,House,2026-03-09,Agriculture
+2131192,1452,House,2026-03-09,Appropriations
+2131258,1452,House,2026-03-09,Appropriations
+2131223,1455,House,2026-03-09,Education
+2131356,1469,House,2026-03-09,Ways and Means
+2133646,1452,House,2026-03-13,Appropriations
+2133646,1469,House,2026-03-16,Ways and Means
+1963668,1455,House,2025-02-10,Education
+2135054,1466,House,2026-03-17,State Government
+2136464,1452,House,2026-03-20,Appropriations
+2136464,1471,Senate,2026-03-31,Appropriations
+2136525,1452,House,2026-03-20,Appropriations
+2136525,1471,Senate,2026-03-31,Appropriations
+2136480,1452,House,2026-03-20,Appropriations
+2136480,1471,Senate,2026-03-31,Appropriations
+2136871,1469,House,2026-03-23,Ways and Means
+2139384,1469,House,2026-03-30,Ways and Means
+2139384,1488,Senate,2026-04-07,Ways and Means
+2139333,1469,House,2026-03-30,Ways and Means
+2139357,1469,House,2026-03-30,Ways and Means
+2139357,1488,Senate,2026-04-13,Ways and Means
+2139497,1469,House,2026-03-30,Ways and Means
+2139497,1488,Senate,2026-04-07,Ways and Means
+1963615,1455,House,2025-02-10,Education
+2139470,1469,House,2026-03-30,Ways and Means
+2139470,1488,Senate,2026-04-13,Ways and Means
+2139442,1469,House,2026-03-30,Ways and Means
+2139442,1479,Senate,2026-04-07,Judiciary
+2141151,1452,House,2026-04-06,Appropriations
+2141151,1471,Senate,2026-04-13,Appropriations
+2141146,1452,House,2026-04-06,Appropriations
+2141146,1471,Senate,2026-04-13,Appropriations
+2141130,1452,House,2026-04-06,Appropriations
+2141215,1469,House,2026-04-06,Ways and Means
+2141215,1488,Senate,2026-04-13,Ways and Means
+2141363,1469,House,2026-04-06,Ways and Means
+2141387,1469,House,2026-04-07,Ways and Means
+2141956,1452,House,2026-04-09,Appropriations
+2141956,1471,Senate,2026-04-22,Appropriations
+2141980,1452,House,2026-04-09,Appropriations
+2141980,1471,Senate,2026-04-28,Appropriations
+1963817,4696,House,2025-02-10,Health and Human Services
+2142422,1452,House,2026-04-13,Appropriations
+2142422,1469,House,2026-04-16,Ways and Means
+2142447,1469,House,2026-04-13,Ways and Means
+2142447,1486,Senate,2026-04-16,Transportation
+2142400,1469,House,2026-04-13,Ways and Means
+2142416,1469,House,2026-04-13,Ways and Means
+2142416,1488,Senate,2026-04-27,Ways and Means
+2142409,1469,House,2026-04-13,Ways and Means
+2142409,1488,Senate,2026-04-21,Ways and Means
+2142404,1469,House,2026-04-13,Ways and Means
+2142404,1488,Senate,2026-04-16,Ways and Means
+2142526,1469,House,2026-04-13,Ways and Means
+2142462,1469,House,2026-04-13,Ways and Means
+2142462,1488,Senate,2026-04-27,Ways and Means
+2143346,1452,House,2026-04-15,Appropriations
+2143311,1452,House,2026-04-15,Appropriations
+1963581,4696,House,2025-02-10,Health and Human Services
+2143277,1452,House,2026-04-15,Appropriations
+2143382,1452,House,2026-04-15,Appropriations
+2143398,1452,House,2026-04-15,Appropriations
+2143353,1469,House,2026-04-15,Ways and Means
+2143367,1469,House,2026-04-15,Ways and Means
+2143358,1469,House,2026-04-15,Ways and Means
+2143358,1488,Senate,2026-04-28,Ways and Means
+2143412,1469,House,2026-04-15,Ways and Means
+2143547,1469,House,2026-04-16,Ways and Means
+2143525,1469,House,2026-04-16,Ways and Means
+2143525,1488,Senate,2026-04-22,Ways and Means
+2143487,1469,House,2026-04-16,Ways and Means
+2143487,1488,Senate,2026-04-22,Ways and Means
+1964021,1460,House,2025-02-10,Judiciary
+2143503,1469,House,2026-04-16,Ways and Means
+2143757,1452,House,2026-04-16,Appropriations
+2143757,1471,Senate,2026-04-28,Appropriations
+2144519,1452,House,2026-04-21,Appropriations
+2144476,1452,House,2026-04-21,Appropriations
+2144883,1469,House,2026-04-22,Ways and Means
+2144849,1469,House,2026-04-22,Ways and Means
+2144849,1488,Senate,2026-05-02,Ways and Means
+2144818,1469,House,2026-04-22,Ways and Means
+2145606,1479,Senate,2026-04-29,Judiciary
+2147537,1452,House,2026-04-29,Appropriations
+2147537,1471,Senate,2026-05-02,Appropriations
+2147550,1469,House,2026-04-29,Ways and Means
+1963811,1460,House,2025-02-10,Judiciary
+2147556,1469,House,2026-04-29,Ways and Means
+2147551,1469,House,2026-04-29,Ways and Means
+2147551,1488,Senate,2026-05-02,Ways and Means
+2147531,1452,House,2026-04-29,Appropriations
+2147543,1452,House,2026-04-29,Appropriations
+2147543,1471,Senate,2026-05-02,Appropriations
+2147557,1452,House,2026-04-29,Appropriations
+2147536,1452,House,2026-04-30,Appropriations
+2147544,1469,House,2026-04-30,Ways and Means
+2147534,1469,House,2026-05-01,Ways and Means
+2147535,1469,House,2026-05-01,Ways and Means
+2147547,1469,House,2026-05-02,Ways and Means
+1917250,1469,House,2025-01-14,Ways and Means
+1963843,1460,House,2025-02-10,Judiciary
+2147554,1452,House,2026-05-02,Appropriations
+2159940,1469,House,2026-10-02,Ways and Means
+1963922,4722,House,2025-02-10,Labor and Workforce
+1963573,4722,House,2025-02-10,Labor and Workforce
+1963864,4722,House,2025-02-10,Labor and Workforce
+1963643,1462,House,2025-02-10,Local Government
+1963643,1455,House,2025-02-13,Education
+1963838,1464,House,2025-02-10,Public Safety
+1963801,1466,House,2025-02-10,State Government
+1963748,1466,House,2025-02-10,State Government
+1963854,1466,House,2025-02-10,State Government
+1963621,1466,House,2025-02-10,State Government
+1917127,1469,House,2025-01-14,Ways and Means
+1963587,1466,House,2025-02-10,State Government
+1963930,1467,House,2025-02-10,Transportation
+1964032,1468,House,2025-02-10,Veterans Affairs
+1963724,1469,House,2025-02-10,Ways and Means
+1963718,1469,House,2025-02-10,Ways and Means
+1963739,1474,Senate,2025-03-19,Education
+1963984,5043,House,2025-04-03,Higher Education
+1917017,1464,House,2025-01-14,Public Safety
+1917343,1469,House,2025-01-14,Ways and Means
+1963872,4696,House,2025-04-03,Health and Human Services
+1963596,1453,House,2025-04-03,Commerce
+1963606,1453,House,2025-04-03,Commerce
+1964082,4682,Senate,2025-02-24,Health and Human Services
+1963900,1479,Senate,2025-03-10,Judiciary
+1963887,1453,House,2025-04-03,Commerce
+1917483,1469,House,2025-01-14,Ways and Means
+1963946,1479,Senate,2025-03-10,Judiciary
+1963956,1453,House,2025-04-03,Commerce
+1963831,4682,Senate,2025-02-24,Health and Human Services
+1963893,4682,Senate,2025-02-24,Health and Human Services
+1963969,1474,Senate,2025-03-10,Education
+1963969,1488,Senate,2025-04-08,Ways and Means
+1963940,1474,Senate,2025-03-10,Education
+1963784,1479,Senate,2025-03-17,Judiciary
+1963754,1472,Senate,2025-02-24,Commerce
+1964462,1452,House,2025-02-10,Appropriations
+1918981,1451,House,2025-01-14,Agriculture
+1964828,4696,House,2025-02-11,Health and Human Services
+1964970,1460,House,2025-02-11,Judiciary
+1964919,1460,House,2025-02-11,Judiciary
+1965029,1463,House,2025-02-11,Natural Resources
+1964999,1464,House,2025-02-11,Public Safety
+1964838,1466,House,2025-02-11,State Government
+1965022,1468,House,2025-02-11,Veterans Affairs
+1964788,1469,House,2025-02-11,Ways and Means
+1964949,1469,House,2025-02-11,Ways and Means
+1964939,1469,House,2025-02-11,Ways and Means
+1918561,1455,House,2025-01-14,Education
+1965026,1472,Senate,2025-02-24,Commerce
+1966427,1455,House,2025-02-12,Education
+1966314,1455,House,2025-02-12,Education
+1965978,1455,House,2025-02-12,Education
+1966347,1455,House,2025-02-12,Education
+1966471,1455,House,2025-02-12,Education
+1966053,1455,House,2025-02-12,Education
+1966265,4696,House,2025-02-12,Health and Human Services
+1966581,4696,House,2025-02-12,Health and Human Services
+1966034,4696,House,2025-02-12,Health and Human Services
+1918719,4696,House,2025-01-14,Health and Human Services
+1966562,4696,House,2025-02-12,Health and Human Services
+1966080,4696,House,2025-02-12,Health and Human Services
+1966234,4696,House,2025-02-12,Health and Human Services
+1966064,4696,House,2025-02-12,Health and Human Services
+1966144,4696,House,2025-02-12,Health and Human Services
+1966521,4696,House,2025-02-12,Health and Human Services
+1966488,4696,House,2025-02-12,Health and Human Services
+1966406,1460,House,2025-02-12,Judiciary
+1966643,4722,House,2025-02-12,Labor and Workforce
+1966248,4722,House,2025-02-12,Labor and Workforce
+1918692,4696,House,2025-01-14,Health and Human Services
+1966018,1464,House,2025-02-12,Public Safety
+1966114,1464,House,2025-02-12,Public Safety
+1966330,1466,House,2025-02-12,State Government
+1966596,1466,House,2025-02-12,State Government
+1966505,1466,House,2025-02-12,State Government
+1966006,4696,House,2025-02-12,Health and Human Services
+1966456,1460,House,2025-02-12,Judiciary
+1966218,1467,House,2025-02-12,Transportation
+1966550,1469,House,2025-02-12,Ways and Means
+1966188,1469,House,2025-02-12,Ways and Means
+1918997,1460,House,2025-01-14,Judiciary
+1966374,1469,House,2025-02-12,Ways and Means
+1966536,1469,House,2025-02-12,Ways and Means
+1966293,1469,House,2025-02-12,Ways and Means
+1966156,1479,Senate,2025-03-12,Judiciary
+1966200,4696,House,2025-02-12,Health and Human Services
+1966097,1464,House,2025-02-12,Public Safety
+1965992,1466,House,2025-02-12,State Government
+1968622,1451,House,2025-02-13,Agriculture
+1968572,1452,House,2025-02-13,Appropriations
+1918759,1462,House,2025-01-14,Local Government
+1968752,1453,House,2025-02-13,Commerce
+1968377,1455,House,2025-02-13,Education
+1968438,1460,House,2025-02-13,Judiciary
+1968794,1460,House,2025-02-13,Judiciary
+1968613,1460,House,2025-02-13,Judiciary
+1968613,4696,House,2025-02-17,Health and Human Services
+1968632,4722,House,2025-02-13,Labor and Workforce
+1968851,1466,House,2025-02-13,State Government
+1968832,1466,House,2025-02-13,State Government
+1968492,1463,House,2025-04-03,Natural Resources
+1968447,4696,House,2025-04-03,Health and Human Services
+1918505,1462,House,2025-01-14,Local Government
+1968687,1481,Senate,2025-03-12,Local Government
+1968859,4696,House,2025-04-03,Health and Human Services
+1968653,4682,Senate,2025-02-24,Health and Human Services
+1968386,4696,House,2025-05-15,Health and Human Services
+1968641,4682,Senate,2025-03-24,Health and Human Services
+1968721,4682,Senate,2025-03-13,Health and Human Services
+1968511,1463,House,2025-04-03,Natural Resources
+1968581,1474,Senate,2025-06-16,Education
+1918576,1462,House,2025-01-14,Local Government
+1968768,4682,Senate,2025-03-13,Health and Human Services
+1968411,1474,Senate,2025-02-24,Education
+1968702,1474,Senate,2025-03-12,Education
+1968803,1452,House,2025-02-13,Appropriations
+1968537,1486,Senate,2025-03-25,Transportation
+1968367,1485,Senate,2025-03-12,State Government
+1917267,1453,House,2025-01-14,Commerce
+1918669,1464,House,2025-01-14,Public Safety
+1968419,1466,House,2025-04-03,State Government
+1968842,1474,Senate,2025-03-19,Education
+1968819,5043,House,2025-04-03,Higher Education
+1969207,1460,House,2025-02-13,Judiciary
+1969228,1453,House,2025-04-03,Commerce
+1969374,1453,House,2025-02-13,Commerce
+1969038,4721,House,2025-02-13,Economic Growth and Technology
+1969018,1455,House,2025-02-13,Education
+1969879,4696,House,2025-02-13,Health and Human Services
+1968998,4696,House,2025-02-13,Health and Human Services
+1968998,1466,House,2026-02-05,State Government
+1918701,1464,House,2025-01-14,Public Safety
+1969485,4696,House,2025-02-13,Health and Human Services
+1969988,4696,House,2025-02-13,Health and Human Services
+1968894,4696,House,2025-02-13,Health and Human Services
+1969528,1460,House,2025-02-13,Judiciary
+1969057,1460,House,2025-02-13,Judiciary
+1969100,1462,House,2025-02-13,Local Government
+1969859,1466,House,2025-02-13,State Government
+1969969,1469,House,2025-02-13,Ways and Means
+1969418,1469,House,2025-02-13,Ways and Means
+1969186,1469,House,2025-02-13,Ways and Means
+1918938,1464,House,2025-01-14,Public Safety
+1969817,5043,House,2025-04-03,Higher Education
+1971963,4722,House,2025-02-17,Labor and Workforce
+1972140,1455,House,2025-02-17,Education
+1972536,4696,House,2025-02-17,Health and Human Services
+1972129,4696,House,2025-02-17,Health and Human Services
+1972237,4696,House,2025-02-17,Health and Human Services
+1972210,4696,House,2025-02-17,Health and Human Services
+1972333,4696,House,2025-02-17,Health and Human Services
+1972420,1460,House,2025-02-17,Judiciary
+1972477,1460,House,2025-02-17,Judiciary
+1918907,1464,House,2025-01-14,Public Safety
+1972183,1460,House,2025-02-17,Judiciary
+1972250,1460,House,2025-02-17,Judiciary
+1972196,4722,House,2025-02-17,Labor and Workforce
+1972101,1463,House,2025-02-17,Natural Resources
+1972449,1463,House,2025-02-17,Natural Resources
+1972577,1469,House,2025-02-17,Ways and Means
+1972114,1469,House,2025-02-17,Ways and Means
+1972278,1466,House,2025-02-17,State Government
+1972318,1460,House,2025-04-03,Judiciary
+1918650,1464,House,2025-01-14,Public Safety
+1972562,1474,Senate,2025-03-19,Education
+1972493,4683,Senate,2025-03-17,Workforce
+1972264,1466,House,2025-02-17,State Government
+1973075,1453,House,2025-02-18,Commerce
+1973067,4721,House,2025-02-18,Economic Growth and Technology
+1973248,1455,House,2025-02-18,Education
+1973083,1455,House,2025-02-18,Education
+1973365,1455,House,2025-02-18,Education
+1973102,1455,House,2025-02-18,Education
+1973275,4696,House,2025-02-18,Health and Human Services
+1918956,1464,House,2025-01-14,Public Safety
+1973226,4696,House,2025-02-18,Health and Human Services
+1973256,1460,House,2025-02-18,Judiciary
+1973405,1460,House,2025-02-18,Judiciary
+1973187,1460,House,2025-02-18,Judiciary
+1973133,1460,House,2025-02-18,Judiciary
+1973113,4722,House,2025-02-18,Labor and Workforce
+1973286,1462,House,2025-02-18,Local Government
+1973357,1464,House,2025-02-18,Public Safety
+1973386,1464,House,2025-02-18,Public Safety
+1973164,1466,House,2025-02-18,State Government
+1918737,1464,House,2025-01-14,Public Safety
+1974872,1455,House,2025-02-19,Education
+1974655,1455,House,2025-02-19,Education
+1974929,1460,House,2025-02-19,Judiciary
+1974965,1460,House,2025-02-19,Judiciary
+1975057,1460,House,2025-02-19,Judiciary
+1975192,4722,House,2025-02-19,Labor and Workforce
+1974701,1462,House,2025-02-19,Local Government
+1975162,1462,House,2025-02-19,Local Government
+1974687,1466,House,2025-02-19,State Government
+1974717,1468,House,2025-02-19,Veterans Affairs
+1919056,1464,House,2025-01-14,Public Safety
+1975037,1474,Senate,2025-03-26,Education
+1975085,1463,House,2025-04-03,Natural Resources
+1974981,1451,House,2025-02-19,Agriculture
+1975071,1453,House,2025-02-19,Commerce
+1974950,1455,House,2025-02-19,Education
+1974773,1460,House,2025-02-19,Judiciary
+1974793,4722,House,2025-02-19,Labor and Workforce
+1974807,1462,House,2025-02-19,Local Government
+1918768,1466,House,2025-01-14,State Government
+1974743,1463,House,2025-02-19,Natural Resources
+1974840,1466,House,2025-02-19,State Government
+1974840,1460,House,2025-03-03,Judiciary
+1975209,1466,House,2025-02-19,State Government
+1975209,1460,House,2025-03-03,Judiciary
+1975006,1466,House,2025-02-19,State Government
+1974885,1466,House,2025-02-19,State Government
+1974821,1469,House,2025-02-19,Ways and Means
+1975104,1451,House,2025-02-19,Agriculture
+1974761,4696,House,2025-02-19,Health and Human Services
+1976851,1451,House,2025-02-20,Agriculture
+1976926,4696,House,2025-02-20,Health and Human Services
+1918965,1466,House,2025-01-14,State Government
+1976668,1460,House,2025-02-20,Judiciary
+1976797,1460,House,2025-02-20,Judiciary
+1976717,1462,House,2025-02-20,Local Government
+1977121,1467,House,2025-02-20,Transportation
+1976651,1467,House,2025-02-20,Transportation
+1976907,1467,House,2025-02-20,Transportation
+1976661,1469,House,2025-02-20,Ways and Means
+1976974,1469,House,2025-02-20,Ways and Means
+1976935,1469,House,2025-02-20,Ways and Means
+1976723,1452,House,2025-02-20,Appropriations
+1917448,1453,House,2025-01-14,Commerce
+1918747,1467,House,2025-01-14,Transportation
+1977058,1453,House,2025-02-20,Commerce
+1976981,1455,House,2025-02-20,Education
+1977114,1455,House,2025-02-20,Education
+1976993,4696,House,2025-02-20,Health and Human Services
+1976750,5043,House,2025-02-20,Higher Education
+1976638,1463,House,2025-02-20,Natural Resources
+1977012,1464,House,2025-02-20,Public Safety
+1976967,1466,House,2025-02-20,State Government
+1976859,1469,House,2025-02-20,Ways and Means
+1977076,4682,Senate,2025-03-24,Health and Human Services
+1918799,1460,House,2025-01-14,Judiciary
+1976686,1485,Senate,2025-03-18,State Government
+1977031,1460,House,2025-02-20,Judiciary
+1976865,1474,Senate,2025-03-12,Education
+1976758,1474,Senate,2025-03-13,Education
+1976871,4682,Senate,2025-03-13,Health and Human Services
+1977070,1452,House,2025-02-20,Appropriations
+1976821,1452,House,2025-02-20,Appropriations
+1976886,1464,House,2025-02-20,Public Safety
+1918820,1464,House,2025-01-14,Public Safety
+1976893,1455,House,2025-04-03,Education
+1977045,1455,House,2025-04-03,Education
+1976627,1474,Senate,2025-03-19,Education
+1976829,1479,Senate,2025-03-13,Judiciary
+1976952,4682,Senate,2025-03-18,Health and Human Services
+1976644,1469,House,2025-02-20,Ways and Means
+1976900,1469,House,2025-02-20,Ways and Means
+1976732,1464,House,2025-04-03,Public Safety
+1977093,1467,House,2025-04-03,Transportation
+1918838,1467,House,2025-01-14,Transportation
+1976678,1479,Senate,2025-03-13,Judiciary
+1977128,1467,House,2025-04-03,Transportation
+1976709,1485,Senate,2025-03-05,State Government
+1976770,1486,Senate,2025-03-13,Transportation
+1976812,1452,House,2025-03-14,Appropriations
+1977734,1455,House,2025-02-20,Education
+1977259,1455,House,2025-02-20,Education
+1977693,1460,House,2025-02-20,Judiciary
+1977576,4722,House,2025-02-20,Labor and Workforce
+1977295,1464,House,2025-02-20,Public Safety
+1919025,1467,House,2025-01-14,Transportation
+1977553,1467,House,2025-02-20,Transportation
+1977279,1469,House,2025-02-20,Ways and Means
+1977375,1464,House,2025-04-03,Public Safety
+1977596,1455,House,2025-02-20,Education
+1977533,1485,Senate,2025-03-18,State Government
+1977616,1453,House,2025-04-03,Commerce
+1977633,1479,Senate,2025-03-13,Judiciary
+1977181,1485,Senate,2025-03-13,State Government
+1977239,1486,Senate,2025-03-13,Transportation
+1977220,1479,Senate,2025-03-13,Judiciary
+1918986,1464,House,2025-01-14,Public Safety
+1980990,1452,House,2025-02-24,Appropriations
+1981123,4721,House,2025-02-24,Economic Growth and Technology
+1980876,1455,House,2025-02-24,Education
+1980759,1455,House,2025-02-24,Education
+1980784,1455,House,2025-02-24,Education
+1980968,1455,House,2025-02-24,Education
+1980805,4696,House,2025-02-24,Health and Human Services
+1980805,1453,House,2025-02-24,Commerce
+1980737,1460,House,2025-02-24,Judiciary
+1981013,1460,House,2025-02-24,Judiciary
+1981104,1460,House,2025-02-24,Judiciary
+1919005,1469,House,2025-01-14,Ways and Means
+1980923,1460,House,2025-02-24,Judiciary
+1980715,1464,House,2025-02-24,Public Safety
+1980944,1466,House,2025-02-24,State Government
+1981082,1466,House,2025-02-24,State Government
+1980898,1466,House,2025-02-24,State Government
+1981034,1469,House,2025-02-24,Ways and Means
+1980852,1469,House,2025-02-24,Ways and Means
+1980828,1469,House,2025-02-24,Ways and Means
+1981059,1469,House,2025-02-24,Ways and Means
+1981378,1464,House,2025-04-03,Public Safety
+1919906,1466,House,2025-01-15,State Government
+1981398,1479,Senate,2025-03-24,Judiciary
+1981672,1479,Senate,2025-06-16,Judiciary
+1981361,1479,Senate,2025-03-24,Judiciary
+1981141,1479,Senate,2025-03-13,Judiciary
+1981690,1467,House,2025-04-03,Transportation
+1981245,5043,House,2025-04-03,Higher Education
+1981615,5043,House,2025-04-03,Higher Education
+1981288,5043,House,2025-04-03,Higher Education
+1981477,1472,Senate,2025-03-13,Commerce
+1981210,1474,Senate,2025-03-13,Education
+1981210,1488,Senate,2025-04-08,Ways and Means
+1919838,1453,House,2025-01-15,Commerce
+1981229,1463,House,2025-02-24,Natural Resources
+1981264,1452,House,2025-02-24,Appropriations
+1981413,1466,House,2025-02-24,State Government
+1982485,1452,House,2025-02-25,Appropriations
+1982502,1455,House,2025-02-25,Education
+1982693,1455,House,2025-02-25,Education
+1982563,1455,House,2025-02-25,Education
+1982369,4696,House,2025-02-25,Health and Human Services
+1982630,4696,House,2025-02-25,Health and Human Services
+1919610,4721,House,2025-01-15,Economic Growth and Technology
+1982606,4696,House,2025-02-25,Health and Human Services
+1982646,1460,House,2025-02-25,Judiciary
+1982435,1460,House,2025-02-25,Judiciary
+1982654,1460,House,2025-02-25,Judiciary
+1982345,1460,House,2025-02-25,Judiciary
+1982550,1466,House,2025-02-25,State Government
+1982308,1466,House,2025-02-25,State Government
+1982669,1466,House,2025-02-25,State Government
+1982353,1466,House,2025-02-25,State Government
+1982731,1467,House,2025-02-25,Transportation
+1917109,1453,House,2025-01-14,Commerce
+1919722,1455,House,2025-01-15,Education
+1982513,1469,House,2025-02-25,Ways and Means
+1982595,1469,House,2025-02-25,Ways and Means
+1982684,1479,Senate,2025-03-13,Judiciary
+1984352,1452,House,2025-02-26,Appropriations
+1984332,1452,House,2025-02-26,Appropriations
+1984184,1453,House,2025-02-26,Commerce
+1983915,1453,House,2025-02-26,Commerce
+1984267,4696,House,2025-02-26,Health and Human Services
+1984374,4696,House,2025-02-26,Health and Human Services
+1984245,1460,House,2025-02-26,Judiciary
+1919884,4696,House,2025-01-15,Health and Human Services
+1984288,1460,House,2025-02-26,Judiciary
+1984206,4722,House,2025-02-26,Labor and Workforce
+1983948,1464,House,2025-02-26,Public Safety
+1984225,1467,House,2025-02-26,Transportation
+1983992,1467,House,2025-02-26,Transportation
+1984013,1460,House,2025-02-26,Judiciary
+1984160,1469,House,2025-02-26,Ways and Means
+1983930,1467,House,2025-02-26,Transportation
+1984033,1467,House,2025-02-26,Transportation
+1919470,1460,House,2025-01-15,Judiciary
+1984058,1469,House,2025-02-26,Ways and Means
+1986772,1455,House,2025-02-27,Education
+1986682,1469,House,2025-02-27,Ways and Means
+1986370,4696,House,2025-05-15,Health and Human Services
+1986464,1469,House,2025-02-27,Ways and Means
+1986464,1488,Senate,2025-03-20,Ways and Means
+1988296,1469,House,2025-02-28,Ways and Means
+1988425,1452,House,2025-02-28,Appropriations
+1988184,1453,House,2025-02-28,Commerce
+1988385,4721,House,2025-02-28,Economic Growth and Technology
+1988263,1455,House,2025-02-28,Education
+1919700,1460,House,2025-01-15,Judiciary
+1988465,1467,House,2025-02-28,Transportation
+1988225,1467,House,2025-02-28,Transportation
+1988122,1467,House,2025-02-28,Transportation
+1988436,1469,House,2025-02-28,Ways and Means
+1988445,1469,House,2025-02-28,Ways and Means
+1988141,1464,House,2025-04-03,Public Safety
+1988373,1453,House,2025-04-03,Commerce
+1988201,1453,House,2025-04-03,Commerce
+1988214,1452,House,2025-03-03,Appropriations
+1988407,1472,Senate,2025-03-27,Commerce
+1919359,1460,House,2025-01-15,Judiciary
+1988248,1462,House,2025-04-03,Local Government
+1988343,1463,House,2025-04-03,Natural Resources
+1988397,4682,Senate,2025-03-17,Health and Human Services
+1988135,1479,Senate,2025-03-24,Judiciary
+1919491,1463,House,2025-01-15,Natural Resources
+1988474,1462,House,2025-04-03,Local Government
+1988164,1469,House,2025-02-28,Ways and Means
+1988389,1452,House,2025-02-28,Appropriations
+1988325,1452,House,2025-02-28,Appropriations
+1988432,1453,House,2025-02-28,Commerce
+1988159,1453,House,2025-02-28,Commerce
+1988416,1453,House,2025-02-28,Commerce
+1988333,4721,House,2025-02-28,Economic Growth and Technology
+1919746,1466,House,2025-01-15,State Government
+1988422,4696,House,2025-02-28,Health and Human Services
+1988357,4696,House,2025-02-28,Health and Human Services
+1988301,4696,House,2025-02-28,Health and Human Services
+1988377,4696,House,2025-02-28,Health and Human Services
+1988452,4696,House,2025-02-28,Health and Human Services
+1988090,5043,House,2025-02-28,Higher Education
+1988270,1460,House,2025-02-28,Judiciary
+1988310,1460,House,2025-02-28,Judiciary
+1988233,1460,House,2025-02-28,Judiciary
+1988275,1460,House,2025-02-28,Judiciary
+1919635,1455,House,2025-01-15,Education
+1988403,1460,House,2025-02-28,Judiciary
+1988174,1460,House,2025-02-28,Judiciary
+1988304,4722,House,2025-02-28,Labor and Workforce
+1988368,4722,House,2025-02-28,Labor and Workforce
+1988143,4722,House,2025-02-28,Labor and Workforce
+1988314,4722,House,2025-02-28,Labor and Workforce
+1988414,4722,House,2025-02-28,Labor and Workforce
+1988481,4722,House,2025-02-28,Labor and Workforce
+1988354,1462,House,2025-02-28,Local Government
+1988112,1462,House,2025-02-28,Local Government
+1922937,1455,House,2025-01-16,Education
+1988107,1466,House,2025-02-28,State Government
+1988455,1466,House,2025-02-28,State Government
+1988189,1466,House,2025-02-28,State Government
+1988115,1466,House,2025-02-28,State Government
+1988191,1466,House,2025-02-28,State Government
+1988080,1466,House,2025-02-28,State Government
+1988330,1466,House,2025-02-28,State Government
+1988133,1466,House,2025-02-28,State Government
+1988099,1466,House,2025-02-28,State Government
+1988179,1466,House,2025-02-28,State Government
+1922660,1455,House,2025-01-16,Education
+1922660,1466,House,2025-01-21,State Government
+1988221,1466,House,2025-02-28,State Government
+1988209,1466,House,2025-02-28,State Government
+1988236,1468,House,2025-02-28,Veterans Affairs
+1988322,1469,House,2025-02-28,Ways and Means
+1988479,1469,House,2025-02-28,Ways and Means
+1988094,1469,House,2025-02-28,Ways and Means
+1988265,1469,House,2025-02-28,Ways and Means
+1988348,1467,House,2025-04-03,Transportation
+1988170,4696,House,2025-04-03,Health and Human Services
+1917320,1453,House,2025-01-14,Commerce
+1923099,4696,House,2025-01-16,Health and Human Services
+1923099,1453,House,2025-01-16,Commerce
+1988104,1466,House,2025-04-03,State Government
+1988392,4696,House,2025-04-03,Health and Human Services
+1988126,1474,Senate,2025-03-10,Education
+1988257,1485,Senate,2025-03-18,State Government
+1988366,1464,House,2025-04-03,Public Safety
+1988366,1452,House,2026-02-18,Appropriations
+1988229,1485,Senate,2025-03-25,State Government
+1989923,1452,House,2025-03-03,Appropriations
+1989807,4696,House,2025-03-03,Health and Human Services
+1989626,1460,House,2025-03-03,Judiciary
+1923213,1464,House,2025-01-16,Public Safety
+1989961,2443,Senate,2025-03-17,Natural Resources and Environment
+1989913,1460,House,2025-03-03,Judiciary
+1989640,1460,House,2025-03-03,Judiciary
+1989714,1463,House,2025-03-03,Natural Resources
+1989683,1466,House,2025-03-03,State Government
+1990081,1453,House,2025-03-03,Commerce
+1989778,1466,House,2025-03-03,State Government
+1989794,1466,House,2025-03-03,State Government
+1989728,1466,House,2025-03-03,State Government
+1923015,1464,House,2025-01-16,Public Safety
+1990023,1466,House,2025-03-03,State Government
+1990803,1469,House,2025-03-04,Ways and Means
+1990774,1456,House,2025-03-04,Environmental Protection
+1990612,1464,House,2025-03-04,Public Safety
+1990574,1452,House,2025-03-04,Appropriations
+1990880,1452,House,2025-03-04,Appropriations
+1990831,1453,House,2025-03-04,Commerce
+1990705,1464,House,2025-03-04,Public Safety
+1990661,1467,House,2025-03-04,Transportation
+1923060,1467,House,2025-01-16,Transportation
+1990546,1455,House,2025-03-04,Education
+1990698,4696,House,2025-03-04,Health and Human Services
+1990641,1460,House,2025-03-04,Judiciary
+1990907,1455,House,2025-03-04,Education
+1990650,1455,House,2025-03-04,Education
+1990850,1453,House,2025-03-04,Commerce
+1991982,1453,House,2025-03-05,Commerce
+1991960,1455,House,2025-03-05,Education
+1991960,1452,House,2025-03-06,Appropriations
+1991693,4696,House,2025-03-05,Health and Human Services
+1991961,4696,House,2025-03-05,Health and Human Services
+1922980,1467,House,2025-01-16,Transportation
+1991834,1460,House,2025-03-05,Judiciary
+1991614,1460,House,2025-03-05,Judiciary
+1991811,4722,House,2025-03-05,Labor and Workforce
+1991936,1462,House,2025-03-05,Local Government
+1991637,1462,House,2025-03-05,Local Government
+1991850,1462,House,2025-03-05,Local Government
+1991932,1464,House,2025-03-05,Public Safety
+1991899,1464,House,2025-03-05,Public Safety
+1991673,1464,House,2025-03-05,Public Safety
+1991733,1466,House,2025-03-05,State Government
+1923140,1469,House,2025-01-16,Ways and Means
+1991617,1468,House,2025-03-05,Veterans Affairs
+1991966,1469,House,2025-03-05,Ways and Means
+1991843,1469,House,2025-03-05,Ways and Means
+1991651,1469,House,2025-03-05,Ways and Means
+1991699,1452,House,2025-03-05,Appropriations
+1991817,1452,House,2025-03-05,Appropriations
+1991928,1452,House,2025-03-05,Appropriations
+1991865,1452,House,2025-03-05,Appropriations
+1991971,1469,House,2025-03-05,Ways and Means
+1991740,1469,House,2025-03-05,Ways and Means
+1922703,1455,House,2025-01-16,Education
+1991665,1469,House,2025-03-05,Ways and Means
+1991832,1469,House,2025-03-05,Ways and Means
+1991677,1469,House,2025-03-05,Ways and Means
+1991631,1469,House,2025-03-05,Ways and Means
+1991715,1464,House,2025-04-03,Public Safety
+1991626,1467,House,2025-05-15,Transportation
+1991840,1486,Senate,2025-03-26,Transportation
+1991809,1466,House,2025-05-15,State Government
+1991752,1466,House,2025-04-03,State Government
+1922864,4696,House,2025-01-16,Health and Human Services
+1991972,1464,House,2025-04-03,Public Safety
+1991876,1469,House,2025-03-05,Ways and Means
+1991910,1460,House,2025-04-03,Judiciary
+1991950,1462,House,2025-04-03,Local Government
+1991874,4696,House,2025-04-03,Health and Human Services
+1991979,1486,Senate,2025-03-18,Transportation
+1991906,1487,Senate,2025-03-18,Veterans Affairs
+1922623,1464,House,2025-01-16,Public Safety
+1991717,1460,House,2025-04-03,Judiciary
+1991858,1453,House,2025-04-03,Commerce
+1991885,1474,Senate,2025-03-27,Education
+1991645,1467,House,2025-04-03,Transportation
+1991645,1486,Senate,2026-03-09,Transportation
+1991922,1455,House,2025-04-03,Education
+1922818,1467,House,2025-01-16,Transportation
+1991803,1460,House,2025-04-03,Judiciary
+1991757,1464,House,2025-04-03,Public Safety
+1991853,1479,Senate,2025-03-27,Judiciary
+1991636,1479,Senate,2025-03-18,Judiciary
+1991845,1469,House,2025-03-05,Ways and Means
+1991783,1469,House,2025-03-05,Ways and Means
+1991792,1452,House,2025-03-05,Appropriations
+1991942,1469,House,2025-03-05,Ways and Means
+1991883,1469,House,2025-03-05,Ways and Means
+1991762,1469,House,2025-03-05,Ways and Means
+1917559,1455,House,2025-01-14,Education
+1922546,1455,House,2025-01-16,Education
+1991777,1469,House,2025-03-05,Ways and Means
+1991652,4696,House,2025-04-03,Health and Human Services
+1991685,1460,House,2025-04-03,Judiciary
+1991983,4722,House,2025-03-05,Labor and Workforce
+1991608,1485,Senate,2025-03-24,State Government
+1991953,4682,Senate,2025-03-20,Health and Human Services
+1991787,4682,Senate,2025-03-25,Health and Human Services
+1993461,1453,House,2025-03-06,Commerce
+1993186,1453,House,2025-03-06,Commerce
+1922584,1460,House,2025-01-16,Judiciary
+1993125,1455,House,2025-03-06,Education
+1993346,1455,House,2025-03-06,Education
+1993302,1455,House,2025-03-06,Education
+1993474,4696,House,2025-03-06,Health and Human Services
+1993116,4696,House,2025-03-06,Health and Human Services
+1993410,4696,House,2025-03-06,Health and Human Services
+1993249,1460,House,2025-03-06,Judiciary
+1993289,1460,House,2025-03-06,Judiciary
+1993315,1466,House,2025-03-06,State Government
+1993105,1466,House,2025-03-06,State Government
+1922741,1466,House,2025-01-16,State Government
+1993272,1466,House,2025-03-06,State Government
+1993361,1466,House,2025-03-06,State Government
+1993134,1467,House,2025-03-06,Transportation
+1993399,1468,House,2025-03-06,Veterans Affairs
+1993391,1460,House,2025-05-15,Judiciary
+1993483,1479,Senate,2025-03-27,Judiciary
+1993282,1479,Senate,2025-03-27,Judiciary
+1994630,4696,House,2025-03-07,Health and Human Services
+1994441,1460,House,2025-03-07,Judiciary
+1926907,1460,House,2025-01-17,Judiciary
+1994621,1466,House,2025-03-07,State Government
+1994704,1469,House,2025-03-07,Ways and Means
+1994610,1469,House,2025-03-07,Ways and Means
+1994564,1469,House,2025-03-07,Ways and Means
+1994436,1469,House,2025-03-07,Ways and Means
+1994653,1469,House,2025-03-17,Ways and Means
+1994480,1452,House,2025-03-07,Appropriations
+1994498,1453,House,2025-03-07,Commerce
+1994506,1466,House,2025-03-07,State Government
+1926933,1464,House,2025-01-17,Public Safety
+1994532,4696,House,2025-05-15,Health and Human Services
+1994689,1463,House,2025-05-15,Natural Resources
+1994729,1455,House,2025-04-03,Education
+1994714,1452,House,2025-03-14,Appropriations
+1994540,1463,House,2025-05-15,Natural Resources
+1994462,1486,Senate,2025-03-20,Transportation
+1994592,1464,House,2025-05-15,Public Safety
+1926968,4721,House,2025-01-17,Economic Growth and Technology
+1994616,1464,House,2025-05-15,Public Safety
+1994748,1470,Senate,2025-06-16,Agriculture
+1994445,1460,House,2025-04-03,Judiciary
+1994445,1479,Senate,2026-03-18,Judiciary
+1994459,5043,House,2025-04-03,Higher Education
+1994519,5043,House,2025-04-03,Higher Education
+1994737,1474,Senate,2025-03-19,Education
+1994581,1474,Senate,2025-03-24,Education
+1994685,1455,House,2025-04-03,Education
+1926918,1460,House,2025-01-17,Judiciary
+1994670,1472,Senate,2025-03-20,Commerce
+1994720,1463,House,2025-04-03,Natural Resources
+1994751,1479,Senate,2025-03-27,Judiciary
+1994723,1463,House,2025-04-03,Natural Resources
+1994723,2443,Senate,2026-03-02,Natural Resources and Environment
+1994573,4689,Senate,2025-06-16,Technology
+1994627,1474,Senate,2025-03-19,Education
+1994453,1463,House,2025-04-03,Natural Resources
+1994640,5043,House,2025-04-03,Higher Education
+1994755,1455,House,2025-04-03,Education
+1994549,1479,Senate,2025-03-20,Judiciary
+1927082,1467,House,2025-01-17,Transportation
+1994489,1474,Senate,2025-03-19,Education
+1994699,1479,Senate,2025-03-25,Judiciary
+1994484,1472,Senate,2025-03-26,Commerce
+1994432,1452,House,2025-03-17,Appropriations
+1994656,1472,Senate,2025-03-20,Commerce
+1994680,1466,House,2025-04-03,State Government
+1994450,1453,House,2025-04-03,Commerce
+1926997,1455,House,2025-01-17,Education
+1994475,1455,House,2025-04-03,Education
+1994543,1463,House,2025-05-15,Natural Resources
+1994667,1452,House,2025-03-07,Appropriations
+1994503,1452,House,2025-03-07,Appropriations
+1994468,1474,Senate,2025-03-27,Education
+1994527,2443,Senate,2025-03-25,Natural Resources and Environment
+1994662,1486,Senate,2025-03-20,Transportation
+1994428,4682,Senate,2025-03-25,Health and Human Services
+1994495,1455,House,2025-04-03,Education
+1994586,4683,Senate,2025-03-24,Workforce
+1927046,1464,House,2025-01-17,Public Safety
+1994576,1455,House,2025-04-03,Education
+1994742,1463,House,2025-04-03,Natural Resources
+1994733,1452,House,2025-03-14,Appropriations
+1994695,1481,Senate,2025-03-20,Local Government
+1994558,1486,Senate,2025-03-20,Transportation
+1994711,1467,House,2025-04-03,Transportation
+1994521,1467,House,2025-04-03,Transportation
+1996249,1455,House,2025-04-03,Education
+1996409,1479,Senate,2025-03-31,Judiciary
+1917398,1455,House,2025-01-14,Education
+1926983,1466,House,2025-01-17,State Government
+1996287,1455,House,2025-04-03,Education
+1996349,1479,Senate,2025-03-25,Judiciary
+1996577,1468,House,2025-04-03,Veterans Affairs
+1996590,1481,Senate,2025-03-27,Local Government
+1996529,1486,Senate,2025-03-26,Transportation
+1996189,1452,House,2025-03-14,Appropriations
+1996223,1455,House,2025-04-03,Education
+1996420,1486,Senate,2025-03-31,Transportation
+1996397,1452,House,2025-03-10,Appropriations
+1996201,1452,House,2025-03-10,Appropriations
+1927059,1466,House,2025-01-17,State Government
+1996215,1468,House,2025-03-10,Veterans Affairs
+1996470,1469,House,2025-03-10,Ways and Means
+1999598,1452,House,2025-03-11,Appropriations
+1999563,1452,House,2025-03-11,Appropriations
+1999660,1455,House,2025-03-11,Education
+1999500,1460,House,2025-03-11,Judiciary
+1999630,1469,House,2025-03-11,Ways and Means
+1999532,1467,House,2025-04-03,Transportation
+1999532,1479,Senate,2026-03-05,Judiciary
+1999468,1486,Senate,2025-03-26,Transportation
+1999691,4682,Senate,2025-03-26,Health and Human Services
+1927016,1469,House,2025-01-17,Ways and Means
+2003591,1452,House,2025-03-12,Appropriations
+2004150,1464,House,2025-04-03,Public Safety
+2004483,1460,House,2025-04-03,Judiciary
+2002478,1460,House,2025-04-03,Judiciary
+2002255,1479,Senate,2025-03-26,Judiciary
+2001697,1479,Senate,2025-03-26,Judiciary
+2002811,1456,House,2025-04-03,Environmental Protection
+2003370,1455,House,2025-04-03,Education
+1931592,1453,House,2025-01-21,Commerce
+1931592,1466,House,2025-01-21,State Government
+2002032,1466,House,2025-04-03,State Government
+2002589,1468,House,2025-03-12,Veterans Affairs
+2002364,1479,Senate,2025-03-31,Judiciary
+2003258,4682,Senate,2025-03-26,Health and Human Services
+2003035,1452,House,2025-03-12,Appropriations
+2004040,1464,House,2025-04-03,Public Safety
+2004374,1462,House,2025-04-03,Local Government
+2001920,1479,Senate,2025-03-27,Judiciary
+2000804,1464,House,2025-04-03,Public Safety
+2003927,1460,House,2025-04-03,Judiciary
+1931193,1469,House,2025-01-21,Ways and Means
+2001585,1479,Senate,2025-03-27,Judiciary
+2001138,1452,House,2025-03-12,Appropriations
+2003147,1452,House,2025-03-12,Appropriations
+2000692,1472,Senate,2025-03-27,Commerce
+2002145,1460,House,2025-04-03,Judiciary
+2004261,1479,Senate,2025-03-25,Judiciary
+2000475,1479,Senate,2025-03-27,Judiciary
+2001360,1481,Senate,2025-03-31,Local Government
+1931472,1463,House,2025-01-21,Natural Resources
+2001809,4696,House,2025-04-03,Health and Human Services
+2004886,1452,House,2025-03-12,Appropriations
+2005318,4682,Senate,2025-03-27,Health and Human Services
+2005173,1485,Senate,2025-03-26,State Government
+2005033,1466,House,2025-04-03,State Government
+2005456,1479,Senate,2025-03-31,Judiciary
+2005723,1452,House,2025-03-13,Appropriations
+2005852,1469,House,2025-03-13,Ways and Means
+2006103,4696,House,2025-03-13,Health and Human Services
+1934462,1455,House,2025-01-22,Education
+2006350,1469,House,2025-03-13,Ways and Means
+2006350,1488,Senate,2025-06-16,Ways and Means
+2006473,1469,House,2025-03-13,Ways and Means
+2009035,1469,House,2025-03-17,Ways and Means
+2009124,1469,House,2025-03-17,Ways and Means
+2008947,1469,House,2025-03-17,Ways and Means
+2009215,1469,House,2025-03-17,Ways and Means
+2009302,1469,House,2025-03-17,Ways and Means
+2010134,1469,House,2025-03-18,Ways and Means
+2011058,1469,House,2025-03-19,Ways and Means
+2011643,1485,Senate,2025-03-27,State Government
+1934176,1455,House,2025-01-22,Education
+2011999,1452,House,2025-03-20,Appropriations
+2011999,1471,Senate,2025-06-16,Appropriations
+2012281,1452,House,2025-03-21,Appropriations
+2012281,1467,House,2025-05-15,Transportation
+2012309,1452,House,2025-03-21,Appropriations
+2012334,1469,House,2025-03-21,Ways and Means
+2012358,1469,House,2025-03-21,Ways and Means
+2012358,1488,Senate,2025-05-12,Ways and Means
+2013125,1469,House,2025-03-24,Ways and Means
+2013366,1469,House,2025-03-24,Ways and Means
+2016048,1452,House,2025-03-27,Appropriations
+2016048,1471,Senate,2025-04-23,Appropriations
+2016010,1469,House,2025-03-27,Ways and Means
+2016010,1488,Senate,2025-04-22,Ways and Means
+2016010,4682,Senate,2026-01-14,Health and Human Services
+2016010,1488,Senate,2026-03-23,Ways and Means
+2016030,1469,House,2025-03-27,Ways and Means
+2016030,1488,Senate,2025-04-15,Ways and Means
+1934438,1464,House,2025-01-22,Public Safety
+2015995,1469,House,2025-03-27,Ways and Means
+2016832,1460,House,2025-03-31,Judiciary
+2017808,1469,House,2025-04-01,Ways and Means
+2019649,1469,House,2025-04-03,Ways and Means
+2021208,1469,House,2025-04-07,Ways and Means
+2021158,1469,House,2025-04-07,Ways and Means
+2021158,1488,Senate,2025-06-16,Ways and Means
+2021123,1469,House,2025-04-07,Ways and Means
+2021123,1488,Senate,2025-04-28,Ways and Means
+2021123,1472,Senate,2026-01-14,Commerce
+2021043,1469,House,2025-04-07,Ways and Means
+2021220,1469,House,2025-04-07,Ways and Means
+2021220,1488,Senate,2025-04-23,Ways and Means
+2021072,1469,House,2025-04-07,Ways and Means
+2021072,1488,Senate,2025-04-21,Ways and Means
+2021072,1470,Senate,2026-03-03,Agriculture
+1933996,1466,House,2025-01-22,State Government
+2021050,1469,House,2025-04-07,Ways and Means
+2021050,1472,Senate,2025-06-16,Commerce
+2021108,1469,House,2025-04-07,Ways and Means
+2021108,1488,Senate,2025-04-23,Ways and Means
+2021147,1469,House,2025-04-07,Ways and Means
+2021147,1488,Senate,2025-06-16,Ways and Means
+2021083,1469,House,2025-04-07,Ways and Means
+2021083,1466,House,2025-05-15,State Government
+2021098,1469,House,2025-04-07,Ways and Means
+2021198,1469,House,2025-04-07,Ways and Means
+2021198,1488,Senate,2025-04-21,Ways and Means
+2021198,4682,Senate,2026-01-14,Health and Human Services
+2021131,1469,House,2025-04-07,Ways and Means
+2021131,1488,Senate,2025-04-21,Ways and Means
+2021182,1469,House,2025-04-07,Ways and Means
+2021182,1488,Senate,2025-04-22,Ways and Means
+2021060,1469,House,2025-04-07,Ways and Means
+2021385,1469,House,2025-04-08,Ways and Means
+1917062,1463,House,2025-01-14,Natural Resources
+1988244,1460,House,2025-02-28,Judiciary
+1988203,1466,House,2025-04-03,State Government
+1988470,1466,House,2025-02-28,State Government
+1919517,1463,House,2025-01-15,Natural Resources
+2072307,1466,House,2026-01-13,State Government
+2072402,1466,House,2026-01-13,State Government
+2078092,1466,House,2026-01-14,State Government
+2093520,1466,House,2026-01-26,State Government
+2095545,1460,House,2026-01-28,Judiciary
+2104715,1466,House,2026-02-03,State Government
+2110614,1456,House,2026-02-06,Environmental Protection
+2112804,4722,House,2026-02-10,Labor and Workforce
+2117363,1466,House,2026-02-16,State Government
+2117324,1466,House,2026-02-16,State Government
+2117249,1466,House,2026-02-16,State Government
+1948170,1456,House,2025-01-30,Environmental Protection
+1948211,1463,House,2025-01-30,Natural Resources
+1947850,1466,House,2025-01-30,State Government
+1958649,1466,House,2025-02-06,State Government
+1968487,1463,House,2025-04-03,Natural Resources
+1982396,1466,House,2025-02-25,State Government
+1919015,4696,House,2025-01-14,Health and Human Services
+1919380,4696,House,2025-01-15,Health and Human Services
+1945738,1453,House,2025-01-29,Commerce
+1945523,1450,House,2025-01-29,Administration and Rules
+1945635,1450,House,2025-01-29,Administration and Rules
+1946149,1463,House,2025-01-29,Natural Resources
+1946727,1464,House,2025-01-29,Public Safety
+1947942,1455,House,2025-01-30,Education
+1947859,1455,House,2025-01-30,Education
+1948679,1455,House,2025-01-30,Education
+1949068,1455,House,2025-01-30,Education
+1949031,1466,House,2025-01-30,State Government
+1919563,1460,House,2025-01-15,Judiciary
+1948492,1466,House,2025-01-30,State Government
+1948380,1466,House,2025-01-30,State Government
+1948528,1466,House,2025-01-30,State Government
+1948990,1466,House,2025-01-30,State Government
+1948421,4722,House,2025-01-30,Labor and Workforce
+1951410,1460,House,2025-02-03,Judiciary
+1951696,1460,House,2025-02-03,Judiciary
+1951756,1460,House,2025-02-03,Judiciary
+1951462,1460,House,2025-02-03,Judiciary
+1951612,1466,House,2025-02-03,State Government
+1919861,1460,House,2025-01-15,Judiciary
+1951631,1466,House,2025-02-03,State Government
+1951831,4696,House,2025-02-03,Health and Human Services
+1952228,4696,House,2025-02-03,Health and Human Services
+1956443,1453,House,2025-02-05,Commerce
+1956104,1464,House,2025-02-05,Public Safety
+1956514,1453,House,2025-02-05,Commerce
+1957001,4721,House,2025-02-05,Economic Growth and Technology
+1956726,4721,House,2025-02-05,Economic Growth and Technology
+1957210,4721,House,2025-02-05,Economic Growth and Technology
+1956657,4721,House,2025-02-05,Economic Growth and Technology
+1919583,1460,House,2025-01-15,Judiciary
+1956934,4721,House,2025-02-05,Economic Growth and Technology
+1957277,1451,House,2025-02-05,Agriculture
+1956864,1451,House,2025-02-05,Agriculture
+1959101,1467,House,2025-02-06,Transportation
+1958787,1467,House,2025-02-06,Transportation
+1958700,1467,House,2025-02-06,Transportation
+1958867,1467,House,2025-02-06,Transportation
+1959169,1455,House,2025-02-06,Education
+1960075,1452,House,2025-02-06,Appropriations
+1960472,1460,House,2025-02-06,Judiciary
+1919425,1460,House,2025-01-15,Judiciary
+1960641,1460,House,2025-02-06,Judiciary
+1960807,1460,House,2025-02-06,Judiciary
+1960972,1455,House,2025-02-06,Education
+1964048,1451,House,2025-02-10,Agriculture
+1965009,1467,House,2025-02-11,Transportation
+1964931,4696,House,2025-02-11,Health and Human Services
+1964988,4696,House,2025-02-11,Health and Human Services
+1965067,1455,House,2025-02-11,Education
+1965401,1453,House,2025-02-11,Commerce
+1965104,1453,House,2025-02-11,Commerce
+1919653,1460,House,2025-01-15,Judiciary
+1965334,1453,House,2025-02-11,Commerce
+1965186,1453,House,2025-02-11,Commerce
+1965297,5043,House,2025-02-11,Higher Education
+1965214,4696,House,2025-02-11,Health and Human Services
+1965270,1462,House,2025-02-11,Local Government
+1965255,1455,House,2025-02-11,Education
+1965242,1455,House,2025-02-11,Education
+1965282,1455,House,2025-02-11,Education
+1965225,1455,House,2025-02-11,Education
+1965617,1460,House,2025-02-11,Judiciary
+1919402,1460,House,2025-01-15,Judiciary
+1965682,1460,House,2025-02-11,Judiciary
+1965551,1460,House,2025-02-11,Judiciary
+1966656,1462,House,2025-02-12,Local Government
+1967471,1463,House,2025-02-12,Natural Resources
+1967209,1460,House,2025-02-12,Judiciary
+1967282,1451,House,2025-02-12,Agriculture
+1967328,1464,House,2025-02-12,Public Safety
+1967352,1460,House,2025-02-12,Judiciary
+1967158,1460,House,2025-02-12,Judiciary
+1967497,1467,House,2025-02-12,Transportation
+1919792,1460,House,2025-01-15,Judiciary
+1967115,1467,House,2025-02-12,Transportation
+1969443,1464,House,2025-02-13,Public Safety
+1969164,1464,House,2025-02-13,Public Safety
+1969903,1466,House,2025-02-13,State Government
+1968935,1467,House,2025-02-13,Transportation
+1969122,1466,House,2025-02-13,State Government
+1969773,1466,House,2025-02-13,State Government
+1969751,1466,House,2025-02-13,State Government
+1969927,1466,House,2025-02-13,State Government
+1969794,1467,House,2025-02-13,Transportation
+1919540,4722,House,2025-01-15,Labor and Workforce
+1969614,1460,House,2025-02-13,Judiciary
+1972550,1460,House,2025-02-17,Judiciary
+1972435,1453,House,2025-02-17,Commerce
+1972506,1453,House,2025-02-17,Commerce
+1972521,1453,House,2025-02-17,Commerce
+1972600,4721,House,2025-02-17,Economic Growth and Technology
+1972391,4696,House,2025-02-17,Health and Human Services
+1972305,1460,House,2025-02-17,Judiciary
+1972222,1460,House,2025-02-17,Judiciary
+1972169,1460,House,2025-02-17,Judiciary
+1919771,1453,House,2025-01-15,Commerce
+1972377,1453,House,2025-02-17,Commerce
+1972590,4696,House,2025-02-17,Health and Human Services
+1973397,1462,House,2025-02-18,Local Government
+1973309,1462,House,2025-02-18,Local Government
+1973195,1463,House,2025-02-18,Natural Resources
+1973092,1463,House,2025-02-18,Natural Resources
+1973216,1464,House,2025-02-18,Public Safety
+1973267,1464,House,2025-02-18,Public Safety
+1973207,1464,House,2025-02-18,Public Safety
+1973173,1464,House,2025-02-18,Public Safety
+1918571,1455,House,2025-01-14,Education
+1919815,1460,House,2025-01-15,Judiciary
+1973349,1464,House,2025-02-18,Public Safety
+1973335,1464,House,2025-02-18,Public Safety
+1973296,1467,House,2025-02-18,Transportation
+1973414,1467,House,2025-02-18,Transportation
+1973651,1462,House,2025-02-18,Local Government
+1973508,1462,House,2025-02-18,Local Government
+1973693,1453,House,2025-02-18,Commerce
+1974670,1462,House,2025-02-19,Local Government
+1974854,1462,House,2025-02-19,Local Government
+1975463,4696,House,2025-02-19,Health and Human Services
+1920190,1464,House,2025-01-15,Public Safety
+1975580,4696,House,2025-02-19,Health and Human Services
+1975603,1460,House,2025-02-19,Judiciary
+1975267,1460,House,2025-02-19,Judiciary
+1975412,1460,House,2025-02-19,Judiciary
+1975533,1463,House,2025-02-19,Natural Resources
+1976839,4696,House,2025-02-20,Health and Human Services
+1976803,4696,House,2025-02-20,Health and Human Services
+1977674,1455,House,2025-02-20,Education
+1977163,1455,House,2025-02-20,Education
+1977334,1455,House,2025-02-20,Education
+1920411,1464,House,2025-01-15,Public Safety
+1977654,1455,House,2025-02-20,Education
+1977317,1469,House,2025-02-20,Ways and Means
+1977931,1469,House,2025-02-20,Ways and Means
+1978116,1469,House,2025-02-20,Ways and Means
+1977998,1469,House,2025-02-20,Ways and Means
+1977808,1469,House,2025-02-20,Ways and Means
+1977799,1469,House,2025-02-20,Ways and Means
+1977877,1469,House,2025-02-20,Ways and Means
+1977866,1469,House,2025-02-20,Ways and Means
+1977945,1469,House,2025-02-20,Ways and Means
+1920479,1464,House,2025-01-15,Public Safety
+1977887,1469,House,2025-02-20,Ways and Means
+1978085,1469,House,2025-02-20,Ways and Means
+1977823,1469,House,2025-02-20,Ways and Means
+1977899,1469,House,2025-02-20,Ways and Means
+1977784,1469,House,2025-02-20,Ways and Means
+1978055,1469,House,2025-02-20,Ways and Means
+1977843,1469,House,2025-02-20,Ways and Means
+1978099,1469,House,2025-02-20,Ways and Means
+1978032,1469,House,2025-02-20,Ways and Means
+1978067,1469,House,2025-02-20,Ways and Means
+1920054,1464,House,2025-01-15,Public Safety
+1978021,1469,House,2025-02-20,Ways and Means
+1978109,4696,House,2025-02-20,Health and Human Services
+1977922,1460,House,2025-02-20,Judiciary
+1981654,1468,House,2025-02-24,Veterans Affairs
+1981554,1468,House,2025-02-24,Veterans Affairs
+1981633,1466,House,2025-02-24,State Government
+1981538,1462,House,2025-02-24,Local Government
+1981499,1466,House,2025-02-24,State Government
+1982447,4696,House,2025-02-25,Health and Human Services
+1982575,4696,House,2025-02-25,Health and Human Services
+1920340,1464,House,2025-01-15,Public Safety
+1982295,1462,House,2025-02-25,Local Government
+1982316,1463,House,2025-02-25,Natural Resources
+1982524,1466,House,2025-02-25,State Government
+1982383,1463,House,2025-02-25,Natural Resources
+1982738,1463,House,2025-02-25,Natural Resources
+1982331,1463,House,2025-02-25,Natural Resources
+1982981,1453,House,2025-02-25,Commerce
+1982840,1463,House,2025-02-25,Natural Resources
+1982793,1463,House,2025-02-25,Natural Resources
+1984734,1460,House,2025-02-26,Judiciary
+1920770,4722,House,2025-01-15,Labor and Workforce
+1985622,1460,House,2025-02-26,Judiciary
+1986651,1460,House,2025-02-27,Judiciary
+1986560,1460,House,2025-02-27,Judiciary
+1986527,1460,House,2025-02-27,Judiciary
+1986588,1460,House,2025-02-27,Judiciary
+1986985,1466,House,2025-02-27,State Government
+1987604,1466,House,2025-02-27,State Government
+1987294,4696,House,2025-02-27,Health and Human Services
+1987695,4696,House,2025-02-27,Health and Human Services
+1987778,1469,House,2025-02-27,Ways and Means
+1921585,1468,House,2025-01-15,Veterans Affairs
+1987829,1469,House,2025-02-27,Ways and Means
+1987640,1469,House,2025-02-27,Ways and Means
+1987804,1469,House,2025-02-27,Ways and Means
+1987724,1469,House,2025-02-27,Ways and Means
+1987750,1469,House,2025-02-27,Ways and Means
+1989589,1463,House,2025-03-03,Natural Resources
+1989898,1455,House,2025-03-03,Education
+1989741,1455,House,2025-03-03,Education
+1989614,1455,House,2025-03-03,Education
+1989976,1464,House,2025-03-03,Public Safety
+1920927,1468,House,2025-01-15,Veterans Affairs
+1989885,1464,House,2025-03-03,Public Safety
+1989755,1466,House,2025-03-03,State Government
+1990744,1455,House,2025-03-04,Education
+1990932,1455,House,2025-03-04,Education
+1990890,4696,House,2025-03-04,Health and Human Services
+1990537,1460,House,2025-03-04,Judiciary
+1990925,1460,House,2025-03-04,Judiciary
+1990813,1460,House,2025-03-04,Judiciary
+1990593,1460,House,2025-03-04,Judiciary
+1990483,1464,House,2025-03-04,Public Safety
+1921420,1464,House,2025-01-15,Public Safety
+1990670,1464,House,2025-03-04,Public Safety
+1990842,1466,House,2025-03-04,State Government
+1990491,1466,House,2025-03-04,State Government
+1990564,1467,House,2025-03-04,Transportation
+1990915,4721,House,2025-03-04,Economic Growth and Technology
+1990900,1462,House,2025-03-04,Local Government
+1990763,1462,House,2025-03-04,Local Government
+1990690,1462,House,2025-03-04,Local Government
+1991118,1466,House,2025-03-04,State Government
+1991708,1466,House,2025-03-05,State Government
+1918790,1455,House,2025-01-14,Education
+1921090,1455,House,2025-01-15,Education
+1991748,1460,House,2025-03-05,Judiciary
+1991719,1451,House,2025-03-05,Agriculture
+1992268,4721,House,2025-03-05,Economic Growth and Technology
+1992201,1469,House,2025-03-05,Ways and Means
+1992619,1469,House,2025-03-05,Ways and Means
+1993352,1469,House,2025-03-06,Ways and Means
+1993197,1469,House,2025-03-06,Ways and Means
+1993165,1469,House,2025-03-06,Ways and Means
+1993230,1469,House,2025-03-06,Ways and Means
+1993102,1469,House,2025-03-06,Ways and Means
+1921834,1455,House,2025-01-15,Education
+1993455,1469,House,2025-03-06,Ways and Means
+1993218,1469,House,2025-03-06,Ways and Means
+1993154,1469,House,2025-03-06,Ways and Means
+1993815,1469,House,2025-03-06,Ways and Means
+1993736,4696,House,2025-03-06,Health and Human Services
+1999728,1469,House,2025-03-11,Ways and Means
+2003815,1469,House,2025-03-12,Ways and Means
+2006224,1453,House,2025-03-13,Commerce
+2010333,1469,House,2025-03-18,Ways and Means
+2010234,1469,House,2025-03-18,Ways and Means
+1922155,1455,House,2025-01-15,Education
+2010029,1469,House,2025-03-18,Ways and Means
+2011004,1469,House,2025-03-19,Ways and Means
+2014007,1469,House,2025-03-25,Ways and Means
+2014880,1469,House,2025-03-26,Ways and Means
+2017678,1469,House,2025-04-01,Ways and Means
+2017871,1469,House,2025-04-01,Ways and Means
+2017725,1469,House,2025-04-01,Ways and Means
+2021369,1452,House,2025-04-08,Appropriations
+2022399,1469,House,2025-04-09,Ways and Means
+2023592,1469,House,2025-04-14,Ways and Means
+1921507,1455,House,2025-01-15,Education
+2025018,1452,House,2025-04-17,Appropriations
+2025375,1452,House,2025-04-21,Appropriations
+2025866,1469,House,2025-04-22,Ways and Means
+2026444,1452,House,2025-04-24,Appropriations
+2027095,1452,House,2025-04-29,Appropriations
+2027177,1452,House,2025-04-29,Appropriations
+2027138,1452,House,2025-04-29,Appropriations
+2027180,1452,House,2025-04-29,Appropriations
+2027484,1452,House,2025-04-30,Appropriations
+2027518,1452,House,2025-04-30,Appropriations
+1921916,1455,House,2025-01-15,Education
+2027551,1452,House,2025-04-30,Appropriations
+2027579,1452,House,2025-04-30,Appropriations
+2027584,1452,House,2025-04-30,Appropriations
+2029493,1452,House,2025-05-08,Appropriations
+2030897,1469,House,2025-05-13,Ways and Means
+1923179,1460,House,2025-01-16,Judiciary
+1927031,1460,House,2025-01-17,Judiciary
+1927160,1460,House,2025-01-17,Judiciary
+1927096,1460,House,2025-01-17,Judiciary
+1926945,1460,House,2025-01-17,Judiciary
+1918849,1455,House,2025-01-14,Education
+1927144,1460,House,2025-01-17,Judiciary
+1927111,1460,House,2025-01-17,Judiciary
+1931552,1460,House,2025-01-21,Judiciary
+1931434,1455,House,2025-01-21,Education
+1931512,1455,House,2025-01-21,Education
+1931351,1455,House,2025-01-21,Education
+1931705,1455,House,2025-01-21,Education
+1931672,1455,House,2025-01-21,Education
+1931233,1455,House,2025-01-21,Education
+1931631,1460,House,2025-01-21,Judiciary
+1918619,1455,House,2025-01-14,Education
+1934354,5043,House,2025-01-22,Higher Education
+2071651,4696,House,2026-01-12,Health and Human Services
+2071391,4696,House,2026-01-12,Health and Human Services
+2071050,4696,House,2026-01-12,Health and Human Services
+2071350,4696,House,2026-01-12,Health and Human Services
+2071329,4696,House,2026-01-12,Health and Human Services
+2071412,4696,House,2026-01-12,Health and Human Services
+2071371,4696,House,2026-01-12,Health and Human Services
+2071429,1460,House,2026-01-12,Judiciary
+2071026,1464,House,2026-01-12,Public Safety
+2071211,1464,House,2026-01-12,Public Safety
+1934520,5043,House,2025-01-22,Higher Education
+2071747,1464,House,2026-01-12,Public Safety
+2072523,1464,House,2026-01-13,Public Safety
+2072409,1467,House,2026-01-13,Transportation
+2072368,1453,House,2026-01-13,Commerce
+2072250,1453,House,2026-01-13,Commerce
+2072201,1453,House,2026-01-13,Commerce
+2072267,1453,House,2026-01-13,Commerce
+2072168,1453,House,2026-01-13,Commerce
+2072338,1453,House,2026-01-13,Commerce
+2072355,1453,House,2026-01-13,Commerce
+1934108,5043,House,2025-01-22,Higher Education
+2072331,1453,House,2026-01-13,Commerce
+2072529,1453,House,2026-01-13,Commerce
+2072492,1453,House,2026-01-13,Commerce
+2072438,1453,House,2026-01-13,Commerce
+2072300,1453,House,2026-01-13,Commerce
+2072140,1453,House,2026-01-13,Commerce
+2072449,1453,House,2026-01-13,Commerce
+2072424,1453,House,2026-01-13,Commerce
+2072281,1464,House,2026-01-13,Public Safety
+2072480,1464,House,2026-01-13,Public Safety
+1934395,5043,House,2025-01-22,Higher Education
+2073831,5043,House,2026-01-13,Higher Education
+2073470,5043,House,2026-01-13,Higher Education
+2073379,5043,House,2026-01-13,Higher Education
+2073568,5043,House,2026-01-13,Higher Education
+2073519,5043,House,2026-01-13,Higher Education
+2073687,5043,House,2026-01-13,Higher Education
+2073400,5043,House,2026-01-13,Higher Education
+2073737,5043,House,2026-01-13,Higher Education
+2073665,5043,House,2026-01-13,Higher Education
+2073899,5043,House,2026-01-13,Higher Education
+1934333,5043,House,2025-01-22,Higher Education
+2073643,5043,House,2026-01-13,Higher Education
+2073496,5043,House,2026-01-13,Higher Education
+2073590,5043,House,2026-01-13,Higher Education
+2073540,5043,House,2026-01-13,Higher Education
+2073613,5043,House,2026-01-13,Higher Education
+2073448,5043,House,2026-01-13,Higher Education
+2073856,5043,House,2026-01-13,Higher Education
+2073424,5043,House,2026-01-13,Higher Education
+2073758,5043,House,2026-01-13,Higher Education
+2073808,5043,House,2026-01-13,Higher Education
+1934038,5043,House,2025-01-22,Higher Education
+2073878,5043,House,2026-01-13,Higher Education
+2073786,1464,House,2026-01-13,Public Safety
+2077787,1464,House,2026-01-14,Public Safety
+2078250,1463,House,2026-01-14,Natural Resources
+2078530,1455,House,2026-01-14,Education
+2078816,1455,House,2026-01-14,Education
+2079101,4722,House,2026-01-14,Labor and Workforce
+2080459,1455,House,2026-01-14,Education
+2080064,1455,House,2026-01-14,Education
+2080181,1467,House,2026-01-14,Transportation
+1933950,5043,House,2025-01-22,Higher Education
+2079954,1467,House,2026-01-14,Transportation
+2080293,1467,House,2026-01-14,Transportation
+2080124,1467,House,2026-01-14,Transportation
+2080406,1469,House,2026-01-14,Ways and Means
+2080736,1460,House,2026-01-15,Judiciary
+2080572,1460,House,2026-01-15,Judiciary
+2081338,1460,House,2026-01-15,Judiciary
+2080910,1460,House,2026-01-15,Judiciary
+2081135,1460,House,2026-01-15,Judiciary
+2081393,1460,House,2026-01-15,Judiciary
+1933867,5043,House,2025-01-22,Higher Education
+2081252,1460,House,2026-01-15,Judiciary
+2081508,1460,House,2026-01-15,Judiciary
+2082252,5043,House,2026-01-15,Higher Education
+2083961,1462,House,2026-01-16,Local Government
+2086943,1467,House,2026-01-20,Transportation
+2087025,1467,House,2026-01-20,Transportation
+2086926,1466,House,2026-01-20,State Government
+2086703,1466,House,2026-01-20,State Government
+2086637,1466,House,2026-01-20,State Government
+2086765,1466,House,2026-01-20,State Government
+1934131,5043,House,2025-01-22,Higher Education
+2086621,1466,House,2026-01-20,State Government
+2086876,1466,House,2026-01-20,State Government
+2086781,1466,House,2026-01-20,State Government
+2086798,1466,House,2026-01-20,State Government
+2086652,1466,House,2026-01-20,State Government
+2086668,1466,House,2026-01-20,State Government
+2086811,1466,House,2026-01-20,State Government
+2086748,1466,House,2026-01-20,State Government
+2087009,1451,House,2026-01-20,Agriculture
+2087449,1462,House,2026-01-20,Local Government
+1934018,5043,House,2025-01-22,Higher Education
+2087183,4696,House,2026-01-20,Health and Human Services
+2087316,4696,House,2026-01-20,Health and Human Services
+2088170,1466,House,2026-01-21,State Government
+2088019,1466,House,2026-01-21,State Government
+2088097,1455,House,2026-01-21,Education
+2087847,1452,House,2026-01-21,Appropriations
+2087696,1469,House,2026-01-21,Ways and Means
+2087831,1467,House,2026-01-21,Transportation
+2088729,1467,House,2026-01-21,Transportation
+2088991,1455,House,2026-01-21,Education
+1918532,1468,House,2025-01-14,Veterans Affairs
+1934062,5043,House,2025-01-22,Higher Education
+2089382,1453,House,2026-01-21,Commerce
+2089778,1453,House,2026-01-22,Commerce
+2089852,1453,House,2026-01-22,Commerce
+2089813,1453,House,2026-01-22,Commerce
+2089888,1455,House,2026-01-22,Education
+2089703,4696,House,2026-01-22,Health and Human Services
+2090008,1455,House,2026-01-22,Education
+2089739,1455,House,2026-01-22,Education
+2090120,1455,House,2026-01-22,Education
+2090504,4721,House,2026-01-22,Economic Growth and Technology
+1934481,5043,House,2025-01-22,Higher Education
+2090377,1455,House,2026-01-22,Education
+2090456,4696,House,2026-01-22,Health and Human Services
+2090397,1464,House,2026-01-22,Public Safety
+2090586,1460,House,2026-01-22,Judiciary
+2090542,1460,House,2026-01-22,Judiciary
+2090483,1460,House,2026-01-22,Judiciary
+2090187,1460,House,2026-01-22,Judiciary
+2090437,1460,House,2026-01-22,Judiciary
+2090667,1462,House,2026-01-22,Local Government
+2093538,4696,House,2026-01-26,Health and Human Services
+1934265,5043,House,2025-01-22,Higher Education
+2093499,4696,House,2026-01-26,Health and Human Services
+2093573,4696,House,2026-01-26,Health and Human Services
+2093477,4696,House,2026-01-26,Health and Human Services
+2093548,4696,House,2026-01-26,Health and Human Services
+2093535,1467,House,2026-01-26,Transportation
+2094422,1464,House,2026-01-27,Public Safety
+2094637,1466,House,2026-01-27,State Government
+2094676,1466,House,2026-01-27,State Government
+2094715,1466,House,2026-01-27,State Government
+2095591,1453,House,2026-01-28,Commerce
+1934153,5043,House,2025-01-22,Higher Education
+2095632,1453,House,2026-01-28,Commerce
+2095562,1460,House,2026-01-28,Judiciary
+2095701,1460,House,2026-01-28,Judiciary
+2095552,1466,House,2026-01-28,State Government
+2096415,1462,House,2026-01-28,Local Government
+2099879,4721,House,2026-01-28,Economic Growth and Technology
+2095727,1455,House,2026-01-28,Education
+2096762,1464,House,2026-01-28,Public Safety
+2097459,1467,House,2026-01-28,Transportation
+2100799,1462,House,2026-01-28,Local Government
+1935023,1467,House,2025-01-22,Transportation
+2101308,1466,House,2026-01-29,State Government
+2101366,1464,House,2026-01-29,Public Safety
+2101238,1466,House,2026-01-29,State Government
+2101023,1466,House,2026-01-29,State Government
+2101163,1466,House,2026-01-29,State Government
+2101592,1466,House,2026-01-29,State Government
+2101976,1455,House,2026-01-29,Education
+2101761,4721,House,2026-01-29,Economic Growth and Technology
+2101788,1455,House,2026-01-29,Education
+2101862,1466,House,2026-01-29,State Government
+1934596,1453,House,2025-01-22,Commerce
+2102052,4696,House,2026-01-29,Health and Human Services
+2104962,1464,House,2026-02-03,Public Safety
+2104995,1464,House,2026-02-03,Public Safety
+2105067,4696,House,2026-02-03,Health and Human Services
+2105112,4696,House,2026-02-03,Health and Human Services
+2104816,1452,House,2026-02-03,Appropriations
+2105022,1467,House,2026-02-03,Transportation
+2104803,1451,House,2026-02-03,Agriculture
+2104936,1451,House,2026-02-03,Agriculture
+2104948,1462,House,2026-02-03,Local Government
+1935148,1463,House,2025-01-22,Natural Resources
+2104830,1462,House,2026-02-03,Local Government
+2105126,1463,House,2026-02-03,Natural Resources
+2106448,1451,House,2026-02-03,Agriculture
+2107146,1460,House,2026-02-04,Judiciary
+2107332,1460,House,2026-02-04,Judiciary
+2107218,1460,House,2026-02-04,Judiciary
+2107794,1460,House,2026-02-04,Judiciary
+2107634,1467,House,2026-02-04,Transportation
+2107393,1460,House,2026-02-04,Judiciary
+2107416,1460,House,2026-02-04,Judiciary
+1935426,1453,House,2025-01-22,Commerce
+2107821,1466,House,2026-02-04,State Government
+2107687,1466,House,2026-02-04,State Government
+2107496,1466,House,2026-02-04,State Government
+2107712,1466,House,2026-02-04,State Government
+2107871,5043,House,2026-02-04,Higher Education
+2107895,1455,House,2026-02-04,Education
+2107942,1455,House,2026-02-04,Education
+2108626,1455,House,2026-02-05,Education
+2108879,1455,House,2026-02-05,Education
+2108494,1455,House,2026-02-05,Education
+1936850,4722,House,2025-01-23,Labor and Workforce
+2108805,1455,House,2026-02-05,Education
+2108657,1455,House,2026-02-05,Education
+2108456,1455,House,2026-02-05,Education
+2108711,1455,House,2026-02-05,Education
+2108700,1451,House,2026-02-05,Agriculture
+2108560,1464,House,2026-02-05,Public Safety
+2108916,1467,House,2026-02-05,Transportation
+2109029,1469,House,2026-02-05,Ways and Means
+2109320,1469,House,2026-02-05,Ways and Means
+2109055,1469,House,2026-02-05,Ways and Means
+1936981,1466,House,2025-01-23,State Government
+2109597,1469,House,2026-02-05,Ways and Means
+2109905,1453,House,2026-02-05,Commerce
+2109774,1453,House,2026-02-05,Commerce
+2112104,1451,House,2026-02-09,Agriculture
+2112219,4696,House,2026-02-09,Health and Human Services
+2112045,4696,House,2026-02-09,Health and Human Services
+2112183,4696,House,2026-02-09,Health and Human Services
+2112140,1467,House,2026-02-09,Transportation
+2112070,1467,House,2026-02-09,Transportation
+2112249,1467,House,2026-02-09,Transportation
+1919680,4696,House,2025-01-15,Health and Human Services
+1936913,1466,House,2025-01-23,State Government
+2113051,1467,House,2026-02-10,Transportation
+2112997,1453,House,2026-02-10,Commerce
+2112969,1453,House,2026-02-10,Commerce
+2112898,1453,House,2026-02-10,Commerce
+2112960,4696,House,2026-02-10,Health and Human Services
+2113210,1464,House,2026-02-10,Public Safety
+2113020,1464,House,2026-02-10,Public Safety
+2112927,1464,House,2026-02-10,Public Safety
+2112956,1466,House,2026-02-10,State Government
+2112914,1466,House,2026-02-10,State Government
+1937010,1466,House,2025-01-23,State Government
+2113126,1466,House,2026-02-10,State Government
+2113175,1466,House,2026-02-10,State Government
+2113149,1466,House,2026-02-10,State Government
+2113260,1463,House,2026-02-10,Natural Resources
+2113122,1455,House,2026-02-10,Education
+2113166,1464,House,2026-02-10,Public Safety
+2113311,1464,House,2026-02-10,Public Safety
+2113257,1455,House,2026-02-10,Education
+2113297,1455,House,2026-02-10,Education
+2113238,1455,House,2026-02-10,Education
+1936900,1466,House,2025-01-23,State Government
+2114115,1462,House,2026-02-11,Local Government
+2114070,1453,House,2026-02-11,Commerce
+2114134,1460,House,2026-02-11,Judiciary
+2114121,1460,House,2026-02-11,Judiciary
+2114073,1460,House,2026-02-11,Judiciary
+2114494,1455,House,2026-02-11,Education
+2114432,1460,House,2026-02-11,Judiciary
+2114461,4721,House,2026-02-11,Economic Growth and Technology
+2114448,4721,House,2026-02-11,Economic Growth and Technology
+2114570,4696,House,2026-02-11,Health and Human Services
+1937122,1466,House,2025-01-23,State Government
+2115078,4721,House,2026-02-12,Economic Growth and Technology
+2115081,1462,House,2026-02-12,Local Government
+2115005,1464,House,2026-02-12,Public Safety
+2115042,1469,House,2026-02-12,Ways and Means
+2115009,1469,House,2026-02-12,Ways and Means
+2114950,1455,House,2026-02-12,Education
+2115449,1463,House,2026-02-12,Natural Resources
+2115546,1453,House,2026-02-12,Commerce
+2115154,1460,House,2026-02-12,Judiciary
+2115594,4696,House,2026-02-12,Health and Human Services
+1937080,1466,House,2025-01-23,State Government
+2115929,1463,House,2026-02-12,Natural Resources
+2117327,1460,House,2026-02-16,Judiciary
+2117447,4721,House,2026-02-16,Economic Growth and Technology
+2117417,1467,House,2026-02-16,Transportation
+2117515,1467,House,2026-02-16,Transportation
+2117686,1451,House,2026-02-16,Agriculture
+2117613,1455,House,2026-02-16,Education
+2118038,1469,House,2026-02-17,Ways and Means
+2117918,1469,House,2026-02-17,Ways and Means
+2118200,1460,House,2026-02-17,Judiciary
+1937038,1466,House,2025-01-23,State Government
+2118241,1460,House,2026-02-17,Judiciary
+2118195,1451,House,2026-02-17,Agriculture
+2118273,1464,House,2026-02-17,Public Safety
+2118893,4721,House,2026-02-18,Economic Growth and Technology
+2122906,1469,House,2026-02-24,Ways and Means
+2123780,1469,House,2026-02-25,Ways and Means
+2123741,1469,House,2026-02-25,Ways and Means
+2123883,1469,House,2026-02-25,Ways and Means
+2124092,1469,House,2026-02-25,Ways and Means
+2127571,1452,House,2026-03-02,Appropriations
+1936958,1466,House,2025-01-23,State Government
+2128316,1466,House,2026-03-03,State Government
+2129549,1469,House,2026-03-05,Ways and Means
+2131602,1469,House,2026-03-10,Ways and Means
+2134964,1452,House,2026-03-17,Appropriations
+2134850,1452,House,2026-03-17,Appropriations
+2134901,1452,House,2026-03-17,Appropriations
+2135788,1452,House,2026-03-18,Appropriations
+2137416,1469,House,2026-03-24,Ways and Means
+2140081,1469,House,2026-03-31,Ways and Means
+2141365,1469,House,2026-04-06,Ways and Means
+1937133,1466,House,2025-01-23,State Government
+2141493,1469,House,2026-04-07,Ways and Means
+2141548,1452,House,2026-04-07,Appropriations
+2141602,1452,House,2026-04-07,Appropriations
+2141624,1452,House,2026-04-07,Appropriations
+2141930,1469,House,2026-04-08,Ways and Means
+2142434,1452,House,2026-04-13,Appropriations
+2142453,1452,House,2026-04-13,Appropriations
+2142441,1452,House,2026-04-13,Appropriations
+2142930,1452,House,2026-04-14,Appropriations
+2144248,1469,House,2026-04-20,Ways and Means
+1936885,1466,House,2025-01-23,State Government
+2145092,1458,House,2026-04-22,Government Oversight
+2145507,1469,House,2026-04-23,Ways and Means
+2145947,1452,House,2026-04-27,Appropriations
+2147546,1469,House,2026-04-29,Ways and Means
+2147542,1452,House,2026-05-02,Appropriations
+2159935,1469,House,2026-10-02,Ways and Means
+1937152,1466,House,2025-01-23,State Government
+1919342,4696,House,2025-01-15,Health and Human Services
+1936998,1469,House,2025-01-23,Ways and Means
+1937096,1453,House,2025-01-23,Commerce
+1937373,1462,House,2025-01-23,Local Government
+1937445,1462,House,2025-01-23,Local Government
+1938349,1455,House,2025-01-23,Education
+1942309,4696,House,2025-01-27,Health and Human Services
+1942291,4696,House,2025-01-27,Health and Human Services
+1943523,4696,House,2025-01-28,Health and Human Services
+1943688,1469,House,2025-01-28,Ways and Means
+1943744,1469,House,2025-01-28,Ways and Means
+1919447,4696,House,2025-01-15,Health and Human Services
+1943591,1469,House,2025-01-28,Ways and Means
+1943575,1469,House,2025-01-28,Ways and Means
+1943549,1469,House,2025-01-28,Ways and Means
+1943702,1457,House,2025-01-28,Ethics
+1943538,1457,House,2025-01-28,Ethics
+1943676,1453,House,2025-01-28,Commerce
+1943715,1462,House,2025-01-28,Local Government
+1944041,1455,House,2025-01-28,Education
+1945777,1462,House,2025-01-29,Local Government
+1945595,1453,House,2025-01-29,Commerce
+2072575,1484,Senate,2026-01-13,Rules and Administration
+2072575,1450,House,2026-02-19,Administration and Rules
+2159938,1484,Senate,2026-10-02,Rules and Administration
+2159932,1484,Senate,2026-10-02,Rules and Administration
+1964913,1486,Senate,2025-06-16,Transportation
+2029335,1479,Senate,2025-05-07,Judiciary
+1915261,1486,Senate,2025-01-13,Transportation
+1916599,2443,Senate,2025-01-13,Natural Resources and Environment
+1936071,1474,Senate,2025-01-22,Education
+1935587,4683,Senate,2025-01-22,Workforce
+1936167,1474,Senate,2025-01-22,Education
+1935913,4682,Senate,2025-01-22,Health and Human Services
+1935491,1479,Senate,2025-01-22,Judiciary
+1936296,1479,Senate,2025-01-22,Judiciary
+1935941,1479,Senate,2025-01-22,Judiciary
+1935941,1460,House,2025-03-18,Judiciary
+1935848,1470,Senate,2025-01-22,Agriculture
+1936104,2443,Senate,2025-01-22,Natural Resources and Environment
+1935459,4683,Senate,2025-01-22,Workforce
+1916200,1486,Senate,2025-01-13,Transportation
+1937948,1474,Senate,2025-01-23,Education
+1938022,1485,Senate,2025-01-23,State Government
+1937304,1474,Senate,2025-01-23,Education
+1937233,2443,Senate,2025-01-23,Natural Resources and Environment
+1937662,1474,Senate,2025-01-23,Education
+1937520,1479,Senate,2025-01-23,Judiciary
+1937878,4682,Senate,2025-01-23,Health and Human Services
+1937592,1485,Senate,2025-01-23,State Government
+1937806,1472,Senate,2025-01-23,Commerce
+1915951,1474,Senate,2025-01-13,Education
+1938391,4682,Senate,2025-01-23,Health and Human Services
+1938309,1472,Senate,2025-01-23,Commerce
+1938646,4682,Senate,2025-01-23,Health and Human Services
+1938181,1474,Senate,2025-01-23,Education
+1938436,1479,Senate,2025-01-23,Judiciary
+1938940,4682,Senate,2025-01-23,Health and Human Services
+1938142,1479,Senate,2025-01-23,Judiciary
+1938266,1474,Senate,2025-01-23,Education
+1938475,4682,Senate,2025-01-23,Health and Human Services
+1938685,4682,Senate,2025-01-23,Health and Human Services
+1916554,1472,Senate,2025-01-13,Commerce
+1938226,1472,Senate,2025-01-23,Commerce
+1938106,4682,Senate,2025-01-23,Health and Human Services
+1938606,4682,Senate,2025-01-23,Health and Human Services
+1938900,4682,Senate,2025-01-23,Health and Human Services
+1938518,4682,Senate,2025-01-23,Health and Human Services
+1938563,1486,Senate,2025-01-23,Transportation
+1938815,1472,Senate,2025-01-23,Commerce
+1938732,1479,Senate,2025-01-23,Judiciary
+1938732,1464,House,2025-03-12,Public Safety
+1942073,1474,Senate,2025-01-27,Education
+1943105,1488,Senate,2025-01-27,Ways and Means
+1916354,1474,Senate,2025-01-13,Education
+1943139,1485,Senate,2025-01-27,State Government
+1943139,1466,House,2025-03-18,State Government
+1942929,1474,Senate,2025-01-27,Education
+1943759,1479,Senate,2025-01-28,Judiciary
+1944302,4689,Senate,2025-01-28,Technology
+1943938,1481,Senate,2025-01-28,Local Government
+1944353,1485,Senate,2025-01-28,State Government
+1944507,4721,House,2025-02-12,Economic Growth and Technology
+1945100,4683,Senate,2025-01-28,Workforce
+1945489,1463,House,2025-03-24,Natural Resources
+1916454,1485,Senate,2025-01-13,State Government
+1945561,1460,House,2025-03-24,Judiciary
+1945987,1488,Senate,2025-02-06,Ways and Means
+1945810,1468,House,2025-02-12,Veterans Affairs
+1946366,4683,Senate,2025-01-29,Workforce
+1946271,1485,Senate,2025-01-29,State Government
+1946419,4683,Senate,2025-01-29,Workforce
+1946061,1485,Senate,2025-01-29,State Government
+1946115,1485,Senate,2025-01-29,State Government
+1918811,1474,Senate,2025-01-14,Education
+1946472,1485,Senate,2025-01-29,State Government
+1946332,1481,Senate,2025-01-29,Local Government
+1946393,4682,Senate,2025-01-29,Health and Human Services
+1947197,1485,Senate,2025-01-29,State Government
+1946962,1471,Senate,2025-01-29,Appropriations
+1948795,1474,Senate,2025-06-16,Education
+1948720,1472,Senate,2025-01-30,Commerce
+1918679,1488,Senate,2025-01-14,Ways and Means
+1948954,1488,Senate,2025-01-30,Ways and Means
+1949595,1474,Senate,2025-01-30,Education
+1951424,1485,Senate,2025-02-03,State Government
+1951648,1455,House,2025-03-12,Education
+1951975,1474,Senate,2025-02-03,Education
+1952160,1474,Senate,2025-02-03,Education
+1951951,2443,Senate,2025-02-03,Natural Resources and Environment
+1918732,1479,Senate,2025-01-14,Judiciary
+1952246,1479,Senate,2025-02-03,Judiciary
+1952246,1460,House,2025-03-26,Judiciary
+1951995,1474,Senate,2025-02-03,Education
+1952208,1479,Senate,2025-02-03,Judiciary
+1952557,2443,Senate,2025-02-03,Natural Resources and Environment
+1952611,1479,Senate,2025-02-03,Judiciary
+1952843,1485,Senate,2025-02-03,State Government
+1952791,1474,Senate,2025-02-03,Education
+1952432,4683,Senate,2025-02-03,Workforce
+1952376,1472,Senate,2025-02-03,Commerce
+1952315,1479,Senate,2025-02-03,Judiciary
+1918601,1488,Senate,2025-01-14,Ways and Means
+1952730,1479,Senate,2025-02-03,Judiciary
+1952673,1479,Senate,2025-02-03,Judiciary
+1952493,1479,Senate,2025-02-03,Judiciary
+1953730,1488,Senate,2025-02-06,Ways and Means
+1954452,1474,Senate,2025-02-04,Education
+1954308,1479,Senate,2025-02-04,Judiciary
+1954212,4683,Senate,2025-02-04,Workforce
+1954495,1472,Senate,2025-02-04,Commerce
+1954647,1485,Senate,2025-02-04,State Government
+1954599,1474,Senate,2025-02-04,Education
+1916051,1479,Senate,2025-01-13,Judiciary
+1918592,4683,Senate,2025-01-14,Workforce
+1954888,1488,Senate,2025-02-04,Ways and Means
+2071066,1479,Senate,2026-01-12,Judiciary
+2071505,1474,Senate,2026-01-12,Education
+2071491,1474,Senate,2026-01-12,Education
+2071251,1474,Senate,2026-01-12,Education
+2071087,1474,Senate,2026-01-12,Education
+2071292,1474,Senate,2026-01-12,Education
+2071105,1474,Senate,2026-01-12,Education
+2071228,1474,Senate,2026-01-12,Education
+2071190,4683,Senate,2026-01-12,Workforce
+1953985,1488,Senate,2025-02-04,Ways and Means
+2071608,1474,Senate,2026-01-12,Education
+2071882,1479,Senate,2026-01-12,Judiciary
+2071635,1479,Senate,2026-01-12,Judiciary
+2071812,1479,Senate,2026-01-12,Judiciary
+2071869,4682,Senate,2026-01-12,Health and Human Services
+2071531,1485,Senate,2026-01-12,State Government
+2071789,4683,Senate,2026-01-12,Workforce
+2071841,1479,Senate,2026-01-12,Judiciary
+2071907,1474,Senate,2026-01-12,Education
+2071775,1479,Senate,2026-01-12,Judiciary
+2071775,1460,House,2026-02-25,Judiciary
+1954551,4682,Senate,2025-02-04,Health and Human Services
+2071571,1479,Senate,2026-01-12,Judiciary
+2071704,1479,Senate,2026-01-12,Judiciary
+2071597,1485,Senate,2026-01-12,State Government
+2071829,1485,Senate,2026-01-12,State Government
+2071896,1481,Senate,2026-01-12,Local Government
+2071713,1486,Senate,2026-01-12,Transportation
+2071857,1481,Senate,2026-01-12,Local Government
+2071802,1471,Senate,2026-01-12,Appropriations
+2071624,1485,Senate,2026-01-12,State Government
+2071662,1481,Senate,2026-01-12,Local Government
+1954356,2443,Senate,2025-02-04,Natural Resources and Environment
+2071735,1486,Senate,2026-01-12,Transportation
+2071759,4683,Senate,2026-01-12,Workforce
+2071678,1488,Senate,2026-01-12,Ways and Means
+2071691,1474,Senate,2026-01-12,Education
+2071556,1486,Senate,2026-01-12,Transportation
+2071541,1486,Senate,2026-01-12,Transportation
+2072762,1486,Senate,2026-01-13,Transportation
+2072634,1485,Senate,2026-01-13,State Government
+2073286,1488,Senate,2026-01-13,Ways and Means
+2073156,1479,Senate,2026-01-13,Judiciary
+2073156,1460,House,2026-02-24,Judiciary
+1954072,1474,Senate,2025-02-04,Education
+2072894,4682,Senate,2026-01-13,Health and Human Services
+2072894,1479,Senate,2026-01-15,Judiciary
+2073090,4683,Senate,2026-01-13,Workforce
+2072958,1486,Senate,2026-01-13,Transportation
+2073711,1474,Senate,2026-01-13,Education
+2073920,1474,Senate,2026-01-13,Education
+2078195,4683,Senate,2026-01-14,Workforce
+2077929,4683,Senate,2026-01-14,Workforce
+2077839,1472,Senate,2026-01-14,Commerce
+2077624,4682,Senate,2026-01-14,Health and Human Services
+2080007,4682,Senate,2026-01-14,Health and Human Services
+1954260,1474,Senate,2025-06-16,Education
+2079841,1488,Senate,2026-01-14,Ways and Means
+2080235,1485,Senate,2026-01-14,State Government
+2079898,1486,Senate,2026-01-14,Transportation
+2080350,1487,Senate,2026-01-14,Veterans Affairs
+2079784,1479,Senate,2026-01-14,Judiciary
+2081308,1479,Senate,2026-01-15,Judiciary
+2080879,1472,Senate,2026-01-15,Commerce
+2080792,4682,Senate,2026-01-15,Health and Human Services
+2080938,1472,Senate,2026-01-15,Commerce
+2082192,1485,Senate,2026-01-15,State Government
+1954404,1488,Senate,2025-02-06,Ways and Means
+2082522,1474,Senate,2026-01-15,Education
+2082713,1474,Senate,2026-01-15,Education
+2082586,1474,Senate,2026-01-15,Education
+2083101,1474,Senate,2026-01-15,Education
+2083229,1486,Senate,2026-01-15,Transportation
+2082843,1479,Senate,2026-01-15,Judiciary
+2082970,1474,Senate,2026-01-15,Education
+2086832,1472,Senate,2026-01-20,Commerce
+2086994,1485,Senate,2026-01-20,State Government
+2088078,1488,Senate,2026-01-21,Ways and Means
+1955214,4689,Senate,2025-02-04,Technology
+2088395,1479,Senate,2026-01-21,Judiciary
+2088395,1460,House,2026-03-10,Judiciary
+2088755,4682,Senate,2026-01-21,Health and Human Services
+2088633,1474,Senate,2026-01-21,Education
+2088680,1486,Senate,2026-01-21,Transportation
+2088245,1485,Senate,2026-01-21,State Government
+2088344,1485,Senate,2026-01-21,State Government
+2088269,1474,Senate,2026-01-21,Education
+2088414,1485,Senate,2026-01-21,State Government
+2088554,1485,Senate,2026-01-21,State Government
+2088487,1479,Senate,2026-01-21,Judiciary
+1955306,1479,Senate,2025-02-04,Judiciary
+2088831,1474,Senate,2026-01-21,Education
+2088508,1485,Senate,2026-01-21,State Government
+2089054,1486,Senate,2026-01-21,Transportation
+2089318,1479,Senate,2026-01-21,Judiciary
+2089118,1474,Senate,2026-01-21,Education
+2088938,1488,Senate,2026-01-21,Ways and Means
+2090046,4722,House,2026-02-25,Labor and Workforce
+2090625,4722,House,2026-03-04,Labor and Workforce
+1955123,1472,Senate,2025-02-04,Commerce
+2090312,1474,Senate,2026-01-22,Education
+2090562,1481,Senate,2026-01-22,Local Government
+2090204,1474,Senate,2026-01-22,Education
+2090644,1485,Senate,2026-01-22,State Government
+2090687,1474,Senate,2026-01-22,Education
+2090766,1474,Senate,2026-01-22,Education
+2093514,1479,Senate,2026-01-26,Judiciary
+2093588,1479,Senate,2026-01-26,Judiciary
+2093604,1479,Senate,2026-01-26,Judiciary
+1918943,1488,Senate,2025-01-14,Ways and Means
+1955398,1485,Senate,2025-02-04,State Government
+2093600,1481,Senate,2026-01-26,Local Government
+2093456,1485,Senate,2026-01-26,State Government
+2093524,4683,Senate,2026-01-26,Workforce
+2093551,1471,Senate,2026-01-26,Appropriations
+2093533,2443,Senate,2026-01-26,Natural Resources and Environment
+2093462,1486,Senate,2026-01-26,Transportation
+2093485,1472,Senate,2026-01-26,Commerce
+2093490,1485,Senate,2026-01-26,State Government
+2093568,1479,Senate,2026-01-26,Judiciary
+2093492,1485,Senate,2026-01-26,State Government
+2093603,2443,Senate,2026-01-26,Natural Resources and Environment
+2093472,2443,Senate,2026-01-26,Natural Resources and Environment
+2093592,1470,Senate,2026-01-26,Agriculture
+2093801,1485,Senate,2026-01-26,State Government
+2094591,1474,Senate,2026-01-27,Education
+2094657,1485,Senate,2026-01-27,State Government
+2094585,1474,Senate,2026-01-27,Education
+2094631,1474,Senate,2026-01-27,Education
+1955039,1486,Senate,2025-02-04,Transportation
+2094683,1474,Senate,2026-01-27,Education
+2094532,1474,Senate,2026-01-27,Education
+2094552,1479,Senate,2026-01-27,Judiciary
+2094497,1479,Senate,2026-01-27,Judiciary
+2094719,1487,Senate,2026-01-27,Veterans Affairs
+2094575,1479,Senate,2026-01-27,Judiciary
+2094502,1481,Senate,2026-01-27,Local Government
+2094524,1479,Senate,2026-01-27,Judiciary
+2094617,1479,Senate,2026-01-27,Judiciary
+2094546,4682,Senate,2026-01-27,Health and Human Services
+2094515,2443,Senate,2026-01-27,Natural Resources and Environment
+2094648,1485,Senate,2026-01-27,State Government
+2094604,1474,Senate,2026-01-27,Education
+2098154,1474,Senate,2026-01-28,Education
+2097803,1485,Senate,2026-01-28,State Government
+2099535,1470,Senate,2026-01-28,Agriculture
+2098497,1479,Senate,2026-01-28,Judiciary
+2097110,1466,House,2026-03-04,State Government
+2100380,1488,Senate,2026-02-02,Ways and Means
+2100244,1471,Senate,2026-02-02,Appropriations
+2100661,1474,Senate,2026-01-28,Education
+2101559,1462,House,2026-02-25,Local Government
+2101954,1453,House,2026-03-13,Commerce
+2101660,1488,Senate,2026-02-02,Ways and Means
+2101904,1474,Senate,2026-01-29,Education
+1957140,1472,Senate,2025-02-05,Commerce
+2101839,4682,Senate,2026-01-29,Health and Human Services
+2101891,4682,Senate,2026-01-29,Health and Human Services
+2101813,1474,Senate,2026-01-29,Education
+2101738,1479,Senate,2026-01-29,Judiciary
+2101917,4682,Senate,2026-01-29,Health and Human Services
+2101711,1479,Senate,2026-01-29,Judiciary
+2101747,1479,Senate,2026-01-29,Judiciary
+2101726,1479,Senate,2026-01-29,Judiciary
+2101726,1460,House,2026-02-25,Judiciary
+2101649,1485,Senate,2026-01-29,State Government
+2101824,4689,Senate,2026-01-29,Technology
+1956594,1471,Senate,2025-02-05,Appropriations
+2101696,1474,Senate,2026-01-29,Education
+2101799,1479,Senate,2026-01-29,Judiciary
+2101874,1470,Senate,2026-01-29,Agriculture
+2101943,1479,Senate,2026-01-29,Judiciary
+2101775,1485,Senate,2026-01-29,State Government
+2101929,1485,Senate,2026-01-29,State Government
+2101849,1485,Senate,2026-01-29,State Government
+2101684,1486,Senate,2026-01-29,Transportation
+2103376,1452,House,2026-03-12,Appropriations
+1957416,1474,Senate,2025-02-05,Education
+2103349,1474,Senate,2026-02-02,Education
+2103435,1479,Senate,2026-02-02,Judiciary
+2103406,1479,Senate,2026-02-02,Judiciary
+2103750,1486,Senate,2026-02-02,Transportation
+2104982,1474,Senate,2026-02-03,Education
+2104890,1474,Senate,2026-02-03,Education
+2104793,1474,Senate,2026-02-03,Education
+2104901,4689,Senate,2026-02-03,Technology
+2104861,2443,Senate,2026-02-03,Natural Resources and Environment
+2104861,1463,House,2026-02-25,Natural Resources
+2106604,1485,Senate,2026-02-03,State Government
+1956797,4682,Senate,2025-02-05,Health and Human Services
+2106617,1470,Senate,2026-02-03,Agriculture
+2106537,1474,Senate,2026-02-03,Education
+2106519,1485,Senate,2026-02-03,State Government
+2106381,1488,Senate,2026-02-03,Ways and Means
+2106428,1485,Senate,2026-02-09,State Government
+2106584,4682,Senate,2026-02-03,Health and Human Services
+2107287,1468,House,2026-02-24,Veterans Affairs
+2107265,1467,House,2026-02-25,Transportation
+2107278,1488,Senate,2026-02-09,Ways and Means
+2107352,1467,House,2026-02-25,Transportation
+1957496,1488,Senate,2025-02-05,Ways and Means
+2107238,1488,Senate,2026-02-09,Ways and Means
+2107741,2443,Senate,2026-02-04,Natural Resources and Environment
+2107550,1479,Senate,2026-02-04,Judiciary
+2107662,1485,Senate,2026-02-04,State Government
+2107469,1485,Senate,2026-02-04,State Government
+2107469,1472,Senate,2026-02-09,Commerce
+2107604,4689,Senate,2026-02-04,Technology
+1918552,1479,Senate,2025-01-14,Judiciary
+1958040,1479,Senate,2025-02-05,Judiciary
+2107964,1474,Senate,2026-02-04,Education
+2108522,1452,House,2026-02-11,Appropriations
+2108684,1466,House,2026-02-25,State Government
+2108792,1466,House,2026-02-25,State Government
+2109291,1485,Senate,2026-02-05,State Government
+1957765,1474,Senate,2025-02-05,Education
+2109197,1479,Senate,2026-02-05,Judiciary
+2109111,4682,Senate,2026-02-05,Health and Human Services
+2109228,1474,Senate,2026-02-05,Education
+2109139,1479,Senate,2026-02-05,Judiciary
+2109139,1488,Senate,2026-02-24,Ways and Means
+2108996,1455,House,2026-02-25,Education
+2109350,1455,House,2026-02-24,Education
+1959139,1471,Senate,2025-02-10,Appropriations
+2109490,1455,House,2026-03-04,Education
+2109375,1455,House,2026-02-25,Education
+2109402,1479,Senate,2026-02-05,Judiciary
+2108968,1472,Senate,2026-02-05,Commerce
+2109609,1474,Senate,2026-02-05,Education
+2109820,1474,Senate,2026-02-05,Education
+1960134,1471,Senate,2025-02-06,Appropriations
+2111663,1455,House,2026-03-04,Education
+2111663,1469,House,2026-04-06,Ways and Means
+2112174,1472,Senate,2026-02-09,Commerce
+2112036,1486,Senate,2026-02-09,Transportation
+2112209,1481,Senate,2026-02-09,Local Government
+2112081,1485,Senate,2026-02-09,State Government
+2112231,1485,Senate,2026-02-09,State Government
+2112058,1485,Senate,2026-02-09,State Government
+2112128,4683,Senate,2026-02-09,Workforce
+1959456,1472,Senate,2025-02-06,Commerce
+2113008,1488,Senate,2026-02-10,Ways and Means
+2113090,1474,Senate,2026-02-10,Education
+2112944,1485,Senate,2026-02-10,State Government
+2112818,1485,Senate,2026-02-10,State Government
+2112982,1474,Senate,2026-02-10,Education
+2113103,1485,Senate,2026-02-10,State Government
+2112891,1471,Senate,2026-02-10,Appropriations
+2112800,1472,Senate,2026-02-10,Commerce
+2112871,4683,Senate,2026-02-10,Workforce
+2112993,1472,Senate,2026-02-10,Commerce
+1959397,1472,Senate,2025-02-06,Commerce
+2112875,1488,Senate,2026-02-10,Ways and Means
+2113014,1481,Senate,2026-02-10,Local Government
+2113137,1481,Senate,2026-02-10,Local Government
+2113305,1474,Senate,2026-02-10,Education
+2113198,1485,Senate,2026-02-10,State Government
+2113272,1488,Senate,2026-02-10,Ways and Means
+2113575,1479,Senate,2026-02-10,Judiciary
+2113560,2443,Senate,2026-02-10,Natural Resources and Environment
+2113455,2443,Senate,2026-02-10,Natural Resources and Environment
+1960295,1472,Senate,2025-02-06,Commerce
+2113387,1481,Senate,2026-02-10,Local Government
+2113539,2443,Senate,2026-02-10,Natural Resources and Environment
+2113497,2443,Senate,2026-02-10,Natural Resources and Environment
+2113411,1479,Senate,2026-02-10,Judiciary
+2113411,1460,House,2026-02-26,Judiciary
+2113517,2443,Senate,2026-02-10,Natural Resources and Environment
+2113343,2443,Senate,2026-02-10,Natural Resources and Environment
+2113430,2443,Senate,2026-02-10,Natural Resources and Environment
+2113365,2443,Senate,2026-02-10,Natural Resources and Environment
+2113996,1485,Senate,2026-02-11,State Government
+2113997,1471,Senate,2026-02-11,Appropriations
+1959848,1487,Senate,2025-02-06,Veterans Affairs
+2114035,2443,Senate,2026-02-11,Natural Resources and Environment
+2114050,1485,Senate,2026-02-11,State Government
+2114054,1487,Senate,2026-02-11,Veterans Affairs
+2114051,1472,Senate,2026-02-11,Commerce
+2114361,1460,House,2026-02-26,Judiciary
+2114247,1488,Senate,2026-02-16,Ways and Means
+2114285,1470,Senate,2026-02-11,Agriculture
+2114389,4683,Senate,2026-02-11,Workforce
+2114409,1472,Senate,2026-02-11,Commerce
+2114380,1488,Senate,2026-02-11,Ways and Means
+1960244,1472,Senate,2025-02-06,Commerce
+2114339,1471,Senate,2026-02-16,Appropriations
+2114329,1467,House,2026-03-12,Transportation
+2114480,1488,Senate,2026-02-11,Ways and Means
+2114543,1469,House,2026-03-13,Ways and Means
+1959684,1472,Senate,2025-02-06,Commerce
+2114977,1488,Senate,2026-02-16,Ways and Means
+2114960,1488,Senate,2026-02-16,Ways and Means
+2115037,1466,House,2026-03-05,State Government
+2115037,1469,House,2026-04-28,Ways and Means
+2115087,1488,Senate,2026-02-24,Ways and Means
+2115015,1488,Senate,2026-02-16,Ways and Means
+2114958,1453,House,2026-03-02,Commerce
+2115052,1455,House,2026-02-25,Education
+1918888,1486,Senate,2025-01-14,Transportation
+1960020,1486,Senate,2025-02-06,Transportation
+2114975,1488,Senate,2026-02-16,Ways and Means
+2115618,2443,Senate,2026-02-12,Natural Resources and Environment
+2115226,1470,Senate,2026-02-12,Agriculture
+2115109,1479,Senate,2026-02-12,Judiciary
+2115251,1472,Senate,2026-02-12,Commerce
+2115669,1481,Senate,2026-02-12,Local Government
+2115693,4682,Senate,2026-02-12,Health and Human Services
+2115300,1474,Senate,2026-02-12,Education
+2115130,1472,Senate,2026-02-12,Commerce
+2115204,1488,Senate,2026-02-12,Ways and Means
+2115351,1485,Senate,2026-02-12,State Government
+2115274,4682,Senate,2026-02-12,Health and Human Services
+2115274,1471,Senate,2026-02-24,Appropriations
+2115425,1470,Senate,2026-02-12,Agriculture
+2115397,1488,Senate,2026-02-16,Ways and Means
+2115520,1463,House,2026-02-25,Natural Resources
+2115325,1455,House,2026-03-04,Education
+1963490,1471,Senate,2025-02-11,Appropriations
+2115570,1455,House,2026-03-02,Education
+2115980,1474,Senate,2026-02-12,Education
+2116005,1472,Senate,2026-02-12,Commerce
+2115748,1479,Senate,2026-02-12,Judiciary
+2116108,1472,Senate,2026-02-12,Commerce
+2116058,1474,Senate,2026-02-12,Education
+2115903,1471,Senate,2026-02-12,Appropriations
+2115850,1485,Senate,2026-02-12,State Government
+2115772,1474,Senate,2026-02-12,Education
+2116132,1474,Senate,2026-02-12,Education
+2115878,1472,Senate,2026-02-12,Commerce
+2115799,1474,Senate,2026-02-12,Education
+2115725,1485,Senate,2026-02-12,State Government
+2116081,1485,Senate,2026-02-12,State Government
+2115825,1488,Senate,2026-02-12,Ways and Means
+2115954,1455,House,2026-03-05,Education
+2117377,1485,Senate,2026-02-24,State Government
+1964089,1485,Senate,2025-02-10,State Government
+2117307,1462,House,2026-03-12,Local Government
+2117562,1486,Senate,2026-02-16,Transportation
+2117407,4682,Senate,2026-02-16,Health and Human Services
+2117579,4682,Senate,2026-02-16,Health and Human Services
+2117457,1485,Senate,2026-02-16,State Government
+2117449,1481,Senate,2026-02-16,Local Government
+2117435,1485,Senate,2026-02-16,State Government
+2117615,2443,Senate,2026-02-16,Natural Resources and Environment
+1963678,1474,Senate,2025-02-10,Education
+2117691,1479,Senate,2026-02-16,Judiciary
+2118092,1455,House,2026-02-26,Education
+2118231,1479,Senate,2026-02-17,Judiciary
+2118179,1479,Senate,2026-02-17,Judiciary
+2118137,1479,Senate,2026-02-17,Judiciary
+2118122,1486,Senate,2026-02-17,Transportation
+2118161,2443,Senate,2026-02-17,Natural Resources and Environment
+2118186,1485,Senate,2026-02-17,State Government
+1963708,4682,Senate,2025-02-10,Health and Human Services
+2118171,1488,Senate,2026-02-17,Ways and Means
+2118389,4682,Senate,2026-02-17,Health and Human Services
+2118965,1488,Senate,2026-02-24,Ways and Means
+2118870,1485,Senate,2026-02-24,State Government
+2118839,1485,Senate,2026-02-24,State Government
+2118827,1462,House,2026-03-10,Local Government
+1964039,1474,Senate,2025-02-10,Education
+2118831,1488,Senate,2026-02-24,Ways and Means
+2118765,1462,House,2026-03-02,Local Government
+2118837,1462,House,2026-03-12,Local Government
+2118806,1462,House,2026-03-02,Local Government
+2119122,2443,Senate,2026-02-18,Natural Resources and Environment
+1964094,1485,Senate,2025-02-10,State Government
+2119484,4721,House,2026-03-12,Economic Growth and Technology
+2119393,4682,Senate,2026-02-18,Health and Human Services
+2119910,1472,Senate,2026-02-24,Commerce
+2119839,1471,Senate,2026-02-24,Appropriations
+1963908,1472,Senate,2025-02-10,Commerce
+2120326,1471,Senate,2026-02-24,Appropriations
+2120236,4682,Senate,2026-02-19,Health and Human Services
+2120281,1479,Senate,2026-02-19,Judiciary
+1918657,1486,Senate,2025-01-14,Transportation
+1963696,4682,Senate,2025-02-10,Health and Human Services
+1963696,1479,Senate,2026-01-15,Judiciary
+2120186,1460,House,2026-03-09,Judiciary
+2120335,1455,House,2026-03-12,Education
+2120343,1488,Senate,2026-02-24,Ways and Means
+1964004,1479,Senate,2025-02-10,Judiciary
+2120051,1466,House,2026-02-25,State Government
+2120570,4683,Senate,2026-02-19,Workforce
+2120535,4689,Senate,2026-02-19,Technology
+2122178,1462,House,2026-03-12,Local Government
+2122159,1488,Senate,2026-03-05,Ways and Means
+1963566,1472,Senate,2025-02-10,Commerce
+2122165,1471,Senate,2026-02-24,Appropriations
+2122133,1472,Senate,2026-02-24,Commerce
+2122171,4696,House,2026-02-26,Health and Human Services
+2122153,1471,Senate,2026-03-10,Appropriations
+2122122,1455,House,2026-03-13,Education
+1963662,1474,Senate,2025-02-10,Education
+2122218,1488,Senate,2026-02-24,Ways and Means
+2122285,1462,House,2026-03-12,Local Government
+2122377,1462,House,2026-03-12,Local Government
+2122519,1488,Senate,2026-02-24,Ways and Means
+2122215,1488,Senate,2026-02-24,Ways and Means
+2122485,1462,House,2026-03-12,Local Government
+2122674,1462,House,2026-03-02,Local Government
+1963995,1474,Senate,2025-02-10,Education
+2122242,1488,Senate,2026-02-24,Ways and Means
+2122252,1488,Senate,2026-02-24,Ways and Means
+2122554,1462,House,2026-03-04,Local Government
+2122288,1466,House,2026-03-12,State Government
+2122297,1453,House,2026-03-09,Commerce
+2122395,1488,Senate,2026-02-24,Ways and Means
+2122359,1488,Senate,2026-02-24,Ways and Means
+2122236,1453,House,2026-03-05,Commerce
+2122525,1488,Senate,2026-04-08,Ways and Means
+1964427,1472,Senate,2025-02-10,Commerce
+1964427,1488,Senate,2025-03-10,Ways and Means
+2122488,1488,Senate,2026-02-24,Ways and Means
+2122481,5043,House,2026-03-12,Higher Education
+2122452,1453,House,2026-02-26,Commerce
+2122561,1471,Senate,2026-02-24,Appropriations
+2122413,1488,Senate,2026-02-24,Ways and Means
+1964146,1481,Senate,2025-02-10,Local Government
+2124744,1488,Senate,2026-02-25,Ways and Means
+2125519,1471,Senate,2026-02-26,Appropriations
+2125351,1471,Senate,2026-03-02,Appropriations
+2129287,1471,Senate,2026-03-04,Appropriations
+2129287,1488,Senate,2026-03-05,Ways and Means
+2129115,1471,Senate,2026-03-04,Appropriations
+2129115,1469,House,2026-04-29,Ways and Means
+2129607,1471,Senate,2026-03-05,Appropriations
+2129607,1468,House,2026-03-12,Veterans Affairs
+2129607,1452,House,2026-03-19,Appropriations
+2129577,1471,Senate,2026-03-05,Appropriations
+2129577,1452,House,2026-03-12,Appropriations
+2132789,1488,Senate,2026-03-12,Ways and Means
+2133039,1488,Senate,2026-03-12,Ways and Means
+1964307,2443,Senate,2025-02-10,Natural Resources and Environment
+2132909,1488,Senate,2026-03-12,Ways and Means
+2132909,1469,House,2026-04-06,Ways and Means
+2134043,1488,Senate,2026-03-16,Ways and Means
+2134035,1488,Senate,2026-03-16,Ways and Means
+2134035,1469,House,2026-04-13,Ways and Means
+2137573,1471,Senate,2026-03-24,Appropriations
+2137637,1471,Senate,2026-03-24,Appropriations
+2137637,1452,House,2026-04-06,Appropriations
+2138027,1471,Senate,2026-03-25,Appropriations
+2140388,1488,Senate,2026-04-01,Ways and Means
+2140731,1471,Senate,2026-04-02,Appropriations
+2140731,1488,Senate,2026-04-06,Ways and Means
+2140762,1471,Senate,2026-04-02,Appropriations
+2140762,1452,House,2026-04-28,Appropriations
+2140794,1471,Senate,2026-04-02,Appropriations
+1964348,4682,Senate,2025-02-10,Health and Human Services
+2141953,1471,Senate,2026-04-09,Appropriations
+2141953,1488,Senate,2026-04-13,Ways and Means
+2141953,1469,House,2026-04-22,Ways and Means
+2141953,1452,House,2026-04-29,Appropriations
+2141950,1471,Senate,2026-04-09,Appropriations
+2141969,1471,Senate,2026-04-09,Appropriations
+2141984,1471,Senate,2026-04-09,Appropriations
+2141962,1471,Senate,2026-04-09,Appropriations
+2141985,1471,Senate,2026-04-09,Appropriations
+2141992,1471,Senate,2026-04-09,Appropriations
+2141975,1471,Senate,2026-04-09,Appropriations
+2142171,1471,Senate,2026-04-09,Appropriations
+2143009,1471,Senate,2026-04-14,Appropriations
+1964389,1472,Senate,2025-02-10,Commerce
+2143043,1488,Senate,2026-04-14,Ways and Means
+2143043,1471,Senate,2026-04-15,Appropriations
+2143043,1469,House,2026-04-20,Ways and Means
+2143227,1488,Senate,2026-04-15,Ways and Means
+2143227,1469,House,2026-05-01,Ways and Means
+2143219,1488,Senate,2026-04-15,Ways and Means
+2143219,1469,House,2026-04-28,Ways and Means
+2143211,1488,Senate,2026-04-15,Ways and Means
+2143211,1469,House,2026-04-22,Ways and Means
+2143187,1488,Senate,2026-04-15,Ways and Means
+2143204,1488,Senate,2026-04-15,Ways and Means
+2143195,1488,Senate,2026-04-15,Ways and Means
+2143232,1488,Senate,2026-04-15,Ways and Means
+2143232,1469,House,2026-04-21,Ways and Means
+2143390,1488,Senate,2026-04-15,Ways and Means
+2143390,1471,Senate,2026-04-16,Appropriations
+2143373,1488,Senate,2026-04-15,Ways and Means
+1918927,1486,Senate,2025-01-14,Transportation
+1964267,1474,Senate,2025-02-10,Education
+2143404,1488,Senate,2026-04-15,Ways and Means
+2143404,1469,House,2026-04-22,Ways and Means
+2143667,1471,Senate,2026-04-16,Appropriations
+2147532,1471,Senate,2026-05-01,Appropriations
+2147552,1488,Senate,2026-05-01,Ways and Means
+2147533,1488,Senate,2026-05-01,Ways and Means
+2147541,1488,Senate,2026-05-01,Ways and Means
+2147549,1488,Senate,2026-05-01,Ways and Means
+2147553,1471,Senate,2026-05-02,Appropriations
+2159936,1488,Senate,2026-10-02,Ways and Means
+1964225,4682,Senate,2025-02-10,Health and Human Services
+1964800,1471,Senate,2025-02-17,Appropriations
+1964866,1481,Senate,2025-02-11,Local Government
+1964857,4682,Senate,2025-02-11,Health and Human Services
+1964979,1463,House,2025-03-19,Natural Resources
+1964879,1467,House,2025-03-18,Transportation
+1964897,1486,Senate,2025-06-16,Transportation
+1965145,1467,House,2025-03-26,Transportation
+1918633,1481,Senate,2025-01-14,Local Government
+1965350,1488,Senate,2025-02-17,Ways and Means
+1965081,1481,Senate,2025-02-11,Local Government
+1965054,1474,Senate,2025-02-11,Education
+1965200,4683,Senate,2025-02-11,Workforce
+1965310,4682,Senate,2025-02-11,Health and Human Services
+1965362,1474,Senate,2025-02-11,Education
+1965160,1479,Senate,2025-02-11,Judiciary
+1965388,1472,Senate,2025-02-11,Commerce
+1965121,2443,Senate,2025-02-11,Natural Resources and Environment
+1965093,1488,Senate,2025-02-11,Ways and Means
+1918708,1486,Senate,2025-01-14,Transportation
+1918708,1467,House,2025-03-19,Transportation
+1965174,1488,Senate,2025-02-11,Ways and Means
+1965488,1481,Senate,2025-02-11,Local Government
+1965745,1485,Senate,2025-02-11,State Government
+1966389,1455,House,2025-05-15,Education
+1966627,1474,Senate,2025-06-16,Education
+1966168,1455,House,2025-03-11,Education
+1967304,1481,Senate,2025-02-12,Local Government
+1918784,1481,Senate,2025-01-14,Local Government
+1967516,1474,Senate,2025-02-12,Education
+1967094,2443,Senate,2025-02-12,Natural Resources and Environment
+1967401,1474,Senate,2025-02-12,Education
+1967069,1471,Senate,2025-02-17,Appropriations
+1967256,1479,Senate,2025-06-16,Judiciary
+1967024,1488,Senate,2025-02-17,Ways and Means
+1967043,1471,Senate,2025-02-17,Appropriations
+1967000,1455,House,2025-03-20,Education
+1967233,1460,House,2025-03-24,Judiciary
+1919033,1488,Senate,2025-01-14,Ways and Means
+1967540,1486,Senate,2025-02-12,Transportation
+1967185,1479,Senate,2025-02-12,Judiciary
+1967557,1486,Senate,2025-02-12,Transportation
+1967378,2443,Senate,2025-02-12,Natural Resources and Environment
+1967424,1479,Senate,2025-02-12,Judiciary
+1967136,1452,House,2025-03-14,Appropriations
+1967568,1464,House,2025-03-12,Public Safety
+1967735,2443,Senate,2025-02-12,Natural Resources and Environment
+1969396,1472,Senate,2025-02-13,Commerce
+1916403,1481,Senate,2025-01-13,Local Government
+1918865,4683,Senate,2025-01-14,Workforce
+1970004,1486,Senate,2025-02-13,Transportation
+1969839,4682,Senate,2025-02-13,Health and Human Services
+1969839,4696,House,2025-05-15,Health and Human Services
+1969355,1485,Senate,2025-02-13,State Government
+1969333,4696,House,2025-05-15,Health and Human Services
+1969706,1471,Senate,2025-02-19,Appropriations
+1969571,4722,House,2025-03-20,Labor and Workforce
+1969595,1474,Senate,2025-02-13,Education
+1918542,1479,Senate,2025-01-14,Judiciary
+1969142,1481,Senate,2025-06-16,Local Government
+1969252,4682,Senate,2025-06-16,Health and Human Services
+1969728,1466,House,2025-03-12,State Government
+1969639,1453,House,2025-03-18,Commerce
+1970191,1485,Senate,2025-02-13,State Government
+1970021,1488,Senate,2025-02-13,Ways and Means
+1970133,1479,Senate,2025-02-13,Judiciary
+1970249,1453,House,2025-03-12,Commerce
+1918524,1479,Senate,2025-01-14,Judiciary
+1971851,1479,Senate,2025-02-17,Judiciary
+1972891,1474,Senate,2025-02-17,Education
+1972942,1474,Senate,2025-02-17,Education
+1972878,1474,Senate,2025-02-17,Education
+1972644,4682,Senate,2025-02-17,Health and Human Services
+1972793,1479,Senate,2025-02-17,Judiciary
+1972858,1471,Senate,2025-02-17,Appropriations
+1972777,4682,Senate,2025-02-17,Health and Human Services
+1972711,1479,Senate,2025-02-17,Judiciary
+1972759,1479,Senate,2025-02-17,Judiciary
+1972759,4682,Senate,2025-02-19,Health and Human Services
+1918825,4683,Senate,2025-01-14,Workforce
+1972744,1479,Senate,2025-02-17,Judiciary
+1972659,2443,Senate,2025-02-17,Natural Resources and Environment
+1972616,1474,Senate,2025-02-17,Education
+1972909,1486,Senate,2025-02-17,Transportation
+1972692,1479,Senate,2025-02-17,Judiciary
+1972841,1474,Senate,2025-02-17,Education
+1972926,4682,Senate,2025-02-17,Health and Human Services
+1972729,1479,Senate,2025-02-17,Judiciary
+1973235,1463,House,2025-05-15,Natural Resources
+1973459,4682,Senate,2025-02-18,Health and Human Services
+1918916,1474,Senate,2025-01-14,Education
+1973671,1479,Senate,2025-02-18,Judiciary
+1973515,1481,Senate,2025-02-18,Local Government
+1973446,1479,Senate,2025-02-18,Judiciary
+1973873,1479,Senate,2025-02-18,Judiciary
+1973804,1474,Senate,2025-02-18,Education
+1973763,1474,Senate,2025-02-18,Education
+1973725,4683,Senate,2025-02-18,Workforce
+1973595,1481,Senate,2025-02-18,Local Government
+1973849,1488,Senate,2025-02-18,Ways and Means
+1973858,1479,Senate,2025-02-18,Judiciary
+1918641,1479,Senate,2025-01-14,Judiciary
+1918641,1464,House,2025-05-15,Public Safety
+1973578,1485,Senate,2025-02-18,State Government
+1973825,1479,Senate,2025-02-18,Judiciary
+1973780,4682,Senate,2025-02-18,Health and Human Services
+1973628,4682,Senate,2025-02-18,Health and Human Services
+1973527,1485,Senate,2025-02-18,State Government
+1973527,1471,Senate,2025-04-08,Appropriations
+1973791,4683,Senate,2025-02-18,Workforce
+1973678,1485,Senate,2025-02-18,State Government
+1973644,1481,Senate,2025-02-18,Local Government
+1973741,4683,Senate,2025-02-18,Workforce
+1973557,1485,Senate,2025-02-18,State Government
+1918514,1487,Senate,2025-01-14,Veterans Affairs
+1973603,4682,Senate,2025-02-18,Health and Human Services
+1973718,1487,Senate,2025-02-18,Veterans Affairs
+1973896,1479,Senate,2025-02-18,Judiciary
+1973943,4682,Senate,2025-02-18,Health and Human Services
+1973967,1479,Senate,2025-02-18,Judiciary
+1974644,1485,Senate,2025-02-19,State Government
+1975148,1474,Senate,2025-02-19,Education
+1974730,1479,Senate,2025-02-19,Judiciary
+1919052,1486,Senate,2025-01-14,Transportation
+1975339,1481,Senate,2025-02-19,Local Government
+1975315,4683,Senate,2025-02-19,Workforce
+1975389,1472,Senate,2025-02-19,Commerce
+1975625,1479,Senate,2025-02-19,Judiciary
+1975557,1486,Senate,2025-02-19,Transportation
+1975363,1472,Senate,2025-02-19,Commerce
+1975909,1467,House,2025-03-18,Transportation
+1975998,1488,Senate,2025-02-20,Ways and Means
+1918900,1486,Senate,2025-01-14,Transportation
+1976170,4683,Senate,2025-02-19,Workforce
+1976083,4683,Senate,2025-02-19,Workforce
+1975738,1474,Senate,2025-02-19,Education
+1976777,1467,House,2025-03-12,Transportation
+1976740,1485,Senate,2025-06-16,State Government
+1976944,1488,Senate,2025-02-26,Ways and Means
+1976632,1485,Senate,2025-06-16,State Government
+1976698,1485,Senate,2025-06-16,State Government
+1918860,1486,Senate,2025-01-14,Transportation
+1977037,1488,Senate,2025-02-26,Ways and Means
+1977460,1488,Senate,2025-02-26,Ways and Means
+1977513,1460,House,2025-03-12,Judiciary
+1977202,1460,House,2025-04-03,Judiciary
+1977752,1464,House,2025-05-15,Public Safety
+1978044,1472,Senate,2025-06-16,Commerce
+1916002,1485,Senate,2025-01-13,State Government
+1919043,1486,Senate,2025-01-14,Transportation
+1978131,1479,Senate,2025-02-20,Judiciary
+1977858,1479,Senate,2025-02-20,Judiciary
+1978076,1488,Senate,2025-02-20,Ways and Means
+1977831,1485,Senate,2025-02-20,State Government
+1977910,1471,Senate,2025-02-20,Appropriations
+1978141,1485,Senate,2025-02-20,State Government
+1978013,4682,Senate,2025-02-20,Health and Human Services
+1977965,1479,Senate,2025-02-20,Judiciary
+1977965,1460,House,2025-03-18,Judiciary
+1977789,1479,Senate,2025-02-20,Judiciary
+1977978,1479,Senate,2025-02-20,Judiciary
+1918878,1485,Senate,2025-01-14,State Government
+1978146,1474,Senate,2025-02-20,Education
+1977986,1479,Senate,2025-02-20,Judiciary
+1981516,1469,House,2025-05-15,Ways and Means
+1981460,1453,House,2025-04-03,Commerce
+1981340,1485,Senate,2025-02-24,State Government
+1981172,1479,Senate,2025-02-24,Judiciary
+1981596,1485,Senate,2025-02-24,State Government
+1981441,1472,Senate,2025-02-24,Commerce
+1981971,1479,Senate,2025-02-24,Judiciary
+1981721,1470,Senate,2025-02-24,Agriculture
+1918614,1481,Senate,2025-01-14,Local Government
+1981929,1474,Senate,2025-02-24,Education
+1981800,1479,Senate,2025-02-24,Judiciary
+1982537,2443,Senate,2025-06-16,Natural Resources and Environment
+1982720,2443,Senate,2025-06-16,Natural Resources and Environment
+1982720,1469,House,2026-03-17,Ways and Means
+1983424,1463,House,2025-05-15,Natural Resources
+1982935,1463,House,2025-03-12,Natural Resources
+1982752,1488,Senate,2025-02-26,Ways and Means
+1983226,2443,Senate,2025-02-25,Natural Resources and Environment
+1920120,1481,Senate,2025-01-15,Local Government
+1982886,1479,Senate,2025-02-25,Judiciary
+1983326,1472,Senate,2025-02-25,Commerce
+1983031,1470,Senate,2025-02-25,Agriculture
+1983081,4682,Senate,2025-02-25,Health and Human Services
+1983373,4682,Senate,2025-02-25,Health and Human Services
+1983738,1470,Senate,2025-02-25,Agriculture
+1983608,1488,Senate,2025-02-25,Ways and Means
+1983710,1485,Senate,2025-02-25,State Government
+1983801,4682,Senate,2025-02-25,Health and Human Services
+1983675,1488,Senate,2025-02-25,Ways and Means
+1920631,1488,Senate,2025-01-15,Ways and Means
+1983643,2443,Senate,2025-02-25,Natural Resources and Environment
+1983771,1485,Senate,2025-02-25,State Government
+1984393,4689,Senate,2025-06-16,Technology
+1984073,1474,Senate,2025-06-16,Education
+1984520,4696,House,2025-05-15,Health and Human Services
+1984628,1488,Senate,2025-03-04,Ways and Means
+1985173,1467,House,2025-03-20,Transportation
+1984954,1453,House,2025-03-27,Commerce
+1920266,1488,Senate,2025-01-15,Ways and Means
+1985063,1479,Senate,2025-02-26,Judiciary
+1985391,4683,Senate,2025-02-26,Workforce
+1985282,1474,Senate,2025-02-26,Education
+1985699,4683,Senate,2025-02-26,Workforce
+1985663,4683,Senate,2025-02-26,Workforce
+1985738,4683,Senate,2025-02-26,Workforce
+1986623,1466,House,2025-03-19,State Government
+1921175,1472,Senate,2025-01-15,Commerce
+1986871,1453,House,2025-03-26,Commerce
+1986312,1460,House,2025-03-13,Judiciary
+1986337,1479,Senate,2025-02-27,Judiciary
+1986809,1485,Senate,2025-02-27,State Government
+1986743,1488,Senate,2025-03-04,Ways and Means
+1986836,4683,Senate,2025-06-16,Workforce
+1987141,1485,Senate,2025-02-27,State Government
+1987372,1472,Senate,2025-06-16,Commerce
+1987216,4696,House,2025-03-18,Health and Human Services
+1987216,1469,House,2025-04-01,Ways and Means
+1921750,1485,Senate,2025-01-15,State Government
+1921750,1479,Senate,2025-01-17,Judiciary
+1987061,1460,House,2025-03-26,Judiciary
+1987669,1460,House,2025-03-25,Judiciary
+1989510,1488,Senate,2025-03-04,Ways and Means
+1989378,4682,Senate,2025-06-16,Health and Human Services
+1989992,4682,Senate,2025-03-03,Health and Human Services
+1989669,1485,Senate,2025-03-03,State Government
+1921335,4682,Senate,2025-01-15,Health and Human Services
+1989603,4683,Senate,2025-03-03,Workforce
+1990038,4682,Senate,2025-03-03,Health and Human Services
+1989655,1479,Senate,2025-03-03,Judiciary
+1989824,1486,Senate,2025-03-03,Transportation
+1989949,4682,Senate,2025-03-03,Health and Human Services
+1989699,1474,Senate,2025-03-03,Education
+1989854,1485,Senate,2025-03-03,State Government
+1990822,4683,Senate,2025-06-16,Workforce
+1990822,4722,House,2026-03-09,Labor and Workforce
+1990475,1488,Senate,2025-03-06,Ways and Means
+1990754,1486,Senate,2025-06-16,Transportation
+1921009,4689,Senate,2025-01-15,Technology
+1990526,1467,House,2025-05-15,Transportation
+1990783,1451,House,2025-03-18,Agriculture
+1990582,1467,House,2025-03-24,Transportation
+1990727,1481,Senate,2025-06-16,Local Government
+1990510,1462,House,2025-03-24,Local Government
+1990602,1488,Senate,2025-03-06,Ways and Means
+1990860,1481,Senate,2025-06-16,Local Government
+1990940,1481,Senate,2025-06-16,Local Government
+1916256,1479,Senate,2025-01-13,Judiciary
+1921997,1479,Senate,2025-01-15,Judiciary
+1990791,1471,Senate,2025-03-04,Appropriations
+1990735,4682,Senate,2025-03-04,Health and Human Services
+1990499,4683,Senate,2025-03-04,Workforce
+1990980,1481,Senate,2025-06-16,Local Government
+1991028,1488,Senate,2025-03-06,Ways and Means
+1991095,1485,Senate,2025-03-04,State Government
+1991049,1486,Senate,2025-06-16,Transportation
+1991003,1462,House,2025-03-25,Local Government
+1991139,1485,Senate,2025-03-04,State Government
+1991162,4683,Senate,2025-03-04,Workforce
+1922079,1486,Senate,2025-01-15,Transportation
+1991326,1474,Senate,2025-06-16,Education
+1991439,1488,Senate,2025-03-06,Ways and Means
+1991683,1460,House,2025-03-12,Judiciary
+1991706,1460,House,2025-03-19,Judiciary
+1991919,1460,House,2025-03-18,Judiciary
+1991659,1460,House,2025-05-15,Judiciary
+1991916,1474,Senate,2025-06-16,Education
+1991606,1474,Senate,2025-06-16,Education
+1991896,1474,Senate,2025-06-16,Education
+1921670,1486,Senate,2025-01-15,Transportation
+1992130,1460,House,2025-03-19,Judiciary
+1992685,1488,Senate,2025-03-06,Ways and Means
+1992478,1460,House,2025-03-18,Judiciary
+1992550,1479,Senate,2025-06-16,Judiciary
+1992411,1470,Senate,2025-06-16,Agriculture
+1992700,1485,Senate,2025-03-05,State Government
+1992747,4682,Senate,2025-03-05,Health and Human Services
+1992950,4682,Senate,2025-03-05,Health and Human Services
+1992711,4682,Senate,2025-03-05,Health and Human Services
+1921255,1479,Senate,2025-01-15,Judiciary
+1992797,4683,Senate,2025-03-05,Workforce
+1992931,4682,Senate,2025-03-05,Health and Human Services
+1992762,1485,Senate,2025-03-05,State Government
+1992848,1485,Senate,2025-03-05,State Government
+1992915,4682,Senate,2025-03-05,Health and Human Services
+1992863,1485,Senate,2025-03-05,State Government
+1992881,1471,Senate,2025-03-05,Appropriations
+1992898,1485,Senate,2025-03-05,State Government
+1992813,4682,Senate,2025-03-05,Health and Human Services
+1992828,1485,Senate,2025-03-05,State Government
+1923462,1479,Senate,2025-01-16,Judiciary
+1993240,1485,Senate,2025-06-16,State Government
+1993332,1485,Senate,2025-06-16,State Government
+1993436,1460,House,2025-03-25,Judiciary
+1993178,1485,Senate,2025-06-16,State Government
+1993424,1471,Senate,2025-03-10,Appropriations
+1993383,2443,Senate,2025-06-16,Natural Resources and Environment
+1993383,1472,Senate,2026-01-28,Commerce
+1993208,1471,Senate,2025-03-10,Appropriations
+1993320,2443,Senate,2025-06-16,Natural Resources and Environment
+1993320,1463,House,2026-03-10,Natural Resources
+1993374,2443,Senate,2025-06-16,Natural Resources and Environment
+1924020,1486,Senate,2025-01-16,Transportation
+1993935,1485,Senate,2025-06-16,State Government
+1993886,4682,Senate,2025-06-16,Health and Human Services
+1993912,2443,Senate,2025-06-16,Natural Resources and Environment
+1993982,2443,Senate,2025-06-16,Natural Resources and Environment
+1993789,4682,Senate,2025-03-06,Health and Human Services
+1993959,1485,Senate,2025-03-06,State Government
+1993641,4682,Senate,2025-03-06,Health and Human Services
+1993662,4682,Senate,2025-03-06,Health and Human Services
+1924330,4682,Senate,2025-01-16,Health and Human Services
+1993567,1485,Senate,2025-03-06,State Government
+1993865,1485,Senate,2025-03-06,State Government
+1993838,1472,Senate,2025-03-06,Commerce
+1994181,1485,Senate,2025-06-16,State Government
+1994181,1466,House,2026-03-09,State Government
+1994111,4682,Senate,2025-06-16,Health and Human Services
+1996131,1460,House,2025-03-13,Judiciary
+1996555,1472,Senate,2025-06-16,Commerce
+1996122,1471,Senate,2025-03-11,Appropriations
+1923621,4682,Senate,2025-01-16,Health and Human Services
+1923621,1471,Senate,2025-02-10,Appropriations
+1996161,1488,Senate,2025-03-11,Ways and Means
+1996154,1460,House,2025-03-24,Judiciary
+1996080,1453,House,2025-03-26,Commerce
+1996276,1453,House,2025-03-19,Commerce
+1995981,1469,House,2025-03-26,Ways and Means
+1996072,1471,Senate,2025-03-11,Appropriations
+1995976,1481,Senate,2025-06-16,Local Government
+1996458,1472,Senate,2025-06-16,Commerce
+1996093,1462,House,2025-03-26,Local Government
+1923940,1474,Senate,2025-01-16,Education
+1996106,1481,Senate,2025-06-16,Local Government
+1996137,4682,Senate,2025-06-16,Health and Human Services
+1996299,1488,Senate,2025-03-11,Ways and Means
+1996062,1472,Senate,2025-06-16,Commerce
+1996168,1471,Senate,2025-03-11,Appropriations
+1996372,1488,Senate,2025-03-18,Ways and Means
+1996372,1479,Senate,2026-01-14,Judiciary
+1996147,1488,Senate,2025-03-11,Ways and Means
+1923701,1488,Senate,2025-01-16,Ways and Means
+1996483,1453,House,2025-03-24,Commerce
+1996446,1471,Senate,2025-03-11,Appropriations
+1996236,1463,House,2025-03-24,Natural Resources
+1996493,1462,House,2025-03-19,Local Government
+1996542,1462,House,2025-03-26,Local Government
+1996324,1488,Senate,2025-03-11,Ways and Means
+1996504,1471,Senate,2025-03-11,Appropriations
+1996264,1488,Senate,2025-03-11,Ways and Means
+1996361,1471,Senate,2025-03-11,Appropriations
+1916151,4682,Senate,2025-01-13,Health and Human Services
+1924257,1474,Senate,2025-01-16,Education
+1996312,1488,Senate,2025-03-11,Ways and Means
+1996563,1462,House,2025-03-19,Local Government
+1996607,4682,Senate,2025-03-10,Health and Human Services
+1999881,1471,Senate,2025-03-11,Appropriations
+2003705,1488,Senate,2025-03-12,Ways and Means
+2001474,1488,Senate,2025-03-12,Ways and Means
+2000582,1488,Senate,2025-03-12,Ways and Means
+2000914,1488,Senate,2025-03-12,Ways and Means
+2005971,1488,Senate,2025-03-13,Ways and Means
+2010893,1488,Senate,2025-03-19,Ways and Means
+1923861,1474,Senate,2025-01-16,Education
+2010860,1488,Senate,2025-03-19,Ways and Means
+2010781,1488,Senate,2025-03-19,Ways and Means
+2010820,1488,Senate,2025-03-19,Ways and Means
+2010820,1469,House,2025-04-17,Ways and Means
+2010950,1488,Senate,2025-03-19,Ways and Means
+2010950,1471,Senate,2025-03-20,Appropriations
+2010900,1488,Senate,2025-03-19,Ways and Means
+2013746,1471,Senate,2025-03-24,Appropriations
+2013778,1471,Senate,2025-03-25,Appropriations
+2013889,1471,Senate,2025-03-25,Appropriations
+2018380,1471,Senate,2025-04-01,Appropriations
+2018878,1471,Senate,2025-04-02,Appropriations
+2018878,1488,Senate,2025-04-07,Ways and Means
+1924179,1479,Senate,2025-01-16,Judiciary
+1924179,1467,House,2025-03-24,Transportation
+2021614,1488,Senate,2025-04-08,Ways and Means
+2021614,1471,Senate,2025-04-10,Appropriations
+2022098,1471,Senate,2025-04-09,Appropriations
+2023614,1488,Senate,2025-04-14,Ways and Means
+2023614,1471,Senate,2025-04-15,Appropriations
+2024210,1471,Senate,2025-04-15,Appropriations
+2024350,1471,Senate,2025-04-16,Appropriations
+2024489,1471,Senate,2025-04-16,Appropriations
+2024489,1469,House,2025-04-17,Ways and Means
+2024667,1471,Senate,2025-04-16,Appropriations
+2024667,1452,House,2025-04-21,Appropriations
+2024652,1471,Senate,2025-04-16,Appropriations
+2024640,1471,Senate,2025-04-16,Appropriations
+2024640,1452,House,2025-04-24,Appropriations
+2024893,1488,Senate,2025-04-17,Ways and Means
+2024893,1469,House,2026-04-14,Ways and Means
+1923305,4682,Senate,2025-01-16,Health and Human Services
+2024875,1471,Senate,2025-04-17,Appropriations
+2024969,1488,Senate,2025-04-17,Ways and Means
+2025200,1488,Senate,2025-04-21,Ways and Means
+2025147,1488,Senate,2025-04-21,Ways and Means
+2025147,1469,House,2026-03-26,Ways and Means
+2025173,1488,Senate,2025-04-21,Ways and Means
+2025173,1469,House,2026-04-08,Ways and Means
+2025436,1488,Senate,2025-04-22,Ways and Means
+2025436,1469,House,2025-04-30,Ways and Means
+2025476,1488,Senate,2025-04-22,Ways and Means
+2025515,1488,Senate,2025-04-22,Ways and Means
+2025520,1488,Senate,2025-04-22,Ways and Means
+2025776,1488,Senate,2025-04-22,Ways and Means
+2025776,1469,House,2025-04-30,Ways and Means
+1923381,1474,Senate,2025-01-16,Education
+1923381,1488,Senate,2025-02-20,Ways and Means
+2025881,1471,Senate,2025-04-23,Appropriations
+2026182,1471,Senate,2025-04-23,Appropriations
+2026236,1471,Senate,2025-04-23,Appropriations
+2027565,1471,Senate,2025-04-30,Appropriations
+2027534,1471,Senate,2025-04-30,Appropriations
+2027502,1471,Senate,2025-04-30,Appropriations
+2027884,1471,Senate,2025-05-01,Appropriations
+2029033,1471,Senate,2025-05-06,Appropriations
+2028991,1471,Senate,2025-05-06,Appropriations
+2028948,1471,Senate,2025-05-06,Appropriations
+1923785,1479,Senate,2025-01-16,Judiciary
+2028901,1471,Senate,2025-05-06,Appropriations
+2029620,1488,Senate,2025-05-08,Ways and Means
+2030148,1488,Senate,2025-05-09,Ways and Means
+2030152,1488,Senate,2025-05-09,Ways and Means
+2030145,1488,Senate,2025-05-09,Ways and Means
+2030145,1469,House,2026-01-13,Ways and Means
+2030142,1488,Senate,2025-05-09,Ways and Means
+2030154,1488,Senate,2025-05-09,Ways and Means
+2030571,1488,Senate,2025-05-12,Ways and Means
+2030825,1471,Senate,2025-05-13,Appropriations
+2031433,1471,Senate,2025-05-14,Appropriations
+1923541,1479,Senate,2025-01-16,Judiciary
+2031434,1471,Senate,2025-05-14,Appropriations
+1927131,1479,Senate,2025-01-17,Judiciary
+1932107,1485,Senate,2025-01-21,State Government
+1932207,1479,Senate,2025-01-21,Judiciary
+1916503,1487,Senate,2025-01-13,Veterans Affairs
+1932699,1485,Senate,2025-01-21,State Government
+1932007,1472,Senate,2025-01-21,Commerce
+1932303,1474,Senate,2025-01-21,Education
+1932798,1486,Senate,2025-01-21,Transportation
+1932993,1472,Senate,2025-01-21,Commerce
+1935364,1485,Senate,2025-01-22,State Government
+1936038,1479,Senate,2025-01-22,Judiciary
+1935684,1474,Senate,2025-01-22,Education
+1936138,2443,Senate,2025-01-22,Natural Resources and Environment
+1916305,1474,Senate,2025-01-13,Education
+1936231,1474,Senate,2025-01-22,Education
+1936362,1479,Senate,2025-01-22,Judiciary
+1935877,1474,Senate,2025-01-22,Education
+1936005,2443,Senate,2025-01-22,Natural Resources and Environment
+1935717,1479,Senate,2025-01-22,Judiciary
+1935522,1471,Senate,2025-01-22,Appropriations
+1936422,1474,Senate,2025-01-22,Education
+1935649,1472,Senate,2025-01-22,Commerce
+1936330,1474,Senate,2025-01-22,Education
+1935394,1485,Senate,2025-01-22,State Government
+1916102,1470,Senate,2025-01-13,Agriculture
+1936267,1485,Senate,2025-01-22,State Government
+1935554,1474,Senate,2025-01-22,Education
+1935973,1472,Senate,2025-01-22,Commerce
+1935813,1487,Senate,2025-01-22,Veterans Affairs
+1935813,1468,House,2025-03-11,Veterans Affairs
+1935781,1485,Senate,2025-01-22,State Government
+1936394,1472,Senate,2025-01-22,Commerce
+1935751,1488,Senate,2025-01-22,Ways and Means
+1935620,1481,Senate,2025-01-22,Local Government
+1936201,1479,Senate,2025-01-22,Judiciary
+1935339,4682,Senate,2025-01-22,Health and Human Services
+1938772,1485,Senate,2025-01-23,State Government
+1992780,1485,Senate,2025-03-05,State Government
+2022792,1488,Senate,2025-04-10,Ways and Means
+2022792,1469,House,2025-04-16,Ways and Means
+1938856,1485,Senate,2025-01-23,State Government
+2071916,1479,Senate,2026-01-12,Judiciary
+2071587,1485,Senate,2026-01-12,State Government
+2072699,1485,Senate,2026-01-13,State Government
+2088804,1485,Senate,2026-01-21,State Government
+2089252,1485,Senate,2026-01-21,State Government
+2090292,1485,Senate,2026-01-22,State Government
+2093581,1485,Senate,2026-01-26,State Government
+2112148,1474,Senate,2026-02-09,Education
+2113024,1485,Senate,2026-02-10,State Government
+2114558,1451,House,2026-03-10,Agriculture
+2118131,1485,Senate,2026-02-17,State Government
+1946210,1485,Senate,2025-01-29,State Government
+1964806,1485,Senate,2025-02-19,State Government
+1970073,1485,Senate,2025-02-13,State Government
+1972628,1485,Senate,2025-02-17,State Government
+1982281,2443,Senate,2025-06-16,Natural Resources and Environment
+1983828,1485,Senate,2025-02-25,State Government
+2078081,1484,Senate,2026-01-14,Rules and Administration
+2086961,1484,Senate,2026-01-20,Rules and Administration
+2086846,1484,Senate,2026-01-20,Rules and Administration
+2088879,1484,Senate,2026-01-21,Rules and Administration
+2106496,1484,Senate,2026-02-03,Rules and Administration
+2115376,1484,Senate,2026-02-12,Rules and Administration
+2120136,1484,Senate,2026-02-19,Rules and Administration
+2120501,1484,Senate,2026-02-19,Rules and Administration
+2123408,1484,Senate,2026-02-24,Rules and Administration
+2131322,1484,Senate,2026-03-09,Rules and Administration
+2137269,1484,Senate,2026-03-23,Rules and Administration
+2137198,1484,Senate,2026-03-23,Rules and Administration
+2142858,1484,Senate,2026-04-14,Rules and Administration
+1964185,1484,Senate,2025-02-10,Rules and Administration
+1992729,1484,Senate,2025-03-05,Rules and Administration
+1996516,1484,Senate,2025-03-10,Rules and Administration
+2005983,1484,Senate,2025-03-13,Rules and Administration
+2010522,1484,Senate,2025-03-18,Rules and Administration
+2019652,1484,Senate,2025-04-03,Rules and Administration
+2022648,1484,Senate,2025-04-10,Rules and Administration
+1917047,1479,Senate,2025-01-14,Judiciary
+1917179,1479,Senate,2025-01-14,Judiciary
+1917605,1479,Senate,2025-01-14,Judiciary
+1917587,1479,Senate,2025-01-14,Judiciary
+1918301,1479,Senate,2025-01-14,Judiciary
+1917926,1479,Senate,2025-01-14,Judiciary
+1918115,1479,Senate,2025-01-14,Judiciary
+1917739,1479,Senate,2025-01-14,Judiciary
+1917833,1479,Senate,2025-01-14,Judiciary
+1918021,1481,Senate,2025-01-14,Local Government
+1918208,1481,Senate,2025-01-14,Local Government
+1917649,4682,Senate,2025-01-14,Health and Human Services
+1918395,1481,Senate,2025-01-14,Local Government
+1920557,4683,Senate,2025-01-15,Workforce
+1920702,1486,Senate,2025-01-15,Transportation
+1922900,4682,Senate,2025-01-16,Health and Human Services
+1922781,4682,Senate,2025-01-16,Health and Human Services
+1924098,1481,Senate,2025-01-16,Local Government
+1931272,1486,Senate,2025-01-21,Transportation
+1931313,1476,Senate,2025-01-21,Ethics
+1931391,1476,Senate,2025-01-21,Ethics
+1931813,1474,Senate,2025-01-21,Education
+1933086,1474,Senate,2025-01-21,Education
+1932896,1474,Senate,2025-01-21,Education
+1931911,1474,Senate,2025-01-21,Education
+1932598,1474,Senate,2025-01-21,Education
+1932406,1474,Senate,2025-01-21,Education
+1932503,1474,Senate,2025-01-21,Education
+1934376,4682,Senate,2025-01-22,Health and Human Services
+1935086,1474,Senate,2025-01-22,Education
+1934778,1485,Senate,2025-01-22,State Government
+1935266,1485,Senate,2025-01-22,State Government
+1934963,1485,Senate,2025-01-22,State Government
+1934900,1485,Senate,2025-01-22,State Government
+1935205,1485,Senate,2025-01-22,State Government
+1934714,1474,Senate,2025-01-22,Education
+1934656,1487,Senate,2025-01-22,Veterans Affairs
+1934842,1472,Senate,2025-01-22,Commerce
+1936926,1485,Senate,2025-01-23,State Government
+1936874,4683,Senate,2025-01-23,Workforce
+1937107,2443,Senate,2025-01-23,Natural Resources and Environment
+1937733,1481,Senate,2025-01-23,Local Government
+1942475,1486,Senate,2025-01-27,Transportation
+1942397,1486,Senate,2025-01-27,Transportation
+1942788,1486,Senate,2025-01-27,Transportation
+1942330,1486,Senate,2025-01-27,Transportation
+1942948,1472,Senate,2025-01-27,Commerce
+1943732,1487,Senate,2025-01-28,Veterans Affairs
+1943647,1487,Senate,2025-01-28,Veterans Affairs
+1943810,1487,Senate,2025-01-28,Veterans Affairs
+1943633,1479,Senate,2025-01-28,Judiciary
+1943620,4682,Senate,2025-01-28,Health and Human Services
+1943784,1474,Senate,2025-01-28,Education
+1943772,1470,Senate,2025-01-28,Agriculture
+1943796,1479,Senate,2025-01-28,Judiciary
+1944095,1479,Senate,2025-01-28,Judiciary
+1943563,1479,Senate,2025-01-28,Judiciary
+1943515,1479,Senate,2025-01-28,Judiciary
+1943601,1486,Senate,2025-01-28,Transportation
+1943840,1472,Senate,2025-01-28,Commerce
+1944457,1485,Senate,2025-01-28,State Government
+1944250,2443,Senate,2025-01-28,Natural Resources and Environment
+1944405,2443,Senate,2025-01-28,Natural Resources and Environment
+1943990,2443,Senate,2025-01-28,Natural Resources and Environment
+1943886,1474,Senate,2025-01-28,Education
+1944147,1474,Senate,2025-01-28,Education
+1944197,1474,Senate,2025-01-28,Education
+1944834,4683,Senate,2025-01-28,Workforce
+1945885,1481,Senate,2025-01-29,Local Government
+1946247,1472,Senate,2025-01-29,Commerce
+1946451,2443,Senate,2025-01-29,Natural Resources and Environment
+1946089,1481,Senate,2025-01-29,Local Government
+1946029,1481,Senate,2025-01-29,Local Government
+1947431,4682,Senate,2025-01-29,Health and Human Services
+1948640,1474,Senate,2025-01-30,Education
+1949106,1474,Senate,2025-01-30,Education
+1948877,1474,Senate,2025-01-30,Education
+1953690,2443,Senate,2025-02-04,Natural Resources and Environment
+1953523,2443,Senate,2025-02-04,Natural Resources and Environment
+1953646,4682,Senate,2025-02-04,Health and Human Services
+1953444,4682,Senate,2025-02-04,Health and Human Services
+1953407,4682,Senate,2025-02-04,Health and Human Services
+1953967,1485,Senate,2025-02-04,State Government
+1953767,1485,Senate,2025-02-04,State Government
+1953330,1485,Senate,2025-02-04,State Government
+1953602,1485,Senate,2025-02-04,State Government
+1953481,1485,Senate,2025-02-04,State Government
+1953368,1485,Senate,2025-02-04,State Government
+1953807,1485,Senate,2025-02-04,State Government
+1953851,1485,Senate,2025-02-04,State Government
+1953932,1486,Senate,2025-02-04,Transportation
+1953561,1474,Senate,2025-02-04,Education
+1953892,2443,Senate,2025-02-04,Natural Resources and Environment
+1954165,1481,Senate,2025-02-04,Local Government
+1954793,1481,Senate,2025-02-04,Local Government
+1954839,1479,Senate,2025-02-04,Judiciary
+1954697,1479,Senate,2025-02-04,Judiciary
+1954026,1479,Senate,2025-02-04,Judiciary
+1954117,1479,Senate,2025-02-04,Judiciary
+1954980,1474,Senate,2025-02-04,Education
+1954744,2443,Senate,2025-02-04,Natural Resources and Environment
+1954934,2443,Senate,2025-02-04,Natural Resources and Environment
+1957071,1472,Senate,2025-02-05,Commerce
+1957348,1481,Senate,2025-02-05,Local Government
+1958947,1481,Senate,2025-02-06,Local Government
+1964818,1485,Senate,2025-02-11,State Government
+1964844,1486,Senate,2025-02-11,Transportation
+1964959,1481,Senate,2025-02-11,Local Government
+1965133,1486,Senate,2025-02-11,Transportation
+1965373,4683,Senate,2025-02-11,Workforce
+1965046,4683,Senate,2025-02-11,Workforce
+1965321,1472,Senate,2025-02-11,Commerce
+1966441,1472,Senate,2025-02-12,Commerce
+1968776,1481,Senate,2025-02-13,Local Government
+1968592,1481,Senate,2025-02-13,Local Government
+1968729,1481,Senate,2025-02-13,Local Government
+1968476,1481,Senate,2025-02-13,Local Government
+1968741,1481,Senate,2025-02-13,Local Government
+1968464,4683,Senate,2025-02-13,Workforce
+1968913,4682,Senate,2025-02-13,Health and Human Services
+1969080,4682,Senate,2025-02-13,Health and Human Services
+1969661,1479,Senate,2025-02-13,Judiciary
+1968954,1479,Senate,2025-02-13,Judiciary
+1969292,1479,Senate,2025-02-13,Judiciary
+1969313,1479,Senate,2025-02-13,Judiciary
+1969267,1479,Senate,2025-02-13,Judiciary
+1969506,1479,Senate,2025-02-13,Judiciary
+1972291,1485,Senate,2025-02-17,State Government
+1972405,1485,Senate,2025-02-17,State Government
+1972155,1485,Senate,2025-02-17,State Government
+1972366,1488,Senate,2025-02-17,Ways and Means
+1972810,2443,Senate,2025-02-17,Natural Resources and Environment
+1972826,2443,Senate,2025-02-17,Natural Resources and Environment
+1972677,2443,Senate,2025-02-17,Natural Resources and Environment
+1973142,1474,Senate,2025-02-18,Education
+1973318,4682,Senate,2025-02-18,Health and Human Services
+1973123,4682,Senate,2025-02-18,Health and Human Services
+1973156,4682,Senate,2025-02-18,Health and Human Services
+1973377,1486,Senate,2025-02-18,Transportation
+1973328,1481,Senate,2025-02-18,Local Government
+1973467,1485,Senate,2025-02-18,State Government
+1973565,4689,Senate,2025-02-18,Technology
+1973869,1472,Senate,2025-02-18,Commerce
+1973701,1472,Senate,2025-02-18,Commerce
+1973754,1472,Senate,2025-02-18,Commerce
+1973835,1472,Senate,2025-02-18,Commerce
+1973540,1472,Senate,2025-02-18,Commerce
+1973480,1472,Senate,2025-02-18,Commerce
+1973492,1472,Senate,2025-02-18,Commerce
+1973620,1481,Senate,2025-02-18,Local Government
+1973813,1481,Senate,2025-02-18,Local Government
+1974070,1488,Senate,2025-02-18,Ways and Means
+1974094,1488,Senate,2025-02-18,Ways and Means
+1974019,1488,Senate,2025-02-18,Ways and Means
+1973919,1488,Senate,2025-02-18,Ways and Means
+1974044,1488,Senate,2025-02-18,Ways and Means
+1973993,1488,Senate,2025-02-18,Ways and Means
+1975116,1470,Senate,2025-02-19,Agriculture
+1974898,1481,Senate,2025-02-19,Local Government
+1975178,1470,Senate,2025-02-19,Agriculture
+1975024,1486,Senate,2025-02-19,Transportation
+1975134,1486,Senate,2025-02-19,Transportation
+1975224,4682,Senate,2025-02-19,Health and Human Services
+1975435,1474,Senate,2025-02-19,Education
+1975509,4683,Senate,2025-02-19,Workforce
+1977021,1479,Senate,2025-02-20,Judiciary
+1977086,1485,Senate,2025-02-20,State Government
+1977495,1472,Senate,2025-02-20,Commerce
+1977764,4682,Senate,2025-02-20,Health and Human Services
+1977475,4682,Senate,2025-02-20,Health and Human Services
+1977414,4682,Senate,2025-02-20,Health and Human Services
+1977957,4683,Senate,2025-02-20,Workforce
+1981319,4683,Senate,2025-02-24,Workforce
+1981302,4682,Senate,2025-02-24,Health and Human Services
+1981188,1485,Senate,2025-02-24,State Government
+1981151,1485,Senate,2025-02-24,State Government
+1981580,4682,Senate,2025-02-24,Health and Human Services
+1981758,2443,Senate,2025-02-24,Natural Resources and Environment
+1981843,1479,Senate,2025-02-24,Judiciary
+1982704,1481,Senate,2025-02-25,Local Government
+1982405,1481,Senate,2025-02-25,Local Government
+1982270,1481,Senate,2025-02-25,Local Government
+1982617,1481,Senate,2025-02-25,Local Government
+1982461,1481,Senate,2025-02-25,Local Government
+1983521,1472,Senate,2025-02-25,Commerce
+1983130,1472,Senate,2025-02-25,Commerce
+1983473,1472,Senate,2025-02-25,Commerce
+1983277,1481,Senate,2025-02-25,Local Government
+1984312,4683,Senate,2025-02-26,Workforce
+1984118,1481,Senate,2025-02-26,Local Government
+1984141,1486,Senate,2025-02-26,Transportation
+1985585,1472,Senate,2025-02-26,Commerce
+1985776,1472,Senate,2025-02-26,Commerce
+1985546,1472,Senate,2025-02-26,Commerce
+1989424,1481,Senate,2025-03-03,Local Government
+1990053,2443,Senate,2025-03-03,Natural Resources and Environment
+1990008,2443,Senate,2025-03-03,Natural Resources and Environment
+1989868,2443,Senate,2025-03-03,Natural Resources and Environment
+1990556,1479,Senate,2025-03-04,Judiciary
+1990629,1479,Senate,2025-03-04,Judiciary
+1990870,1479,Senate,2025-03-04,Judiciary
+1990518,1484,Senate,2025-03-04,Rules and Administration
+1991203,1472,Senate,2025-03-04,Commerce
+1991072,1472,Senate,2025-03-04,Commerce
+1991186,1488,Senate,2025-03-04,Ways and Means
+1991894,1481,Senate,2025-03-05,Local Government
+1992343,1472,Senate,2025-03-05,Commerce
+1993755,1488,Senate,2025-03-06,Ways and Means
+1993613,1488,Senate,2025-03-06,Ways and Means
+1994008,1488,Senate,2025-03-06,Ways and Means
+1993688,1488,Senate,2025-03-06,Ways and Means
+1993506,1488,Senate,2025-03-06,Ways and Means
+1993549,1488,Senate,2025-03-06,Ways and Means
+2010741,1488,Senate,2025-03-19,Ways and Means
+2017508,1488,Senate,2025-03-31,Ways and Means
+2017903,1471,Senate,2025-04-01,Appropriations
+2017927,1471,Senate,2025-04-01,Appropriations
+2017842,1471,Senate,2025-04-01,Appropriations
+2017701,1471,Senate,2025-04-01,Appropriations
+2017756,1471,Senate,2025-04-01,Appropriations
+2019577,1488,Senate,2025-04-03,Ways and Means
+2021349,1471,Senate,2025-04-08,Appropriations
+2021397,1471,Senate,2025-04-08,Appropriations
+2021357,1471,Senate,2025-04-08,Appropriations
+2021339,1471,Senate,2025-04-08,Appropriations
+2021829,1471,Senate,2025-04-09,Appropriations
+2022186,1488,Senate,2025-04-09,Ways and Means
+2023756,1471,Senate,2025-04-14,Appropriations
+2024905,1488,Senate,2025-04-17,Ways and Means
+2026891,1471,Senate,2025-04-28,Appropriations
+2026836,1471,Senate,2025-04-28,Appropriations
+2026852,1471,Senate,2025-04-28,Appropriations
+2026863,1471,Senate,2025-04-28,Appropriations
+2026823,1471,Senate,2025-04-28,Appropriations
+2026879,1471,Senate,2025-04-28,Appropriations
+2026911,1471,Senate,2025-04-28,Appropriations
+2027246,1471,Senate,2025-04-29,Appropriations
+2027621,1471,Senate,2025-04-30,Appropriations
+2030547,1488,Senate,2025-05-12,Ways and Means
+2030978,1471,Senate,2025-05-13,Appropriations
+2031232,1471,Senate,2025-05-14,Appropriations
+2070961,1488,Senate,2026-01-12,Ways and Means
+2071467,1485,Senate,2026-01-12,State Government
+2071450,4683,Senate,2026-01-12,Workforce
+2071147,4683,Senate,2026-01-12,Workforce
+2071168,4683,Senate,2026-01-12,Workforce
+2071127,4683,Senate,2026-01-12,Workforce
+2071310,4683,Senate,2026-01-12,Workforce
+2072499,1481,Senate,2026-01-13,Local Government
+2072471,1481,Senate,2026-01-13,Local Government
+2072514,4689,Senate,2026-01-13,Technology
+2072485,4689,Senate,2026-01-13,Technology
+2072274,4689,Senate,2026-01-13,Technology
+2073027,4689,Senate,2026-01-13,Technology
+2072397,4689,Senate,2026-01-13,Technology
+2072826,1474,Senate,2026-01-13,Education
+2077545,4682,Senate,2026-01-14,Health and Human Services
+2077939,4682,Senate,2026-01-14,Health and Human Services
+2077850,1479,Senate,2026-01-14,Judiciary
+2077592,1479,Senate,2026-01-14,Judiciary
+2077753,1479,Senate,2026-01-14,Judiciary
+2077688,1479,Senate,2026-01-14,Judiciary
+2078007,1487,Senate,2026-01-14,Veterans Affairs
+2078135,1486,Senate,2026-01-14,Transportation
+2077709,1486,Senate,2026-01-14,Transportation
+2077762,1486,Senate,2026-01-14,Transportation
+2077908,1485,Senate,2026-01-14,State Government
+2077503,1485,Senate,2026-01-14,State Government
+2078169,1485,Senate,2026-01-14,State Government
+2078070,1485,Senate,2026-01-14,State Government
+2077962,1485,Senate,2026-01-14,State Government
+2077514,1485,Senate,2026-01-14,State Government
+2078045,1485,Senate,2026-01-14,State Government
+2077635,1485,Senate,2026-01-14,State Government
+2079386,1488,Senate,2026-01-14,Ways and Means
+2081166,1479,Senate,2026-01-15,Judiciary
+2080679,1485,Senate,2026-01-15,State Government
+2080597,1485,Senate,2026-01-15,State Government
+2081534,1485,Senate,2026-01-15,State Government
+2081450,1485,Senate,2026-01-15,State Government
+2080996,1485,Senate,2026-01-15,State Government
+2081023,1474,Senate,2026-01-15,Education
+2081051,1474,Senate,2026-01-15,Education
+2081479,1474,Senate,2026-01-15,Education
+2086719,4683,Senate,2026-01-20,Workforce
+2086910,1485,Senate,2026-01-20,State Government
+2086734,1485,Senate,2026-01-20,State Government
+2086862,1485,Senate,2026-01-20,State Government
+2086894,1474,Senate,2026-01-20,Education
+2086686,1474,Senate,2026-01-20,Education
+2086979,1474,Senate,2026-01-20,Education
+2086610,4683,Senate,2026-01-20,Workforce
+2087893,1486,Senate,2026-01-21,Transportation
+2087907,1472,Senate,2026-01-21,Commerce
+2087956,1472,Senate,2026-01-21,Commerce
+2087939,1472,Senate,2026-01-21,Commerce
+2088140,1472,Senate,2026-01-21,Commerce
+2087755,1472,Senate,2026-01-21,Commerce
+2087817,1472,Senate,2026-01-21,Commerce
+2090083,4682,Senate,2026-01-22,Health and Human Services
+2090773,1472,Senate,2026-01-22,Commerce
+2090273,1472,Senate,2026-01-22,Commerce
+2090245,1472,Senate,2026-01-22,Commerce
+2090226,1472,Senate,2026-01-22,Commerce
+2090418,1472,Senate,2026-01-22,Commerce
+2090727,1472,Senate,2026-01-22,Commerce
+2090750,1472,Senate,2026-01-22,Commerce
+2090602,1472,Senate,2026-01-22,Commerce
+2090712,1472,Senate,2026-01-22,Commerce
+2090991,1481,Senate,2026-01-22,Local Government
+2090790,1481,Senate,2026-01-22,Local Government
+2093613,4683,Senate,2026-01-26,Workforce
+2093673,4683,Senate,2026-01-26,Workforce
+2093737,1474,Senate,2026-01-26,Education
+2094371,1485,Senate,2026-01-27,State Government
+2094350,1485,Senate,2026-01-27,State Government
+2094388,1479,Senate,2026-01-27,Judiciary
+2094460,1485,Senate,2026-01-27,State Government
+2094409,1485,Senate,2026-01-27,State Government
+2094319,1487,Senate,2026-01-27,Veterans Affairs
+2094399,4689,Senate,2026-01-27,Technology
+2094704,4682,Senate,2026-01-27,Health and Human Services
+2094562,4682,Senate,2026-01-27,Health and Human Services
+2094664,4682,Senate,2026-01-27,Health and Human Services
+2094697,4682,Senate,2026-01-27,Health and Human Services
+2094493,4689,Senate,2026-01-27,Technology
+2094609,4689,Senate,2026-01-27,Technology
+2095585,1479,Senate,2026-01-28,Judiciary
+2095534,1479,Senate,2026-01-28,Judiciary
+2095567,1479,Senate,2026-01-28,Judiciary
+2095709,1472,Senate,2026-01-28,Commerce
+2095575,1472,Senate,2026-01-28,Commerce
+2095529,1472,Senate,2026-01-28,Commerce
+2095601,1472,Senate,2026-01-28,Commerce
+2095682,1472,Senate,2026-01-28,Commerce
+2096070,1474,Senate,2026-01-28,Education
+2101072,4682,Senate,2026-01-29,Health and Human Services
+2101675,1481,Senate,2026-01-29,Local Government
+2102208,1481,Senate,2026-01-29,Local Government
+2102129,1481,Senate,2026-01-29,Local Government
+2103320,1474,Senate,2026-02-02,Education
+2105084,2443,Senate,2026-02-03,Natural Resources and Environment
+2104873,1486,Senate,2026-02-03,Transportation
+2105055,1472,Senate,2026-02-03,Commerce
+2104845,1472,Senate,2026-02-03,Commerce
+2105011,1472,Senate,2026-02-03,Commerce
+2104919,1472,Senate,2026-02-03,Commerce
+2105098,1471,Senate,2026-02-03,Appropriations
+2106562,1474,Senate,2026-02-03,Education
+2106471,1474,Senate,2026-02-03,Education
+2106403,1474,Senate,2026-02-03,Education
+2107195,4682,Senate,2026-02-04,Health and Human Services
+2107135,1481,Senate,2026-02-04,Local Government
+2107127,1481,Senate,2026-02-04,Local Government
+2107227,1481,Senate,2026-02-04,Local Government
+2107444,1479,Senate,2026-02-04,Judiciary
+2107855,4682,Senate,2026-02-04,Health and Human Services
+2107918,1486,Senate,2026-02-04,Transportation
+2108818,4682,Senate,2026-02-05,Health and Human Services
+2109690,1470,Senate,2026-02-05,Agriculture
+2109733,2443,Senate,2026-02-05,Natural Resources and Environment
+2109861,2443,Senate,2026-02-05,Natural Resources and Environment
+2112116,1485,Senate,2026-02-09,State Government
+2112195,1470,Senate,2026-02-09,Agriculture
+2112160,1470,Senate,2026-02-09,Agriculture
+2112240,2443,Senate,2026-02-09,Natural Resources and Environment
+2112093,1486,Senate,2026-02-09,Transportation
+2112025,2443,Senate,2026-02-09,Natural Resources and Environment
+2112887,1481,Senate,2026-02-10,Local Government
+2112881,1488,Senate,2026-02-10,Ways and Means
+2112919,4682,Senate,2026-02-10,Health and Human Services
+2113086,1486,Senate,2026-02-10,Transportation
+2112940,1486,Senate,2026-02-10,Transportation
+2113094,1470,Senate,2026-02-10,Agriculture
+2113186,1481,Senate,2026-02-10,Local Government
+2113221,1481,Senate,2026-02-10,Local Government
+2113226,1481,Senate,2026-02-10,Local Government
+2113197,1481,Senate,2026-02-10,Local Government
+2113158,1481,Senate,2026-02-10,Local Government
+2113309,4682,Senate,2026-02-10,Health and Human Services
+2113278,4682,Senate,2026-02-10,Health and Human Services
+2113291,4682,Senate,2026-02-10,Health and Human Services
+2113184,1472,Senate,2026-02-10,Commerce
+2113249,1472,Senate,2026-02-10,Commerce
+2113285,1472,Senate,2026-02-10,Commerce
+2113244,4682,Senate,2026-02-10,Health and Human Services
+2113473,1474,Senate,2026-02-10,Education
+2114119,1479,Senate,2026-02-11,Judiciary
+2114038,1481,Senate,2026-02-11,Local Government
+2114100,1485,Senate,2026-02-11,State Government
+2114030,1485,Senate,2026-02-11,State Government
+2114005,1479,Senate,2026-02-11,Judiciary
+2114195,1481,Senate,2026-02-11,Local Government
+2114177,1481,Senate,2026-02-11,Local Government
+2114204,1486,Senate,2026-02-11,Transportation
+2114225,1479,Senate,2026-02-11,Judiciary
+2114257,1479,Senate,2026-02-11,Judiciary
+2114349,1479,Senate,2026-02-11,Judiciary
+2114401,1479,Senate,2026-02-11,Judiciary
+2114234,1479,Senate,2026-02-11,Judiciary
+2114372,1479,Senate,2026-02-11,Judiciary
+2114164,1479,Senate,2026-02-11,Judiciary
+2114185,1479,Senate,2026-02-11,Judiciary
+2114315,1474,Senate,2026-02-11,Education
+2114267,1474,Senate,2026-02-11,Education
+2114585,1479,Senate,2026-02-11,Judiciary
+2115054,1485,Senate,2026-02-12,State Government
+2115471,1479,Senate,2026-02-12,Judiciary
+2116033,1472,Senate,2026-02-12,Commerce
+2117354,4683,Senate,2026-02-16,Workforce
+2117425,1474,Senate,2026-02-16,Education
+2117498,2443,Senate,2026-02-16,Natural Resources and Environment
+2117523,1481,Senate,2026-02-16,Local Government
+2117431,1486,Senate,2026-02-16,Transportation
+2117657,4689,Senate,2026-02-16,Technology
+2118057,1481,Senate,2026-02-17,Local Government
+2117968,1485,Senate,2026-02-17,State Government
+2118238,1472,Senate,2026-02-17,Commerce
+2118224,1472,Senate,2026-02-17,Commerce
+2118258,1472,Senate,2026-02-17,Commerce
+2118144,1472,Senate,2026-02-17,Commerce
+2123985,1488,Senate,2026-02-25,Ways and Means
+2127856,1471,Senate,2026-03-02,Appropriations
+2128185,1471,Senate,2026-03-03,Appropriations
+2132342,1471,Senate,2026-03-11,Appropriations
+2132315,1471,Senate,2026-03-11,Appropriations
+2132374,1471,Senate,2026-03-11,Appropriations
+2135140,1471,Senate,2026-03-17,Appropriations
+2135160,1471,Senate,2026-03-17,Appropriations
+2135082,1471,Senate,2026-03-17,Appropriations
+2135109,1471,Senate,2026-03-17,Appropriations
+2139410,1471,Senate,2026-03-30,Appropriations
+2141156,1471,Senate,2026-04-06,Appropriations
+2141364,1471,Senate,2026-04-06,Appropriations
+2141890,1471,Senate,2026-04-08,Appropriations
+2142428,1488,Senate,2026-04-13,Ways and Means
+2147555,1471,Senate,2026-04-30,Appropriations
+2147548,1471,Senate,2026-04-30,Appropriations
+2147539,1488,Senate,2026-05-01,Ways and Means
+2147545,1471,Senate,2026-05-03,Appropriations

@@ -13,6 +13,8 @@
 #   legiscan/ga{N}/derived/history.csv
 #   legiscan/ga{N}/derived/rollcalls.csv
 #   legiscan/ga{N}/derived/documents.csv
+#   legiscan/ga{N}/derived/referrals.csv   (not in the bulk CSVs: every
+#     committee a bill was referred to, from the bill JSON's referrals[])
 #
 # Usage:
 #   source("R/legislature/01c_generate_csvs.R")
@@ -79,6 +81,23 @@ extract_bill_row <- function(b) {
     last_action      = last_action,
     url              = b$url        %||% NA_character_,
     state_link       = b$state_link %||% NA_character_
+  )
+}
+
+# Every committee referral, in order; a bill can go to the same committee
+# twice. bills.csv's committee_id is only the committee a bill sits in now
+# (0 once it has left), so committee pages and bill pages read this instead.
+EMPTY_REFERRALS <- tibble(bill_id = integer(), committee_id = integer(),
+                          chamber = character(), date = character(), name = character())
+
+extract_referrals <- function(b) {
+  if (!is.data.frame(b$referrals) || nrow(b$referrals) == 0) return(NULL)
+  tibble(
+    bill_id      = b$bill_id,
+    committee_id = b$referrals$committee_id,
+    chamber      = expand_chamber(b$referrals$chamber),
+    date         = b$referrals$date,
+    name         = b$referrals$name
   )
 }
 
@@ -355,16 +374,20 @@ generate_csvs <- function(
   sponsors_df  <- map(bills_raw, extract_sponsors)     |> list_rbind()
   history_df   <- map(bills_raw, extract_history)      |> list_rbind()
   documents_df <- map(bills_raw, extract_documents)    |> list_rbind()
+  referrals_df <- map(bills_raw, extract_referrals)    |> list_rbind() |>
+    bind_rows(EMPTY_REFERRALS)
 
   write_csv(bills_df,     file.path(csv_dir, "bills.csv"))
   write_csv(sponsors_df,  file.path(csv_dir, "sponsors.csv"))
   write_csv(history_df,   file.path(csv_dir, "history.csv"))
   write_csv(documents_df, file.path(csv_dir, "documents.csv"))
+  write_csv(referrals_df, file.path(csv_dir, "referrals.csv"))
 
   message(sprintf("  bills.csv:     %d rows", nrow(bills_df)))
   message(sprintf("  sponsors.csv:  %d rows", nrow(sponsors_df)))
   message(sprintf("  history.csv:   %d rows", nrow(history_df)))
   message(sprintf("  documents.csv: %d rows", nrow(documents_df)))
+  message(sprintf("  referrals.csv: %d rows", nrow(referrals_df)))
 
   # --------------------------------------------------------------------------
   # 2. Vote JSONs -> rollcalls.csv, votes.csv
@@ -432,6 +455,7 @@ generate_csvs <- function(
     sponsors  = nrow(sponsors_df),
     history   = nrow(history_df),
     documents = nrow(documents_df),
+    referrals = nrow(referrals_df),
     rollcalls = nrow(rollcalls_df),
     votes     = nrow(votes_df),
     people    = nrow(people_df)

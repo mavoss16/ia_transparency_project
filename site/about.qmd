@@ -13,7 +13,8 @@ It is an independent, nonpartisan project. It is not affiliated with the Iowa Le
 ## What's here
 
 - **[Legislation](legislation/index.qmd)**: every bill and resolution in the current General Assembly, with its status, history, sponsors, roll call votes and lobbying declarations.
-- **[Legislators](legislators/index.qmd)**: a page for each member of the House and Senate, with their committees, sponsored bills, voting record, the members they vote with most, and their election results.
+- **[Legislators](legislators/index.qmd)**: a page for each member of the House and Senate, with their sponsored bills, voting record, the members they vote with most, and their election results.
+- **[Committees](committees/index.qmd)**: each House and Senate committee, with the bills referred to it, the bills it sponsored and its committee votes.
 - **[Lobbying](lobbying/index.qmd)**: the organizations that declared a position on bills, which bills they declared on, and how those bills fared.
 - **[Weekly activity](activity/index.qmd)**: what moved in the Legislature each week of the session.
 

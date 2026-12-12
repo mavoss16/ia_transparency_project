@@ -109,6 +109,12 @@ bill_dir_href <- function(ga = CURRENT_GA, up = 0) {
   paste0(strrep("../", up), "legislation/", ga_slug(ga), "/")
 }
 
+#' Relative href of a session's committee directory, with a trailing slash
+#' @inheritParams bill_dir_href
+committee_dir_href <- function(ga = CURRENT_GA, up = 0) {
+  paste0(strrep("../", up), "committees/", ga_slug(ga), "/")
+}
+
 #' Render-manifest key for a page that belongs to one session: "ga91/HF1"
 session_item_id <- function(ga, id) paste0(ga_slug(ga), "/", id)
 
@@ -156,7 +162,9 @@ DERIVED_COL_TYPES <- list(
   votes = readr::cols(roll_call_id = "d", people_id = "d", vote = "d", vote_desc = "c"),
   rollcalls = readr::cols(bill_id = "d", roll_call_id = "d", date = "D", chamber = "c",
                           description = "c", yea = "d", nay = "d", nv = "d",
-                          absent = "d", total = "d", date_source = "c")
+                          absent = "d", total = "d", date_source = "c"),
+  referrals = readr::cols(bill_id = "d", committee_id = "d", chamber = "c",
+                          date = "D", name = "c")
 )
 
 #' Read one of a session's derived CSVs (bills, sponsors, votes, ...)
@@ -194,11 +202,12 @@ SECTION_INDEX_INPUTS <- list(
   legislation = \(ga) ga_csv("bills", ga),
   legislators = \(ga) file.path(ga_paths(ga)$votes, "legislator_stats.rds"),
   lobbying    = \(ga) file.path(ga_paths(ga)$lobbying, "organization_bills.rds"),
+  committees  = \(ga) ga_csv("referrals", ga),
   activity    = \(ga) file.path(ga_paths(ga)$bills, "bill_actions.rds")
 )
 
 #' Sessions that have a page in a site section, oldest first
-#' @param section "legislation", "legislators", "lobbying" or "activity"
+#' @param section "legislation", "legislators", "committees", "lobbying" or "activity"
 section_gas <- function(section) {
   gas <- available_gas()
   gas[file.exists(vapply(gas, SECTION_INDEX_INPUTS[[section]], character(1)))]

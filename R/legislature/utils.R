@@ -96,18 +96,41 @@ get_committee_filename <- function(people_id, people_df = NULL) {
   paste0(chamber, "-", committee_name, "-", people_id)
 }
 
-#' A committee's own roll calls: those whose description names it,
-#' "{Chamber} {Committee Name} Report". The people record and the vote
-#' descriptions disagree on "&" vs "And" (Senate Ways & Means), so either
-#' matches either. Used by the committee page and its render digest.
+#' Committee pages for a session: one row per committee with its page's
+#' filename and display name ("House Ways and Means"). LegiScan names
+#' committees "Ways And Means"; the display name lowercases the joiner.
+#' @param people people.csv for the session
+committee_pages <- function(people) {
+  people |>
+    filter(is.na(first_name) | first_name == "", committee_id > 0) |>
+    mutate(
+      chamber = if_else(role == "Sen", "Senate", "House"),
+      display_name = str_replace_all(name, " And ", " and "),
+      filename = map_chr(people_id, \(id) get_committee_filename(id, people))
+    ) |>
+    select(people_id, committee_id, chamber, display_name, filename)
+}
+
+#' A committee's own roll calls, confirmed ones only: the description names
+#' it ("{Chamber} {Committee Name} Report") AND the bill was referred to it.
+#' LegiScan's descriptions often name the wrong committee (a Ways and Means
+#' vote labelled Agriculture; only 993 of the 91st's 1,734 committee votes
+#' pass both tests), so the label alone isn't trusted. This drops correct
+#' votes on committee-drafted bills, which have no referral, until votes are
+#' matched by who voted (ROADMAP.md). The people record and the descriptions
+#' disagree on "&" vs "And" (Senate Ways & Means), so either matches either.
+#' Used by the committee page and its render digest.
 #' @param rollcalls Roll calls with a description column
 #' @param committee_name Committee name from people.csv
 #' @param role "Sen" or "Rep" from people.csv
-committee_rollcalls <- function(rollcalls, committee_name, role) {
+#' @param referred_bill_ids bill_ids referred to the committee (referrals.csv)
+committee_rollcalls <- function(rollcalls, committee_name, role, referred_bill_ids) {
   chamber_name <- if (role == "Sen") "Senate" else "House"
   name_pattern <- str_replace_all(committee_name, regex("\\s+(and|&)\\s+", ignore_case = TRUE), " (and|&) ")
-  vote_pattern <- str_glue("{chamber_name}.*{name_pattern}.*Report")
-  rollcalls |> filter(str_detect(description, regex(vote_pattern, ignore_case = TRUE)))
+  vote_pattern <- as.character(str_glue("{chamber_name}.*{name_pattern}.*Report"))
+  rollcalls |>
+    filter(str_detect(description, regex(vote_pattern, ignore_case = TRUE)),
+           bill_id %in% referred_bill_ids)
 }
 
 parse_district_number <- function(district_str) {

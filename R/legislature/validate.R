@@ -56,6 +56,7 @@ check_legislature_data <- function(ga = CURRENT_GA) {
   votes     <- read("votes")
   sponsors  <- read("sponsors")
   history   <- read("history")
+  referrals <- read("referrals")
   groups    <- read_rds(file.path(paths$bills, "groups.rds"))
   actions   <- read_rds(file.path(paths$bills, "bill_actions.rds"))
   stats     <- read_rds(file.path(paths$votes, "legislator_stats.rds"))
@@ -100,16 +101,28 @@ check_legislature_data <- function(ga = CURRENT_GA) {
     check("sponsors: every sponsored bill is known",
           all(sponsors$bill_id %in% bills$bill_id),
           sprintf("unknown bill_id: %s", show(setdiff(sponsors$bill_id, bills$bill_id)))),
-    # A warning: 01 skips committee sponsors when it fetches people, and a
-    # committee that isn't in LegiScan's session people list then has no name
-    # (91st: the House Administrative Rules Review Committee, 13763, and
-    # Government Oversight, 7092, on HF 2744, HF 2787, HSB 760, HSB 780)
+    # A warning: a sponsor with no people record shows no name. 01 syncs the
+    # session's people list since 2026-12-12, which fixed the 91st's two
+    # (House Administrative Rules Review Committee, 13763; Government
+    # Oversight, 7092)
     check("sponsors: every sponsor has a people record",
           all(sponsors$people_id %in% people$people_id),
           sprintf("people_id without a record: %s (bills %s)",
                   show(setdiff(sponsors$people_id, people$people_id)),
                   show(bills$bill_number[bills$bill_id %in%
                          sponsors$bill_id[!sponsors$people_id %in% people$people_id]], 10)),
+          severity = "warn"),
+    check("referrals: every referral tied to a known bill and dated",
+          all(referrals$bill_id %in% bills$bill_id) && n_na(referrals, c("bill_id", "committee_id", "date")) == 0,
+          sprintf("unknown bill_id: %s; %d rows with a missing bill, committee or date",
+                  show(setdiff(referrals$bill_id, bills$bill_id)),
+                  n_na(referrals, c("bill_id", "committee_id", "date")))),
+    # A warning: the bill page leaves such a committee unlinked, and the
+    # committee index leaves it out (it has no people record, so no page)
+    check("referrals: every committee referred to has a page",
+          all(referrals$committee_id %in% people$committee_id),
+          sprintf("committee_id without a people record: %s",
+                  show(setdiff(referrals$committee_id, people$committee_id))),
           severity = "warn"),
     check("history: every action dated and tied to a known bill",
           n_na(history, c("bill_id", "date", "action")) == 0 && all(history$bill_id %in% bills$bill_id),
@@ -164,6 +177,7 @@ check_legislature_data <- function(ga = CURRENT_GA) {
 
   counts <- c(bills = nrow(bills), people = nrow(people), rollcalls = nrow(rollcalls),
               votes = nrow(votes), sponsors = nrow(sponsors), history = nrow(history),
+              referrals = nrow(referrals),
               groups = nrow(groups), bill_actions = nrow(actions))
   results <- bind_rows(results, check_counts(counts, ga))
   attr(results, "counts") <- counts
