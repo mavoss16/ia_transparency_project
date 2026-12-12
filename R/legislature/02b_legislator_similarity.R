@@ -211,6 +211,12 @@ compute_legislator_similarity <- function(
 
     bind_rows(overall, cross, least_overall, least_own)
   })
+  # No floor votes yet (a new session's first days): keep the columns
+  if (nrow(top_n_rows) == 0) {
+    top_n_rows <- tibble(people_id_a = integer(), people_id_b = integer(),
+                         similarity = double(), n_shared = integer(),
+                         rank_type = character(), rank = integer())
+  }
 
   # Join display info for both legislators in each pair
   people_full <- read_csv(people_path, show_col_types = FALSE)  # first/last names for filenames

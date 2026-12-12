@@ -148,6 +148,25 @@ ga_csv <- function(name, ga = CURRENT_GA) {
   file.path(ga_paths(ga)$derived, paste0(name, ".csv"))
 }
 
+# Column types for the derived CSVs that can be empty. A new session's first
+# days have no roll calls, and readr reads a header-only file as character
+# columns, which then fail every join on people_id or roll_call_id. The types
+# are the ones readr guesses from a full file.
+DERIVED_COL_TYPES <- list(
+  votes = readr::cols(roll_call_id = "d", people_id = "d", vote = "d", vote_desc = "c"),
+  rollcalls = readr::cols(bill_id = "d", roll_call_id = "d", date = "D", chamber = "c",
+                          description = "c", yea = "d", nay = "d", nv = "d",
+                          absent = "d", total = "d", date_source = "c")
+)
+
+#' Read one of a session's derived CSVs (bills, sponsors, votes, ...)
+#' @param name CSV name without extension
+#' @param ga General Assembly
+read_ga_csv <- function(name, ga = CURRENT_GA) {
+  readr::read_csv(ga_csv(name, ga), show_col_types = FALSE, progress = FALSE,
+                  col_types = DERIVED_COL_TYPES[[name]])
+}
+
 # Sessions on disk ----------------------------------------------------------
 
 #' General Assemblies with derived LegiScan data on disk, up to CURRENT_GA,

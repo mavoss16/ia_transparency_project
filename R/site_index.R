@@ -5,9 +5,9 @@
 #
 # Quarto can't do this itself. Most pages are rendered one at a time and moved
 # out of docs/templates/, so Quarto's own sitemap and search index hold only
-# the latest batch, plus the templates rendered with their default parameters.
-# The templates have to stay in the project render: excluding them makes
-# Quarto treat them as standalone documents, without the site theme.
+# the latest batch. The templates have to stay in the project's render list:
+# excluding them makes Quarto treat them as standalone documents, without the
+# site theme. Only render_index_pages()'s "pages" profile leaves them out.
 #
 # Neither file carries a timestamp, so they change only when pages do.
 #

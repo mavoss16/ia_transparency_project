@@ -19,6 +19,38 @@ source(here::here("R/legislature/utils.R"))
 source(here::here("R/legislature/ui_helpers.R"))
 
 ga <- resolve_ga(params$ga)
+# A new session has no declarations until its first weekly lobbying run
+# (run_lobbying.R) finds some: the page then says so and stops after the hero
+org_bills_path <- SECTION_INDEX_INPUTS$lobbying(ga)
+has_data <- file.exists(org_bills_path) && nrow(readRDS(org_bills_path)) > 0
+```
+
+```{r}
+if (!has_data) {
+  latest <- tail(setdiff(section_gas("lobbying"), ga), 1)
+  tagList(
+    div(class = "ia-hero-row",
+      div(
+        div(class = "ia-eyebrow", paste(ga_label(ga), "·", ga_years(ga))),
+        h1("Lobbying"),
+        p(class = "ia-lead",
+          "Organizations that hire a registered lobbyist must declare, bill by bill, whether they are ",
+          "for, against or undecided on it. These pages collect those declarations by organization ",
+          "and show how the bills turned out."),
+        session_nav("lobbying", ga)
+      )
+    ),
+    ui_empty(tagList(
+      paste0("No declarations for the ", ga_label(ga), " are in yet; they are collected weekly. "),
+      if (length(latest))
+        tagList("See the ", tags$a(href = session_index_href(latest), paste0(ga_label(latest), "'s declarations")), ".")
+    ))
+  )
+}
+```
+
+```{r}
+if (!has_data) knitr::knit_exit()
 ```
 
 ```{r}

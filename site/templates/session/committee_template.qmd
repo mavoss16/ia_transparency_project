@@ -34,7 +34,7 @@ committee_data <- read_json(file.path(ga_paths(ga)$people_json, paste0(params$pe
 # Read related data
 bills <- read_csv(ga_csv("bills", ga), show_col_types = FALSE)
 sponsors <- read_csv(ga_csv("sponsors", ga), show_col_types = FALSE)
-rollcalls <- read_csv(ga_csv("rollcalls", ga), show_col_types = FALSE)
+rollcalls <- read_ga_csv("rollcalls", ga)
 
 # Determine chamber
 chamber_name <- if (committee_data$role == "Sen") "Senate" else "House"

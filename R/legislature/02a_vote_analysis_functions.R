@@ -116,7 +116,10 @@ load_people_data <- function(people_path) {
 #' @param votes_path Path to votes.csv
 #' @return Tibble of individual votes
 load_votes_data <- function(votes_path) {
-  read_csv(votes_path, show_col_types = FALSE) |>
+  # Types given, so a header-only file (no roll calls yet) still reads as numbers
+  read_csv(votes_path, show_col_types = FALSE,
+           col_types = cols(roll_call_id = "d", people_id = "d", vote = "d",
+                            vote_desc = "c")) |>
     mutate(
       vote_text = case_when(
         vote == 1 ~ "Yea",
@@ -135,6 +138,12 @@ load_votes_data <- function(votes_path) {
 #' @return Tibble of roll call metadata
 load_roll_call_metadata <- function(json_dir) {
   json_files <- list.files(json_dir, pattern = "\\.json$", full.names = TRUE)
+  # A new session's first days have no roll calls
+  empty <- tibble(roll_call_id = integer(), bill_id = integer(), vote_date = as.Date(character()),
+                  vote_desc = character(), yea_count = integer(), nay_count = integer(),
+                  nv_count = integer(), absent_count = integer(), total_count = integer(),
+                  passed = logical(), chamber = character())
+  if (length(json_files) == 0) return(empty)
 
   map_dfr(json_files, function(file) {
     json_data <- read_json(file)

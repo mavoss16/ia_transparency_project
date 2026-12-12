@@ -40,8 +40,8 @@ legislator <- read_json(file.path(ga_paths(ga)$people_json, paste0(params$people
 # Read related data
 bills <- read_csv(ga_csv("bills", ga), show_col_types = FALSE)
 sponsors <- read_csv(ga_csv("sponsors", ga), show_col_types = FALSE)
-votes <- read_csv(ga_csv("votes", ga), show_col_types = FALSE)
-rollcalls <- read_csv(ga_csv("rollcalls", ga), show_col_types = FALSE)
+votes <- read_ga_csv("votes", ga)
+rollcalls <- read_ga_csv("rollcalls", ga)
 
 # Full people table (with people_id) — used for succession detection + successor links
 people_full <- read_csv(ga_csv("people", ga), show_col_types = FALSE) |>
@@ -129,7 +129,8 @@ if (!is.null(leg_email) && nchar(leg_email) > 0)
 if (!is.null(legislator$ballotpedia) && nchar(legislator$ballotpedia) > 0)
   btns <- c(btns, list(a(href = sprintf("https://ballotpedia.org/%s", legislator$ballotpedia),
                          target = "_blank", "Ballotpedia ↗")))
-if (!is.null(legislator$votesmart_id) && nchar(as.character(legislator$votesmart_id)) > 0)
+# LegiScan gives 0 when it has no VoteSmart ID (new members, until it does)
+if (!is.null(legislator$votesmart_id) && !as.character(legislator$votesmart_id) %in% c("", "0"))
   btns <- c(btns, list(a(href = sprintf("https://justfacts.votesmart.org/candidate/%s", legislator$votesmart_id),
                          target = "_blank", "VoteSmart ↗")))
 links_div <- div(class = "ia-profile-actions", btns)

@@ -260,6 +260,17 @@ repair_rollcall_dates <- function(rollcalls, history) {
     select(-est)
 }
 
+# A new session's first days have no roll calls. Start from these so
+# rollcalls.csv and votes.csv still get their columns, which 02 and the
+# templates read.
+EMPTY_ROLLCALLS <- tibble(
+  bill_id = integer(), roll_call_id = integer(), date = character(),
+  chamber = character(), description = character(), yea = integer(),
+  nay = integer(), nv = integer(), absent = integer(), total = integer()
+)
+EMPTY_VOTES <- tibble(roll_call_id = integer(), people_id = integer(),
+                      vote = integer(), vote_desc = character())
+
 extract_votes <- function(rc) {
   if (!is.data.frame(rc$votes) || nrow(rc$votes) == 0) return(NULL)
   tibble(
@@ -374,8 +385,10 @@ generate_csvs <- function(
   message(sprintf("  %d roll calls parsed.", length(votes_raw)))
 
   rollcalls_df <- map(votes_raw, extract_rollcall_row) |> list_rbind() |>
+    bind_rows(EMPTY_ROLLCALLS) |>
     repair_rollcall_dates(history_df)
-  votes_df     <- map(votes_raw, extract_votes)        |> list_rbind()
+  votes_df     <- map(votes_raw, extract_votes)        |> list_rbind() |>
+    bind_rows(EMPTY_VOTES)
 
   repaired <- count(filter(rollcalls_df, date_source != "legiscan" | is.na(date_source)), date_source)
   if (nrow(repaired) > 0) {

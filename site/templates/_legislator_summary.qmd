@@ -64,7 +64,8 @@ district_map(map_districts, chamber, ga, bounds = bbox, height = 340) |>
 ```
 
 ```{r}
-district_extra
+# if() so an archive page's NULL isn't printed (knitr showed it as "NULL")
+if (!is.null(district_extra)) district_extra
 ```
 
 :::

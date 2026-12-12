@@ -175,7 +175,9 @@ compute_legislator_lobbyist_alignment <- function(
       mutate(rank_type = "most_opposed", rank = row_number())
 
     bind_rows(most_aligned, most_opposed)
-  })
+  }) |>
+    # No pairs yet (a new session before its floor votes): keep the columns
+    bind_rows(alignment[0, ] |> mutate(rank_type = character(), rank = integer()))
 
   # Join legislator display info
   result <- top_n_rows |>

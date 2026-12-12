@@ -1,0 +1,14 @@
+# _quarto-pages.yml: the "pages" profile, used only by render_index_pages()
+# (R/legislature/render.R) for the whole-project render.
+#
+# It leaves out the page templates. In the default profile they stay in the
+# project's render list, because a file left out renders standalone, without
+# the site theme, when render_bill() and the like render it one page at a
+# time. But a project render renders each template with its default
+# parameters (HF856, a week of 2026, committee 7061), which stop existing when
+# a new General Assembly starts, and one failure stops the whole render.
+project:
+  render:
+    - "**/*.qmd"
+    - "!campaign_finance/**"
+    - "!templates/**"

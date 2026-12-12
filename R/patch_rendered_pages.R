@@ -84,6 +84,17 @@ add_session_label <- function(html, ga) {
   html
 }
 
+#' Remove the "NULL" printed under an archived legislator page's district map.
+#'
+#' _legislator_summary.qmd printed `district_extra`, which archive pages set
+#' to NULL, until 2026-12-12; a fresh render has no cell there at all.
+remove_null_output <- function(html) {
+  str_remove(html, regex(paste0(
+    '<div class="cell">\\r?\\n<div class="cell-output cell-output-stdout">\\r?\\n',
+    '<pre><code>NULL</code></pre>\\r?\\n</div>\\r?\\n</div>\\r?\\n'
+  )))
+}
+
 patch_pages <- function(paths, patch) {
   changed <- 0L
   for (p in paths) {
@@ -123,11 +134,19 @@ patch_session_labels <- function(paths = rendered_pages()) {
   invisible(n)
 }
 
+patch_null_output <- function(paths = rendered_pages()) {
+  archive_pages <- str_subset(paths, "/legislators/ga\\d+/[^/]+\\.html$")
+  n <- patch_pages(archive_pages, remove_null_output)
+  message("Stray NULL removed from ", n, " of ", length(archive_pages), " archived legislator pages")
+  invisible(n)
+}
+
 patch_rendered_pages <- function(docs_dir = here("docs")) {
   paths <- rendered_pages(docs_dir)
   patch_about_link(paths)
   patch_analytics(paths)
   patch_session_labels(paths)
+  patch_null_output(paths)
   # The session labels change page titles: rebuild search.json and the
   # sitemap with finish_site_output() (R/site_index.R) afterwards.
   invisible(NULL)

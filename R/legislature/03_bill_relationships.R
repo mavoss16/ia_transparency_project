@@ -37,7 +37,7 @@ read_bill_history <- function(bill_number, json_dir = ga_paths(ga)$bill_json, ga
 #' @param json_dir Directory containing bill JSON files
 #' @return Character string with the furthest status reached
 get_bill_status <- function(bill_number, json_dir = ga_paths(ga)$bill_json, ga = CURRENT_GA) {
-  get_bill_status_from_history(read_bill_history(bill_number, json_dir), bill_number)
+  get_bill_status_from_history(read_bill_history(bill_number, json_dir, ga), bill_number)
 }
 
 #' Get all bill statuses (and committee renumberings) from JSON files
@@ -53,7 +53,7 @@ get_all_bill_statuses <- function(json_dir = ga_paths(ga)$bill_json, ga = CURREN
   bill_numbers <- str_remove(bill_files, "\\.json$")
 
   map_dfr(bill_numbers, function(bn) {
-    history <- read_bill_history(bn, json_dir)
+    history <- read_bill_history(bn, json_dir, ga)
     status <- get_bill_status_from_history(history, bn)
     targets <- if (is.null(history)) character(0) else
       unique(na.omit(parse_renumbered_target(history$action)))
@@ -92,6 +92,11 @@ scrape_bill_relationships <- function(bill_number, ga = CURRENT_GA) {
     NULL
   })
   if (is.null(page)) return(NULL)
+  # legis.iowa.gov serves its newest session for one it doesn't have yet
+  if (wrong_session_page(page, ga)) {
+    message("    ", bill_number, ": legis.iowa.gov has no ", ga_label(ga), " page yet")
+    return(NULL)
+  }
 
   # Links in the "All Related Bills to Selected Bill" section point to BillBook
   # with a "ba=" query parameter, e.g. href="...BillBook?ba=HF 2158&ga=91"
@@ -339,7 +344,9 @@ build_bill_groups <- function(
 
   # Get all bills and their statuses
   message("Getting bill statuses...")
-  bill_statuses <- get_all_bill_statuses(json_dir)
+  # ga passed on: history overrides are per session, and an earlier
+  # session's groups are rebuilt while CURRENT_GA is the new one
+  bill_statuses <- get_all_bill_statuses(json_dir, ga)
 
   # Committee renumberings ("renumbered as HF 123") are the strongest
   # relationship there is — the same bill under a new number — but the
@@ -352,6 +359,13 @@ build_bill_groups <- function(
   edges <- bind_rows(edges, renumber_edges) |>
     distinct(from_bill, to_bill)
   bill_statuses <- bill_statuses |> select(-renumbered_to)
+
+  # Only bills LegiScan has. legis.iowa.gov can list a related bill a day or
+  # two before LegiScan does, and a group member with no row of its own
+  # breaks the group size (the validation gate stops the run). The cached
+  # edge stays, so the link appears once LegiScan has the bill.
+  edges <- edges |>
+    filter(from_bill %in% bill_statuses$bill, to_bill %in% bill_statuses$bill)
 
   message("Building relationship graph...")
 
@@ -438,7 +452,7 @@ save_bill_groups <- function(
     json_dir = ga_paths(ga)$bill_json,
     ga = CURRENT_GA
 ) {
-  groups <- build_bill_groups(edges_path, json_dir)
+  groups <- build_bill_groups(edges_path, json_dir, ga)
   dir.create(dirname(output_path), recursive = TRUE, showWarnings = FALSE)
   saveRDS(groups, output_path)
   message("Saved bill groups to ", output_path)
@@ -472,7 +486,7 @@ update_bill_groups <- function(
   )
 
   # Step 2: Rebuild groups from full edge list
-  save_bill_groups(groups_path, edges_path, json_dir)
+  save_bill_groups(groups_path, edges_path, json_dir, ga)
 }
 
 #' View summary of current bill groups

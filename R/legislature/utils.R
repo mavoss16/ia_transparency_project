@@ -468,6 +468,29 @@ fetch_html <- function(url, max_tries = 3, timeout = 30) {
   xml2::read_html(httr2::resp_body_string(resp))
 }
 
+#' The General Assembly a legis.iowa.gov page shows
+#'
+#' Asked for a General Assembly it doesn't have yet, legis.iowa.gov serves the
+#' newest one it has instead: in December 2026, ga=92 returned the 91st's bill
+#' histories and declarations, byte for byte. Scrapers check this before
+#' saving anything. The declarations page marks its session in the selector
+#' (`li.selected[data-ga]`); a bill history page links its heading to the bill
+#' (`BillBook?ga=91&ba=HF 1`).
+#' @param page An xml_document from fetch_html()
+#' @return Integer GA, or NA if the page names none
+page_ga <- function(page) {
+  selected <- html_attr(html_element(page, "ul.selectionList.ga li.selected"), "data-ga")
+  if (!is.na(selected)) return(as.integer(selected))
+  href <- html_attr(html_element(page, "a[href*='BillBook?ga=']"), "href")
+  as.integer(str_match(href, "ga=(\\d+)")[, 2])
+}
+
+#' Whether a page shows a session other than the one asked for
+wrong_session_page <- function(page, ga) {
+  shown <- page_ga(page)
+  !is.na(shown) && shown != as.integer(ga)
+}
+
 #' Rows the declarations page shows before "Click to load all declarations"
 DECLARATIONS_PAGE_SIZE <- 50
 
@@ -504,6 +527,11 @@ scrape_lobbyist_declarations <- function(bill_number, ga = CURRENT_GA, max_retri
            " attempts: ", conditionMessage(e), call. = FALSE)
     }
   )
+
+  if (wrong_session_page(page, ga)) {
+    stop("legis.iowa.gov has no ", ga_label(ga), " page yet (it served the ",
+         ga_label(page_ga(page)), "'s)", call. = FALSE)
+  }
 
   # Extract all tables
   tables <- page %>% html_elements("table")

@@ -48,7 +48,7 @@ show <- function(x, n = 5) paste(utils::head(unique(x), n), collapse = ", ")
 #'   attribute holding this run's row counts
 check_legislature_data <- function(ga = CURRENT_GA) {
   paths <- ga_paths(ga)
-  read <- \(name) read_csv(ga_csv(name, ga), show_col_types = FALSE, progress = FALSE)
+  read <- \(name) read_ga_csv(name, ga)
 
   bills     <- read("bills")
   people    <- read("people")

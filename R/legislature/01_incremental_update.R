@@ -32,6 +32,45 @@ legiscan_get <- function(base_url, ...) {
     resp_body_json()
 }
 
+#' Bring the session's people records up to date with getSessionPeople
+#'
+#' One call returns everyone LegiScan has for the session: members, committees
+#' (committee_sponsor = 1, which committee pages are built from) and each
+#' record's person_hash. Writes any record that is missing or whose hash
+#' changed. Without it a new session would start with only the people named as
+#' bill sponsors, so members who hadn't sponsored anything yet, and every
+#' committee, would have no record (the 91st began from the bulk dataset,
+#' which has them all).
+#' @return Number of person records written
+sync_session_people <- function(base_url, session_id, people_dir) {
+  resp <- tryCatch(
+    legiscan_get(base_url, op = "getSessionPeople", id = session_id),
+    error = function(e) {
+      message("  [WARN] getSessionPeople failed: ", conditionMessage(e))
+      NULL
+    }
+  )
+  if (is.null(resp) || !identical(resp$status, "OK")) return(0L)
+
+  local_files <- list.files(people_dir, pattern = "\\.json$", full.names = TRUE)
+  local_hash <- vapply(local_files, \(f) {
+    tryCatch(read_json(f)$person$person_hash %||% "", error = \(e) "")
+  }, character(1))
+  names(local_hash) <- tools::file_path_sans_ext(basename(local_files))
+
+  n <- 0L
+  for (person in resp$sessionpeople$people) {
+    pid <- as.character(person$people_id)
+    if (identical(unname(local_hash[pid]), person$person_hash)) next
+    write_json(list(person = person), file.path(people_dir, paste0(pid, ".json")),
+               auto_unbox = TRUE, pretty = FALSE)
+    n <- n + 1L
+  }
+  message(sprintf("  Session people: %d listed, %d record(s) new or changed.",
+                  length(resp$sessionpeople$people), n))
+  n
+}
+
 # Path to a session's bill hash cache (bill_number -> change_hash). Bill
 # numbers restart each General Assembly, so each session keeps its own.
 hash_cache_path <- function(ga = CURRENT_GA) {
@@ -136,6 +175,10 @@ incremental_update <- function(
 
   message(sprintf("  Master list: %d bills.", length(master_list)))
 
+  # A new session's first run creates its folders (no bulk download needed)
+  for (d in c(bill_dir, vote_dir, people_dir)) dir.create(d, recursive = TRUE, showWarnings = FALSE)
+  n_session_people <- sync_session_people(base_url, session_id, people_dir)
+
   # --------------------------------------------------------------------------
   # 2. Diff against hash cache (or local JSON files if no cache exists)
   # --------------------------------------------------------------------------
@@ -157,7 +200,7 @@ incremental_update <- function(
       bills_checked  = length(master_list),
       bills_updated  = 0L,
       votes_fetched  = 0L,
-      people_fetched = 0L
+      people_fetched = n_session_people
     )))
   }
 
@@ -167,7 +210,7 @@ incremental_update <- function(
 
   n_bills  <- 0L
   n_votes  <- 0L
-  n_people <- 0L
+  n_people <- n_session_people
 
   # --------------------------------------------------------------------------
   # 3. Fetch each changed bill

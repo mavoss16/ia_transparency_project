@@ -274,7 +274,7 @@ hash_keyed_rows <- function(rows, shared) {
 #' @param ga General Assembly
 #' @return Named character vector: people_id -> hash
 legislator_data_digests <- function(ga = CURRENT_GA) {
-  read <- \(name) read_csv(ga_csv(name, ga), show_col_types = FALSE)
+  read <- \(name) read_ga_csv(name, ga)
   bills <- read("bills")
   sponsors <- read("sponsors") |> mutate(n_sponsors = n(), .by = bill_id)
   votes <- read("votes")
@@ -322,7 +322,7 @@ legislator_data_digests <- function(ga = CURRENT_GA) {
 #' @param ga General Assembly
 #' @return Named character vector: people_id -> hash
 committee_data_digests <- function(ga = CURRENT_GA) {
-  read <- \(name) read_csv(ga_csv(name, ga), show_col_types = FALSE)
+  read <- \(name) read_ga_csv(name, ga)
   bills <- read("bills")
   sponsors <- read("sponsors")
   rollcalls <- read("rollcalls")
@@ -1234,7 +1234,11 @@ render_session_archives <- function(force = FALSE) {
 #' Render the main Quarto site (index pages)
 render_index_pages <- function() {
   message("Rendering main site pages...")
-  withr::with_dir(here("site"), quarto_render(as_job = FALSE))
+  # The "pages" profile (site/_quarto-pages.yml) leaves the page templates out
+  # of the project render; their default parameters needn't exist in the
+  # current session (a new one has none of them)
+  withr::with_envvar(c(QUARTO_PROFILE = "pages"),
+    withr::with_dir(here("site"), quarto_render(as_job = FALSE)))
   message("Main site pages complete.")
 }
 
