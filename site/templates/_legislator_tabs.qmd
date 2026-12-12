@@ -37,8 +37,9 @@ ui_table(
 tagList(
   if (has_stats) {
     div(class = "ia-card-sub",
-        sprintf("%d floor votes · %.1f%% with party · %.1f%% participation",
-                n_floor_votes, 100 * leg_stats$with_party_pct, 100 * leg_stats$participation_rate))
+        sprintf("%d floor votes, %d cast · %.1f%% with party · %.1f%% participation",
+                n_floor_votes, n_votes_cast, 100 * leg_stats$with_party_pct,
+                100 * leg_stats$participation_rate))
   },
   ui_table(
     leg_votes |>

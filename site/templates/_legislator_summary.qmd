@@ -17,7 +17,8 @@ div(class = "ia-stats-2col",
     ui_stat_card("Participation",
                  if (has_stats) sprintf("%.1f%%", 100 * leg_stats$participation_rate) else "—",
                  "Of eligible floor votes"),
-    ui_stat_card("Floor Votes", n_floor_votes, "Cast this session")
+    ui_stat_card("Votes Cast", n_votes_cast,
+                 sprintf("Of %d floor votes this session", n_floor_votes))
   )
 )
 ```

@@ -41,9 +41,14 @@ ojs_define(legislators = people, pair_data = pair_data, ga_label = ga_label(ga))
 
 ```{ojs}
 // Build a fast O(1) lookup Map — store both orderings so order of selection doesn't matter
+// ojs_define() passes data frames column-wise; transpose() makes them arrays
+// of row objects (without it the page showed only OJS errors)
+pairs = transpose(pair_data)
+legislator_rows = transpose(legislators)
+
 pairMap = {
   const m = new Map();
-  for (const p of pair_data) {
+  for (const p of pairs) {
     m.set(`${p.people_id_a}_${p.people_id_b}`, p);
     m.set(`${p.people_id_b}_${p.people_id_a}`, p);
   }
@@ -52,8 +57,8 @@ pairMap = {
 
 // Senators first (alphabetical), then Representatives
 all_sorted = [
-  ...legislators.filter(d => d.role === "Sen").sort((a, b) => a.name.localeCompare(b.name)),
-  ...legislators.filter(d => d.role === "Rep").sort((a, b) => a.name.localeCompare(b.name))
+  ...legislator_rows.filter(d => d.role === "Sen").sort((a, b) => a.name.localeCompare(b.name)),
+  ...legislator_rows.filter(d => d.role === "Rep").sort((a, b) => a.name.localeCompare(b.name))
 ]
 
 viewof leg_a = Inputs.select(all_sorted, {
@@ -75,19 +80,16 @@ result = {
   return p ? { type: "found", ...p } : { type: "insufficient" };
 }
 
-scoreColor = result.type === "found"
-  ? (result.similarity >= 0.8 ? "#1565C0"
-   : result.similarity >= 0.5 ? "#E65100"
-   : "#B71C1C")
-  : "#555"
+// One neutral ink color: a high or low agreement rate is not good or bad
+scoreColor = "#23211d"
 
-html`<div style="margin-top: 2rem; text-align: center; font-family: sans-serif;">
+html`<div style="margin-top: 2rem; text-align: center; ">
   ${result.type === "same"
-    ? html`<p style="color: #888; margin-top: 1rem;">Select two <em>different</em> legislators.</p>`
+    ? html`<p style="color: #706c63; margin-top: 1rem;">Select two <em>different</em> legislators.</p>`
 
     : result.type === "insufficient"
     ? html`<div style="max-width: 520px; margin: 1.5rem auto; padding: 1rem 1.5rem;
-                       background: #f9f9f9; border-radius: 6px; color: #555; font-size: 0.95rem;">
+                       background: #ffffff; border: 1px solid #e4e2da; border-radius: 6px; color: #55524a; font-size: 0.95rem;">
         <strong>Not enough shared votes</strong><br><br>
         These two legislators voted together on fewer than 20 roll calls, so a reliable
         similarity score cannot be computed. They may be in different chambers or have
@@ -98,30 +100,30 @@ html`<div style="margin-top: 2rem; text-align: center; font-family: sans-serif;"
     ? html`<div>
         <div style="margin-bottom: 0.75rem; font-size: 1rem;">
           <a href="${leg_a.filename}.html" style="font-weight: 600;">${leg_a.name}</a>
-          <span style="color: #aaa; margin: 0 0.6rem;">vs.</span>
+          <span style="color: #706c63; margin: 0 0.6rem;">vs.</span>
           <a href="${leg_b.filename}.html" style="font-weight: 600;">${leg_b.name}</a>
         </div>
-        <div style="font-size: 5rem; font-weight: 800; color: ${scoreColor}; line-height: 1.1; margin: 0.25rem 0;">
+        <div style="font-size: 4rem; font-weight: 700; font-family: "Source Serif 4", Georgia, serif; color: ${scoreColor}; line-height: 1.1; margin: 0.25rem 0;">
           ${(result.similarity * 100).toFixed(1)}%
         </div>
-        <div style="color: #888; font-size: 0.9rem; margin-bottom: 1.75rem;">vote agreement rate</div>
+        <div style="color: #706c63; font-size: 0.9rem; margin-bottom: 1.75rem;">vote agreement rate</div>
         <table style="margin: auto; border-collapse: collapse; font-size: 0.95rem; min-width: 280px;">
           <tbody>
-            <tr style="border-bottom: 1px solid #eee;">
-              <td style="padding: 8px 20px; color: #555; text-align: left;">Roll calls both voted on</td>
+            <tr style="border-bottom: 1px solid #efeee8;">
+              <td style="padding: 8px 20px; color: #55524a; text-align: left;">Roll calls both voted on</td>
               <td style="padding: 8px 20px; font-weight: 600; text-align: right;">${result.n_shared.toLocaleString()}</td>
             </tr>
-            <tr style="border-bottom: 1px solid #eee;">
-              <td style="padding: 8px 20px; color: #555; text-align: left;">Voted the same</td>
+            <tr style="border-bottom: 1px solid #efeee8;">
+              <td style="padding: 8px 20px; color: #55524a; text-align: left;">Voted the same</td>
               <td style="padding: 8px 20px; font-weight: 600; text-align: right;">${result.n_agree.toLocaleString()}</td>
             </tr>
             <tr>
-              <td style="padding: 8px 20px; color: #555; text-align: left;">Voted differently</td>
+              <td style="padding: 8px 20px; color: #55524a; text-align: left;">Voted differently</td>
               <td style="padding: 8px 20px; font-weight: 600; text-align: right;">${result.n_disagree.toLocaleString()}</td>
             </tr>
           </tbody>
         </table>
-        <div style="margin-top: 1.75rem; font-size: 0.8rem; color: #bbb;">
+        <div style="margin-top: 1.75rem; font-size: 0.8rem; color: #706c63;">
           Based on ${ga_label} floor votes &bull; Minimum 20 shared votes required
         </div>
       </div>`

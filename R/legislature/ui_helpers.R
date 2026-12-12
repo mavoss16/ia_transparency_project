@@ -299,7 +299,7 @@ legislator_table <- function(df) {
       district = reactable::colDef(name = "District", width = 90),
       bills_sponsored = reactable::colDef(name = "Sponsored", width = 100, align = "right"),
       sole_sponsored = reactable::colDef(name = "Sole", width = 70, align = "right"),
-      votes_cast = reactable::colDef(name = "Votes", width = 80, align = "right"),
+      votes_cast = reactable::colDef(name = "Votes cast", width = 90, align = "right"),
       with_party_pct = reactable::colDef(name = "Party Alignment", cell = pct_bar, minWidth = 140),
       participation_rate = reactable::colDef(name = "Participation", cell = pct_bar, minWidth = 140)
     ),

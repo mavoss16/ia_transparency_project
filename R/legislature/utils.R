@@ -269,11 +269,61 @@ parse_renumbered_target <- function(action) {
     str_remove_all(" ")
 }
 
+#' Whether the two chambers have agreed on one text of a bill.
+#'
+#' A floor passage in each chamber is not enough for "Passed both chambers":
+#' when the second chamber amends a bill, the first must concur (or a
+#' conference report must be adopted) before the bill is enrolled. Bills
+#' whose amendment was never accepted (HF 524 in the 91st GA: the House
+#' refused to concur in the Senate amendment) passed each chamber in a
+#' different form and stop at "Passed one chamber". In the 90th and 91st GA
+#' every House or Senate file that reached agreement was later enrolled.
+#'
+#' Reads the history in order. Disagreement markers: an amendment arriving
+#' from the other chamber ("Senate amendment H-8300 filed." on the House
+#' side, "Message from House, with amendment S-5191." on the Senate side), a
+#' refusal to concur, a concurrence "as amended" (which sends the bill back
+#' again), and a conference committee being appointed or filing a report.
+#' Agreement markers: enrollment, "Sent to Secretary of State." (joint
+#' resolutions), a plain concurrence, receding, an adopted conference report,
+#' and a floor passage (the first chamber can adopt the other's amendment by
+#' number, "Amendment H-8459, yeas 57, nays 28, adopted.", and pass the bill
+#' again, as with HF 1003 in the 91st). The chambers agree when there is no
+#' disagreement marker, or when an agreement marker comes after the last one.
+#'
+#' @param action Character vector of action text, in history order
+#' @return TRUE or FALSE
+chambers_agree <- function(action) {
+  concurred <- str_detect(action, regex("\\bconcurred\\b", ignore_case = TRUE))
+  as_amended <- str_detect(action, regex("as (House |Senate )?amended", ignore_case = TRUE))
+  disagree <- str_detect(action, regex(paste(
+    "^(House|Senate) amendment [HS]-\\d+ filed",
+    "^Message from (House|Senate),? with amendment",
+    "refused to (concur|recede)",
+    "conference committee (appointed|report filed)",
+    sep = "|"), ignore_case = TRUE)) |
+    (concurred & as_amended)
+  agree <- str_detect(action, regex(paste(
+    "enrolled",
+    "^Sent to Secretary of State",
+    "^(House|Senate) receded",
+    "^Conference committee report adopted",
+    "^Passed (House|Senate)",
+    sep = "|"), ignore_case = TRUE)) |
+    (concurred & !as_amended)
+
+  last_disagree <- suppressWarnings(max(which(disagree)))
+  if (!is.finite(last_disagree)) return(TRUE)
+  any(which(agree) > last_disagree)
+}
+
 #' Determine bill status (furthest stage reached) from its history.
 #'
 #' Resolutions end at "Adopted": a simple resolution (HR/SR) once its chamber
 #' adopts it, a concurrent resolution (HCR/SCR) once both have. Without a
-#' bill number every bill is treated as a bill or joint resolution.
+#' bill number every bill is treated as a bill or joint resolution. A bill
+#' passed by both chambers in different forms stops at "Passed one chamber"
+#' until they agree (see `chambers_agree()`).
 #'
 #' @param history_df Data frame with 'action' and 'chamber' columns
 #' @param bill_number Bill number ("HF1"), used to tell resolutions apart
@@ -300,8 +350,9 @@ get_bill_status_from_history <- function(history_df, bill_number = NA_character_
     "vetoed" %in% milestones          ~ "Vetoed",
     !is.na(chambers_to_adopt) &
       length(floor_chambers) >= chambers_to_adopt ~ "Adopted",
-    length(floor_chambers) == 2       ~ "Passed both chambers",
-    length(floor_chambers) == 1       ~ "Passed one chamber",
+    length(floor_chambers) == 2 &
+      chambers_agree(history_df$action) ~ "Passed both chambers",
+    length(floor_chambers) >= 1       ~ "Passed one chamber",
     "committee" %in% milestones       ~ "Passed committee",
     "subcommittee" %in% milestones    ~ "Passed subcommittee",
     .default = "Introduced"

@@ -138,6 +138,9 @@ links_div <- div(class = "ia-profile-actions", btns)
 total_sponsored <- nrow(leg_sponsored_bills)
 n_sole <- if (total_sponsored > 0) sum(leg_sponsored_bills$position == 1 & leg_sponsored_bills$sponsor_num == 1) else 0
 n_co   <- if (total_sponsored > 0) sum(leg_sponsored_bills$position >= 2) else 0
+# Floor roll calls the member was recorded on (absences included), and the
+# votes actually cast (Yea or Nay) among them
 n_floor_votes <- nrow(leg_votes)
+n_votes_cast  <- sum(leg_votes$vote_desc %in% c("Yea", "Nay"))
 has_stats <- nrow(leg_stats) == 1 && leg_stats$total_votes[1] > 0
 ```

@@ -152,8 +152,9 @@ floor_rollcalls <- rollcalls |>
   filter(!str_detect(description, "Report$")) |>
   pull(roll_call_id)
 
+# Votes cast: Yea or Nay, not absences or "not voting"
 vote_counts <- votes |>
-  filter(roll_call_id %in% floor_rollcalls) |>
+  filter(roll_call_id %in% floor_rollcalls, vote_desc %in% c("Yea", "Nay")) |>
   count(people_id, name = "votes_cast")
 
 build_chamber <- function(role_code) {
