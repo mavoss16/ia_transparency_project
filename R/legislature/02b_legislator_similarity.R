@@ -11,7 +11,7 @@
 # Outputs saved to data/legislature/ga{N}/votes/:
 #   similarity_top_n.rds    — per-legislator top-N most similar, overall and cross-party
 #   similarity_matrix.rds   — full n_leg × n_leg named matrix (for future comparison tool)
-#   pair_lookup.rds         — flat table of all valid pairs with agree/disagree counts (for compare page)
+#   pair_lookup.rds         — flat table of all valid pairs with agree/disagree counts (was for the retired compare page, R/legislature/archive/compare.qmd)
 #
 # Usage:
 #   source("R/legislature/02b_legislator_similarity.R")

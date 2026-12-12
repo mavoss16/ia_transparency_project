@@ -42,7 +42,7 @@ site_page_kind <- function(path) {
   case_when(
     str_detect(path, "^(legislation|legislators|lobbying)/ga\\d+\\.html$") ~ "session_index",
     str_detect(path, "^legislators/ga\\d+/") ~ "legislator_archive",
-    str_detect(path, "^legislators/(index|compare)\\.html$") ~ "general",
+    str_detect(path, "^legislators/index\\.html$") ~ "general",
     str_detect(path, "^legislators/") ~ "legislator",
     str_detect(path, "^legislation/ga\\d+/") ~ "bill",
     str_detect(path, "^committees/ga\\d+/") ~ "committee",

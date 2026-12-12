@@ -8,6 +8,11 @@ format:
     toc: false
 ---
 
+<!-- Retired 2026-12-12: nothing linked to it, and the "Similar legislators" tab on
+legislator pages covers the same data. It moved here from site/legislators/ so
+Quarto no longer renders it. To revive it, move it back (it reads pair_lookup.rds,
+which 02b still writes) and link it from the Legislators index. -->
+
 Select two Iowa legislators to see how often they voted the same way. The **vote agreement rate** is the share of roll call votes where both cast the same vote (Yea or Nay). Absences and Not Voting are excluded.
 
 ```{r}
