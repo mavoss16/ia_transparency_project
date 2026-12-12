@@ -199,8 +199,13 @@ Search all bills, or filter any column: type "HSB" under Bill for study bills, o
 
 ```{r}
 # Get primary sponsor for each bill
+# A committee sponsor reads "House Ways and Means", not LegiScan's bare
+# "Ways And Means", which doesn't say which chamber
 primary_sponsors <- sponsors |>
   filter(position == 1) |>
+  # (a sponsor with no people record has no name at all; leave it NA)
+  mutate(name = if_else(!is.na(name) & (is.na(first_name) | first_name == ""),
+                        committee_full_name(name, role), name)) |>
   select(bill_id, sponsor_name = name)
 
 all_bills <- bills |>

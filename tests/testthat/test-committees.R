@@ -47,3 +47,10 @@ test_that("a committee vote counts only when the bill was referred to that commi
   expect_equal(committee_rollcalls(rollcalls, "Ways & Means", "Sen", c(12, 13))$roll_call_id, 3:4)
   expect_equal(nrow(committee_rollcalls(rollcalls, "Agriculture", "Rep", numeric())), 0)
 })
+
+test_that("committee names read the same in both chambers", {
+  expect_equal(committee_display_name(c("Ways And Means", "Ways & Means", "Health And Human Services", "Agriculture")),
+               c("Ways and Means", "Ways and Means", "Health and Human Services", "Agriculture"))
+  expect_equal(committee_full_name(c("Ways & Means", "Administrative Rules Review Committee"), c("Sen", "Rep")),
+               c("Senate Ways and Means", "House Administrative Rules Review Committee"))
+})

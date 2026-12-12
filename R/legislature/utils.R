@@ -96,6 +96,16 @@ get_committee_filename <- function(people_id, people_df = NULL) {
   paste0(chamber, "-", committee_name, "-", people_id)
 }
 
+#' Each bill's status on the site's own scale (03's groups.rds), for bill
+#' lists that would otherwise show LegiScan's status_desc ("Engrossed").
+#' Empty until 03 has run for the session; callers fall back to status_desc.
+#' @return tibble(bill_number, site_status)
+bill_site_statuses <- function(ga = CURRENT_GA) {
+  path <- file.path(ga_paths(ga)$bills, "groups.rds")
+  if (!file.exists(path)) return(tibble(bill_number = character(), site_status = character()))
+  readRDS(path) |> select(bill_number = bill, site_status = status)
+}
+
 #' Committee pages for a session: one row per committee with its page's
 #' filename and display name ("House Ways and Means"). LegiScan names
 #' committees "Ways And Means"; the display name lowercases the joiner.
@@ -105,7 +115,7 @@ committee_pages <- function(people) {
     filter(is.na(first_name) | first_name == "", committee_id > 0) |>
     mutate(
       chamber = if_else(role == "Sen", "Senate", "House"),
-      display_name = str_replace_all(name, " And ", " and "),
+      display_name = committee_display_name(name),
       filename = map_chr(people_id, \(id) get_committee_filename(id, people))
     ) |>
     select(people_id, committee_id, chamber, display_name, filename)

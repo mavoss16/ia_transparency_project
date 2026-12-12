@@ -20,21 +20,29 @@ library(stringr)
 
 #' Strip LegiScan boilerplate from a bill title.
 #' "A bill for an act relating to X, and including effective date
-#'  provisions. (Formerly HF 1.) Effective date: 07/01/2026."
-#'  -> list(title = "X", meta = "Formerly HF 1 · Effective 07/01/2026")
+#'  provisions. (Formerly HSB 1; See HF 2.) Effective date: 07/01/2026."
+#'  -> title "X", formerly "HSB 1", effective "July 1, 2026"
+#'
+#' The tail notes are the Legislature's: "(Formerly …)" names earlier
+#' numbers, "(See …)" points to a renumbered successor (the bill page's
+#' related legislation shows it), and "Effective date:" / "Applicability
+#' date:" (either capitalization) list dates, "Enactment" or "Conditional".
+#' Body text like "including effective date provisions" has no colon and
+#' is left alone, apart from the boilerplate removed below.
+#' @return list(title, formerly, effective, meta); formerly and effective
+#'   are NA when absent; meta joins them with " · "
 clean_bill_title <- function(title) {
-  meta_parts <- character(0)
+  notes <- str_extract_all(title, "\\((Formerly|See)\\b[^)]*\\)\\.?")[[1]]
+  formerly <- str_match(notes, "Formerly ([^;)]+)")[, 2]
+  formerly <- formerly[!is.na(formerly)]
+  formerly <- if (length(formerly)) str_remove(str_squish(formerly[1]), "\\.$") else NA_character_
 
-  formerly <- str_match(title, "\\(Formerly ([^)]+)\\.?\\)")[, 2]
-  if (!is.na(formerly)) meta_parts <- c(meta_parts, paste("Formerly", str_remove(formerly, "\\.$")))
-
-  eff <- str_match(title, "Effective date:\\s*([0-9/,\\s]+)\\.")[, 2]
-  if (!is.na(eff)) meta_parts <- c(meta_parts, paste("Effective", str_squish(eff)))
+  eff <- str_match(title, "(?i)\\beffective date:\\s*([^.]*?)\\.(\\s|$)")[, 2]
+  effective <- if (is.na(eff)) NA_character_ else format_title_dates(eff)
 
   main <- title |>
-    str_remove("\\(Formerly [^)]+\\.?\\)") |>
-    str_remove("Effective date:\\s*[0-9/,\\s]+\\.") |>
-    str_remove("Applicability date:\\s*[0-9/,\\s]+\\.") |>
+    str_remove_all("\\((Formerly|See)\\b[^)]*\\)\\.?") |>
+    str_remove_all("(?i)\\b(effective|applicability) date:\\s*[^.]*?\\.(?=\\s|$)") |>
     str_remove("^A (bill for an act|joint resolution|resolution|concurrent resolution)\\s*(relating to\\s*)?") |>
     str_remove(",?\\s*and including effective date( and applicability)? provisions") |>
     str_remove(",?\\s*and making penalties applicable") |>
@@ -45,7 +53,26 @@ clean_bill_title <- function(title) {
   # Sentence-case the first letter
   substr(main, 1, 1) <- toupper(substr(main, 1, 1))
 
-  list(title = main, meta = paste(meta_parts, collapse = " · "))
+  meta <- c(if (!is.na(formerly)) paste("Formerly", formerly),
+            if (!is.na(effective)) paste("Effective", effective))
+  list(title = main, formerly = formerly, effective = effective,
+       meta = paste(meta, collapse = " \u00b7 "))
+}
+
+#' "07/01/2026, Enactment, Conditional" -> "July 1, 2026; on enactment;
+#' conditional", first letter capitalized. Dates read as on the rest of the
+#' site; anything else is kept, lowercased.
+format_title_dates <- function(x) {
+  parts <- str_squish(str_split(x, ",")[[1]])
+  parts <- parts[parts != ""]
+  out <- vapply(parts, function(p) {
+    d <- suppressWarnings(as.Date(p, format = "%m/%d/%Y"))
+    if (!is.na(d) && str_detect(p, "^\\d{1,2}/\\d{1,2}/\\d{4}$")) str_squish(format(d, "%B %e, %Y"))
+    else if (tolower(p) == "enactment") "on enactment"
+    else tolower(p)
+  }, character(1), USE.NAMES = FALSE)
+  out <- paste(out, collapse = "; ")
+  paste0(toupper(substr(out, 1, 1)), substr(out, 2, nchar(out)))
 }
 
 # ------------------------------------------------------------------

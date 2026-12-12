@@ -115,6 +115,18 @@ committee_dir_href <- function(ga = CURRENT_GA, up = 0) {
   paste0(strrep("../", up), "committees/", ga_slug(ga), "/")
 }
 
+#' A committee's name as the site shows it. LegiScan writes "Ways And
+#' Means" (House) and "Ways & Means" (Senate) for the same name; both read
+#' "Ways and Means". Base R only: page titles call it before any package loads.
+committee_display_name <- function(name) gsub("\\s+(And|&)\\s+", " and ", name)
+
+#' "House Ways and Means", or "House Administrative Rules Review Committee"
+#' as LegiScan names it (no second "Committee")
+#' @param role "Rep" or "Sen" from people.csv
+committee_full_name <- function(name, role) {
+  paste(ifelse(role == "Sen", "Senate", "House"), committee_display_name(name))
+}
+
 #' Render-manifest key for a page that belongs to one session: "ga91/HF1"
 session_item_id <- function(ga, id) paste0(ga_slug(ga), "/", id)
 

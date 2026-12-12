@@ -275,7 +275,8 @@ hash_keyed_rows <- function(rows, shared) {
 #' @return Named character vector: people_id -> hash
 legislator_data_digests <- function(ga = CURRENT_GA) {
   read <- \(name) read_ga_csv(name, ga)
-  bills <- read("bills")
+  # with the site status the bill lists show (groups.rds)
+  bills <- read("bills") |> left_join(bill_site_statuses(ga), by = "bill_number")
   sponsors <- read("sponsors") |> mutate(n_sponsors = n(), .by = bill_id)
   votes <- read("votes")
   rollcalls <- read("rollcalls")
@@ -323,7 +324,7 @@ legislator_data_digests <- function(ga = CURRENT_GA) {
 #' @return Named character vector: people_id -> hash
 committee_data_digests <- function(ga = CURRENT_GA) {
   read <- \(name) read_ga_csv(name, ga)
-  bills <- read("bills")
+  bills <- read("bills") |> left_join(bill_site_statuses(ga), by = "bill_number")
   sponsors <- read("sponsors")
   rollcalls <- read("rollcalls")
   referrals <- read("referrals")

@@ -129,8 +129,8 @@ lobby_undecided <- if (!is.null(lobby) && nrow(lobby) > 0) sum(lobby$most_recent
 
 # Cleaned serif title + boilerplate meta (Formerly / Effective)
 clean_title <- clean_bill_title(bill$title)
-formerly_txt <- str_match(bill$title, "\\(Formerly ([^)]+)\\.?\\)")[, 2]
-effective_txt <- str_match(bill$title, "Effective date:\\s*([0-9/,\\s]+)\\.")[, 2]
+formerly_txt <- clean_title$formerly
+effective_txt <- clean_title$effective
 
 # Red eyebrow: spelled-out bill type + number (e.g. "HOUSE FILE 856")
 type_names <- c(HF = "House File", SF = "Senate File",
@@ -179,9 +179,7 @@ sponsor_display <- if (!is.null(sponsors) && nrow(sponsors) > 0) {
     chamber <- if (sponsors$role[1] == "Sen") "Senate" else "House"
     sponsor_committee <- committee_index |> filter(people_id == sponsors$people_id[1])
     if (nrow(sponsor_committee) == 1) committee_link(sponsor_committee$committee_id)
-    else paste(chamber, str_replace_all(sponsors$name[1], " And ", " and "),
-               # "Administrative Rules Review Committee" already says it
-               if (!str_detect(sponsors$name[1], "Committee$")) "Committee")
+    else committee_full_name(sponsors$name[1], sponsors$role[1])
   } else {
     sprintf("%s (%s-%s)", sponsors$name[1], sponsors$party[1], sponsors$district[1])
   }
@@ -223,8 +221,8 @@ meta_row <- tagList(
     span(strong(if (length(referral_links) == 1) "Committee" else "Committees"), HTML("&nbsp;"),
          # joined as one string: separate tags get a space before each comma
          HTML(paste(map_chr(referral_links, as.character), collapse = ", "))),
-  if (!is.na(effective_txt)) span(strong("Effective"), HTML("&nbsp;"), str_squish(effective_txt)),
-  if (!is.na(formerly_txt))  span(strong("Formerly"),  HTML("&nbsp;"), str_remove(str_squish(formerly_txt), "\\.$")),
+  if (!is.na(effective_txt)) span(strong("Effective"), HTML("&nbsp;"), effective_txt),
+  if (!is.na(formerly_txt))  span(strong("Formerly"),  HTML("&nbsp;"), formerly_txt),
   span(strong("Last action"), HTML("&nbsp;"), last_action_txt),
   span(strong("Full text"), HTML("&nbsp;"),
        a(href = bill$state_link, target = "_blank", "Iowa Legislature ↗"))

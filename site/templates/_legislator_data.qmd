@@ -38,7 +38,8 @@ legislator <- read_json(file.path(ga_paths(ga)$people_json, paste0(params$people
   pluck("person")
 
 # Read related data
-bills <- read_csv(ga_csv("bills", ga), show_col_types = FALSE)
+bills <- read_csv(ga_csv("bills", ga), show_col_types = FALSE) |>
+  left_join(bill_site_statuses(ga), by = "bill_number")
 sponsors <- read_csv(ga_csv("sponsors", ga), show_col_types = FALSE)
 votes <- read_ga_csv("votes", ga)
 rollcalls <- read_ga_csv("rollcalls", ga)
@@ -74,7 +75,7 @@ leg_sponsored_bills <- sponsors |>
   mutate(sponsor_num = n(), .by = bill_id) |>
   filter(people_id == params$people_id) |>
   left_join(bills, by = "bill_id") |>
-  arrange(desc(status_date))
+  arrange(desc(last_action_date))
 
 leg_votes <- votes |>
   filter(

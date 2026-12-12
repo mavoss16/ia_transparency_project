@@ -1,5 +1,5 @@
 ---
-pagetitle: "`r source(here::here('R/legislature/session.R')); p <- jsonlite::read_json(file.path(ga_paths(resolve_ga(params$ga))$people_json, paste0(params$people_id, '.json')))$person; n <- stringr::str_replace_all(p$name, ' And ', ' and '); paste(if (p$role == 'Sen') 'Senate' else 'House', n, if (!grepl('Committee$', n)) 'Committee', '·', ga_label(resolve_ga(params$ga)))`"
+pagetitle: "`r source(here::here('R/legislature/session.R')); p <- jsonlite::read_json(file.path(ga_paths(resolve_ga(params$ga))$people_json, paste0(params$people_id, '.json')))$person; n <- committee_display_name(p$name); paste(if (p$role == 'Sen') 'Senate' else 'House', n, if (!grepl('Committee$', n)) 'Committee', '·', ga_label(resolve_ga(params$ga)))`"
 format:
   html:
     echo: false
@@ -32,7 +32,8 @@ committee_data <- read_json(file.path(ga_paths(ga)$people_json, paste0(params$pe
   pluck("person")
 
 # Read related data
-bills <- read_csv(ga_csv("bills", ga), show_col_types = FALSE)
+bills <- read_csv(ga_csv("bills", ga), show_col_types = FALSE) |>
+  left_join(bill_site_statuses(ga), by = "bill_number")
 sponsors <- read_csv(ga_csv("sponsors", ga), show_col_types = FALSE)
 rollcalls <- read_ga_csv("rollcalls", ga)
 referrals <- read_ga_csv("referrals", ga)
@@ -41,7 +42,7 @@ referrals <- read_ga_csv("referrals", ga)
 chamber_name <- if (committee_data$role == "Sen") "Senate" else "House"
 committee_name <- committee_data$name
 committee_id <- committee_data$committee_id
-display_name <- str_replace_all(committee_name, " And ", " and ")
+display_name <- committee_display_name(committee_name)
 
 # Every bill ever referred here (bills.csv's committee_id is only where a
 # bill sits now, 0 once it leaves)
@@ -110,7 +111,7 @@ bill_list <- function(df, empty) {
       bill_number,
       bill = str_replace(bill_number, "^([A-Z]+)(\\d+)$", "\\1 \\2"),
       title = short_title(title),
-      status_desc,
+      status = coalesce(site_status, status_desc),
       last_action,
       last_action_date
     )
@@ -120,7 +121,7 @@ bill_list <- function(df, empty) {
       bill_number = reactable::colDef(show = FALSE),
       bill = bill_col(df),
       title = reactable::colDef(name = "Title", minWidth = 260, sortable = FALSE),
-      status_desc = reactable::colDef(name = "Status", minWidth = 100),
+      status = reactable::colDef(name = "Status", minWidth = 130),
       last_action = reactable::colDef(name = "Last action", minWidth = 220, sortable = FALSE),
       last_action_date = date_col("Date")
     ),

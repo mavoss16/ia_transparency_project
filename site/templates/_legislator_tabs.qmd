@@ -14,8 +14,8 @@ ui_table(
     transmute(
       bill = bill_links(bill_number),
       title = short_title(title),
-      status = status_desc,
-      status_date = fmt_date(status_date),
+      status = map(coalesce(site_status, status_desc), status_pill),
+      last_action = fmt_date(last_action_date),
       role = case_when(
         position == 1 & sponsor_num == 1 ~ "Sole sponsor",
         position == 1 ~ "Primary sponsor",
@@ -23,10 +23,10 @@ ui_table(
       ),
       sponsor_num
     ),
-  labels = c(bill = "Bill", title = "Title", status = "Status", status_date = "Status date",
+  labels = c(bill = "Bill", title = "Title", status = "Status", last_action = "Last action",
              role = "Role", sponsor_num = "Sponsors"),
   numeric = "sponsor_num",
-  nowrap = c("bill", "status_date"),
+  nowrap = c("bill", "last_action"),
   empty = "No sponsored bills this session."
 )
 ```
