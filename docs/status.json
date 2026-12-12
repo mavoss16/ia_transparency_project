@@ -1,23 +1,23 @@
 {
-  "last_render": "2026-12-11T23:30:02Z",
+  "last_render": "2026-12-12T22:12:24Z",
   "session": "ga91",
   "bills": {
-    "rendered": 0,
+    "rendered": 29,
     "failed": 0,
     "failed_items": []
   },
   "legislators": {
-    "rendered": 0,
+    "rendered": 55,
     "failed": 0,
     "failed_items": []
   },
   "committees": {
-    "rendered": 0,
+    "rendered": 3,
     "failed": 0,
     "failed_items": []
   },
   "weeks": {
-    "rendered": 0,
+    "rendered": 36,
     "failed": 0,
     "failed_items": []
   }

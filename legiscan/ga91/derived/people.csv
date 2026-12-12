@@ -4,6 +4,7 @@ people_id,name,first_name,middle_name,last_name,suffix,nickname,party_id,party,r
 11623,Ruth Ann Gaines,Ruth Ann,,Gaines,,,1,D,1,Rep,HD-033,6138524,122043,,Ruth_Ann_Gaines,291364,0
 13191,Jack Whitver,Jack,,Whitver,,,2,R,2,Sen,SD-023,12999588,68976,,Jack_Whitver,330075,0
 13762,Administrative Rules Review Committee,,,,,,0,,2,Sen,,0,0,,,0,2651
+13763,Administrative Rules Review Committee,,,,,,0,,1,Rep,,0,0,,,0,2651
 14789,Mark Costello,Mark,,Costello,,,2,R,2,Sen,SD-008,11023372,137943,,Mark_Costello_(Iowa),404415,0
 14790,Dean Fisher,Dean,C.,Fisher,,,2,R,1,Rep,HD-053,6035921,137989,,Dean_Fisher,404575,0
 14793,Megan Hess Jones,Megan,,Hess Jones,,,2,R,1,Rep,HD-006,12999470,137928,,Megan_Jones,404360,0
@@ -176,6 +177,7 @@ people_id,name,first_name,middle_name,last_name,suffix,nickname,party_id,party,r
 7088,Environmental Protection,,,,,,0,,1,Rep,,0,0,,,0,1456
 7089,Transportation,,,,,,0,,1,Rep,,0,0,,,0,1467
 7090,Natural Resources,,,,,,0,,1,Rep,,0,0,,,0,1463
+7092,Government Oversight,,,,,,0,,1,Rep,,0,0,,,0,1458
 7097,Ethics,,,,,,0,,1,Rep,,0,0,,,0,1457
 7121,Judiciary,,,,,,0,,2,Sen,,0,0,,,0,1479
 7125,William Dotzler,William,A.,Dotzler,Jr.,Bill,1,D,2,Sen,SD-031,6205957,11013,,William_Dotzler,194046,0
