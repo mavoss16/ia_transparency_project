@@ -1,0 +1,40 @@
+name: Freshness Check
+
+# Stale-data alert (R/legislature/check_freshness.R). Fails, so GitHub emails
+# the repository owner, when the daily pipeline hasn't pulled from LegiScan in
+# 48 hours, or when during the session window the newest bill action is more
+# than 4 days old. Passes without checking while CURRENT_GA is frozen.
+#
+# Reads only what the daily run commits, so it needs no renv library: base R
+# and `here`, with the project's .Rprofile (renv activation) skipped. Keeping
+# it apart from the site setup means the alarm still works when that breaks.
+
+on:
+  schedule:
+    # 20:23 UTC (2:23 PM CST): after the daily run's usual (late) finish, and
+    # off the top of the hour, where GitHub's scheduler is busiest
+    - cron: '23 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up R
+        uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+
+      - name: Install here
+        run: Rscript --no-init-file -e 'install.packages("here")'
+
+      - name: Check data freshness
+        run: Rscript --no-init-file R/legislature/check_freshness.R

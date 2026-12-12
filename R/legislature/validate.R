@@ -26,6 +26,7 @@ source(here("R/legislature/utils.R"))
 
 VALIDATION_FAILED_FILE <- here("logs/legislature/VALIDATION_FAILED")
 MAX_COUNT_DROP <- 0.02  # fail if a row count falls more than 2% below the last passing run
+GOVERNOR_DAYS <- 30     # the Governor has 30 days after adjournment (3 during session)
 VOTE_VALUES <- c("Yea", "Nay", "NV", "Absent")
 
 #' One check's result row. A "fail" check blocks render and the commit; a
@@ -136,6 +137,13 @@ check_legislature_data <- function(ga = CURRENT_GA) {
     check("groups: a group's status is at least each member's",
           all(STATUS_LEVELS[groups$group_status] >= groups$status_level),
           sprintf("%d bills ahead of their group", sum(STATUS_LEVELS[groups$group_status] < groups$status_level))),
+    # A warning: past the Governor's deadline a bill was signed, vetoed or
+    # pocket-vetoed, so a bill still waiting means the source is missing the
+    # action. LegiScan never recorded HF 2801's signing (91st; signed
+    # 2026-10-02, H.J. 1197) and its change_hash didn't move, so a re-pull
+    # won't fix it: check the bill on legis.iowa.gov.
+    check_governor_waits(groups, bills, history),
+    check_history_overrides(ga, json_bills, paths),
 
     # --- Weekly activity actions (06) ---
     check("bill_actions: one row per history action, all dated",
@@ -160,6 +168,45 @@ check_legislature_data <- function(ga = CURRENT_GA) {
   results <- bind_rows(results, check_counts(counts, ga))
   attr(results, "counts") <- counts
   results
+}
+
+#' Bills sent to the Governor more than GOVERNOR_DAYS ago with no action
+#' @return A warning check row
+check_governor_waits <- function(groups, bills, history) {
+  waiting <- groups |>
+    filter(status == "Passed both chambers", grepl("^(HF|SF)\\d", bill)) |>
+    pull(bill)
+  sent <- history |>
+    filter(grepl("sent to Governor", action, ignore.case = TRUE)) |>
+    inner_join(select(bills, bill_id, bill_number), by = "bill_id") |>
+    filter(bill_number %in% waiting, !is.na(date)) |>
+    transmute(bill_number, sent = as.Date(date)) |>
+    slice_max(sent, by = bill_number, with_ties = FALSE) |>
+    filter(Sys.Date() - sent > GOVERNOR_DAYS)
+  check(sprintf("governor: no bill waiting more than %d days for a signature or veto", GOVERNOR_DAYS),
+        nrow(sent) == 0,
+        sprintf("%s (sent %s); LegiScan is probably missing the action: check legis.iowa.gov",
+                paste(sent$bill_number, collapse = ", "), paste(format(sent$sent), collapse = ", ")),
+        severity = "warn")
+}
+
+#' Hand-kept history overrides still point at real bills and aren't yet in
+#' LegiScan's record (add_history_overrides() skips those, but the row should go)
+#' @return A warning check row
+check_history_overrides <- function(ga, json_bills, paths) {
+  extra <- history_overrides(ga)
+  missing <- setdiff(extra$bill, json_bills)
+  caught_up <- extra$bill[vapply(seq_len(nrow(extra)), function(i) {
+    if (extra$bill[i] %in% missing) return(FALSE)
+    h <- jsonlite::fromJSON(file.path(paths$bill_json, paste0(extra$bill[i], ".json")))$bill$history
+    is.data.frame(h) && any(h$date == extra$date[i] & str_squish(h$action) == str_squish(extra$action[i]))
+  }, logical(1))]
+  check("overrides: every history override is for a known bill and still missing from LegiScan",
+        length(missing) == 0 && length(caught_up) == 0,
+        paste(c(if (length(missing)) paste("no such bill:", paste(missing, collapse = ", ")),
+                if (length(caught_up)) paste("LegiScan has it now, remove the row:", paste(caught_up, collapse = ", "))),
+              collapse = "; "),
+        severity = "warn")
 }
 
 #' Compare row counts with the last passing run

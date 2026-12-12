@@ -26,6 +26,8 @@ library(jsonlite)
 library(here)
 
 source(here("R/legislature/session.R"))
+# add_history_overrides(): actions LegiScan never recorded, kept by hand
+source(here("R/legislature/utils.R"))
 
 # LegiScan status code -> description mapping
 STATUS_DESC <- c(
@@ -329,6 +331,14 @@ generate_csvs <- function(
   }) |> compact()
 
   message(sprintf("  %d bills parsed.", length(bills_raw)))
+
+  # Hand-kept actions LegiScan missed (data/legislature/history_overrides.csv),
+  # before anything reads the history: last action, history.csv
+  bills_raw <- map(bills_raw, function(b) {
+    h <- if (is.data.frame(b$history)) b$history else NULL
+    b$history <- add_history_overrides(h, b$bill_number, ga)
+    b
+  })
 
   bills_df     <- map(bills_raw, extract_bill_row)     |> list_rbind()
   sponsors_df  <- map(bills_raw, extract_sponsors)     |> list_rbind()

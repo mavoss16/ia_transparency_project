@@ -156,12 +156,20 @@ get_lobby_digest <- function(bill_number, ga = CURRENT_GA) {
   if (is.na(digest)) "none" else unname(digest)
 }
 
-#' Get the hash for a bill: LegiScan change_hash + lobbying fingerprint
+#' Get the hash for a bill: LegiScan change_hash + lobbying fingerprint, plus
+#' a fingerprint of its hand-kept history overrides when it has any (so adding
+#' one re-renders the page, and bills without one keep their hash)
 get_bill_hash <- function(bill_number, ga = CURRENT_GA) {
   json_path <- file.path(ga_paths(ga)$bill_json, paste0(bill_number, ".json"))
   if (file.exists(json_path)) {
     bill_data <- read_json(json_path)
-    return(paste0(bill_data$bill$change_hash, "|", get_lobby_digest(bill_number, ga)))
+    hash <- paste0(bill_data$bill$change_hash, "|", get_lobby_digest(bill_number, ga))
+    extra <- history_overrides(ga)
+    extra <- extra[extra$bill == bill_number, c("date", "chamber", "action"), drop = FALSE]
+    if (nrow(extra) > 0) {
+      hash <- paste0(hash, "|", digest::digest(paste(extra$date, extra$chamber, extra$action), algo = "md5"))
+    }
+    return(hash)
   }
   return(NA_character_)
 }

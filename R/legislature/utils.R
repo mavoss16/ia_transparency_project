@@ -317,6 +317,82 @@ chambers_agree <- function(action) {
   any(which(agree) > last_disagree)
 }
 
+# -----------------------------------------------------------------------------
+# History overrides: actions LegiScan never recorded
+# -----------------------------------------------------------------------------
+
+# LegiScan can miss an action for good: HF 2801 (91st) was signed 2026-10-02,
+# but LegiScan's record still ends at "sent to Governor" and its change_hash
+# never moved, so no re-pull brings the signing. Such actions are kept by hand
+# in this file, one row per action, with the journal citation as the source:
+#   ga, bill, date, chamber (H/S), action (verbatim journal text), source, note
+# Every reader of a bill's history (01c's CSVs, 03's status, the bill page)
+# goes through add_history_overrides(), so the action counts everywhere.
+# The validation gate warns about bills waiting on the Governor past the
+# deadline, which is how a missing action usually shows up.
+HISTORY_OVERRIDES_PATH <- here::here("data/legislature/history_overrides.csv")
+
+.history_overrides_cache <- new.env()
+
+#' The hand-kept history overrides for one session
+#' @param ga General Assembly number
+#' @return Data frame: bill, date, chamber, action, source, note (possibly empty)
+history_overrides <- function(ga = CURRENT_GA) {
+  key <- as.character(ga)
+  if (is.null(.history_overrides_cache[[key]])) {
+    all <- if (file.exists(HISTORY_OVERRIDES_PATH)) {
+      utils::read.csv(HISTORY_OVERRIDES_PATH, colClasses = "character", na.strings = "")
+    } else {
+      data.frame(ga = character(), bill = character(), date = character(), chamber = character(),
+                 action = character(), source = character(), note = character())
+    }
+    .history_overrides_cache[[key]] <- all[all$ga == key, setdiff(names(all), "ga"), drop = FALSE]
+  }
+  .history_overrides_cache[[key]]
+}
+
+#' Append a bill's hand-kept actions to its LegiScan history
+#'
+#' Each row goes after the last action dated on or before it. LegiScan's own
+#' order is kept even where its dates run backwards (it dates one HF 2801
+#' action Oct 5 between two from Oct 2), so the history is never re-sorted.
+#' An override LegiScan has since recorded (same date and action text) is
+#' skipped, so the file never double-counts; the gate flags it for removal.
+#'
+#' @param history Data frame with at least date, action and chamber columns,
+#'   or NULL (a bill with no history)
+#' @param bill_number Bill number ("HF2801")
+#' @param ga General Assembly number
+#' @return The history with override rows appended; other columns are NA
+add_history_overrides <- function(history, bill_number, ga = CURRENT_GA) {
+  extra <- history_overrides(ga)
+  extra <- extra[extra$bill == bill_number, , drop = FALSE]
+  if (nrow(extra) == 0) return(history)
+
+  if (!is.null(history) && nrow(history) > 0) {
+    seen <- paste(history$date, str_squish(history$action))
+    extra <- extra[!paste(extra$date, str_squish(extra$action)) %in% seen, , drop = FALSE]
+    if (nrow(extra) == 0) return(history)
+  }
+
+  new_rows <- data.frame(date = extra$date, action = extra$action, chamber = extra$chamber)
+  if (is.null(history) || nrow(history) == 0) return(new_rows)
+
+  # Match the incoming history's columns and chamber coding ("H"/"S" in the
+  # JSON, "House"/"Senate" once 01c has expanded it)
+  if (any(history$chamber %in% c("House", "Senate"))) {
+    new_rows$chamber <- c(H = "House", S = "Senate")[new_rows$chamber]
+  }
+  for (col in setdiff(names(history), names(new_rows))) new_rows[[col]] <- NA
+  out <- as.data.frame(history)
+  for (i in seq_len(nrow(new_rows))) {
+    after <- max(c(0L, which(as.Date(out$date) <= as.Date(new_rows$date[i]))))
+    out <- rbind(out[seq_len(after), , drop = FALSE], new_rows[i, names(out)],
+                 out[seq_len(nrow(out) - after) + after, , drop = FALSE])
+  }
+  `rownames<-`(out, NULL)
+}
+
 #' Determine bill status (furthest stage reached) from its history.
 #'
 #' Resolutions end at "Adopted": a simple resolution (HR/SR) once its chamber

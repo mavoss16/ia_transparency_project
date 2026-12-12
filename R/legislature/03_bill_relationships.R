@@ -28,7 +28,8 @@ read_bill_history <- function(bill_number, json_dir = ga_paths(ga)$bill_json, ga
 
   bill_data <- tryCatch(fromJSON(json_path), error = function(e) NULL)
   history <- bill_data[["bill"]][["history"]]
-  if (is.data.frame(history)) history else NULL
+  # Plus any action LegiScan missed (history_overrides.csv, see utils.R)
+  add_history_overrides(if (is.data.frame(history)) history else NULL, bill_number, ga)
 }
 
 #' Get bill status for a single bill from its JSON file

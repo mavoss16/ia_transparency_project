@@ -49,7 +49,9 @@ sponsors <- bill |>
 
 history <- bill |>
   pluck("history") |>
-  items_to_df()
+  items_to_df() |>
+  # Plus any action LegiScan missed (history_overrides.csv, see utils.R)
+  add_history_overrides(params$bill_num, ga)
 
 
 # Votes lists more than just the committee vote for HF1
