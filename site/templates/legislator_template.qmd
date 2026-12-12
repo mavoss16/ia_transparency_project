@@ -52,7 +52,7 @@ district_extra <- tagList(ui_latest_result(races), elections_tab_script())
 ```
 
 ::: {.ia-breadcrumb}
-[Legislators](index.html) / `r legislator$name`
+`r if (left_legislature) sprintf("[Legislators](%s) / %s", session_index_href(ga), ga_label(ga)) else "[Legislators](index.html)"` / `r legislator$name`
 :::
 
 ```{r}

@@ -100,7 +100,12 @@ div(class = "ia-hero-row",
       a(href = "https://www.legis.iowa.gov/", "Iowa Legislature"),
       " site.")
   ),
-  div(class = "ia-updated", paste("Last updated", str_squish(format(Sys.Date(), "%B %e, %Y"))))
+  # When the data last changed, not when the page rendered: the newest bill
+  # action. Checked daily against LegiScan (the stale-data alert fails if a
+  # pull is missed), so out of session this stays on the last action.
+  div(class = "ia-updated",
+      if (nrow(history) > 0) paste("Latest bill action", str_squish(format(max(as.Date(history$date)), "%B %e, %Y")))
+      else "No bill actions yet")
 )
 ```
 

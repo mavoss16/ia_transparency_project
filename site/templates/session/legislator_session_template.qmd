@@ -40,7 +40,7 @@ district_extra <- NULL
 ```
 
 ::: {.ia-breadcrumb}
-[Legislators](../index.html) / [`r legislator$name`](`r career_href`) / `r ga_label(ga)`
+[Legislators](../`r session_index_href(ga)`) / [`r legislator$name`](`r career_href`) / `r ga_label(ga)`
 :::
 
 ```{r}
