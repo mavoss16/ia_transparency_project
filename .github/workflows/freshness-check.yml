@@ -34,7 +34,7 @@ jobs:
           use-public-rspm: true
 
       - name: Install here
-        run: Rscript --no-init-file -e 'install.packages("here")'
+        run: Rscript --no-init-file -e 'install.packages("here", repos = "https://cloud.r-project.org")'
 
       - name: Check data freshness
         run: Rscript --no-init-file R/legislature/check_freshness.R
