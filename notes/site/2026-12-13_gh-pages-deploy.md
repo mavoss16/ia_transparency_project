@@ -1,6 +1,7 @@
 # Deploying the site from a `gh-pages` branch
 
-A plan doc, updated in place. Decided 2026-12-13 (ROADMAP **Decide**, recommended
+A plan doc, updated in place. **Switched 2026-12-13**: Pages serves `gh-pages` `/`,
+and the first hand-run Daily Update (run 49133904044) published to it. Decided 2026-12-13 (ROADMAP **Decide**, recommended
 in the 2026-11-14 review): the rendered site moves off `main` to an orphan
 `gh-pages` branch that holds **one commit**, replaced on every publish. Main keeps
 code, data and `render_manifest.csv`.
@@ -63,19 +64,21 @@ bash .github/actions/publish-site/publish.sh "Re-render about page"
 
 and commit `render_manifest.csv` to main if it changed.
 
-## Switch steps
+## Switch steps (done 2026-12-13)
 
-- [ ] No pipeline workflow running or queued.
-- [ ] Seed `gh-pages` from main's current `docs/` as one root commit:
+- [x] No pipeline workflow running or queued.
+- [x] Seed `gh-pages` from main's current `docs/` as one root commit:
       `git push origin $(git commit-tree HEAD:docs -m "Site as of <sha>"):refs/heads/gh-pages`
       (no checkout needed; reuses the exact blobs).
-- [ ] Point Pages at `gh-pages` `/` (Settings → Pages, or
+- [x] Point Pages at `gh-pages` `/` (Settings → Pages, or
       `gh api -X PUT repos/{owner}/{repo}/pages -f "source[branch]=gh-pages" -f "source[path]=/"`).
       Check the build finishes and the custom domain and HTTPS still hold.
-- [ ] Push main: workflows, publish action, `.gitignore`, and `git rm -r --cached docs`.
-- [ ] Convert the local `docs/` to a worktree (above).
-- [ ] Run **Daily Update** by hand; check it publishes to `gh-pages` (one commit)
-      and commits only data and the manifest to main.
+      Changing the source didn't start a build; `gh api -X POST repos/{owner}/{repo}/pages/builds` did.
+- [x] Push main: workflows, publish action, `.gitignore`, and `git rm -r --cached docs`.
+- [x] Convert the local `docs/` to a worktree (above).
+- [x] Run **Daily Update** by hand; check it publishes to `gh-pages` (one commit)
+      and commits only data and the manifest to main. It published 11 files and
+      Pages deployed the new commit.
 
 ## Later
 

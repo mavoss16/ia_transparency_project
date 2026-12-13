@@ -17,7 +17,7 @@ Until then, from **8 January** the stale-data alert fails daily: the 91st is not
 
 ## Before switch day
 
-- [ ] The `gh-pages` deploy is live ([runbook](../site/2026-12-13_gh-pages-deploy.md)). The switch renders several hundred pages, and those shouldn't land in main's history.
+- [x] The `gh-pages` deploy is live (2026-12-13) ([runbook](../site/2026-12-13_gh-pages-deploy.md)). The switch renders several hundred pages, and those shouldn't land in main's history.
 - [ ] The dry-run fixes below are merged. Without them the first 92nd run fails at `01c`.
 - [ ] The 91st's last loose ends are done, because nothing changes after the freeze:
   - The gate's Governor-wait warning is clear.
