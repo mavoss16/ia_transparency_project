@@ -169,22 +169,26 @@ ga_csv <- function(name, ga = CURRENT_GA) {
 # Column types for the derived CSVs that can be empty. A new session's first
 # days have no roll calls, and readr reads a header-only file as character
 # columns, which then fail every join on people_id or roll_call_id. The types
-# are the ones readr guesses from a full file.
+# are the ones readr guesses from a full file. Plain character vectors, not
+# readr::cols(), so sourcing this file needs no packages (the freshness check
+# runs on base R).
 DERIVED_COL_TYPES <- list(
-  votes = readr::cols(roll_call_id = "d", people_id = "d", vote = "d", vote_desc = "c"),
-  rollcalls = readr::cols(bill_id = "d", roll_call_id = "d", date = "D", chamber = "c",
-                          description = "c", yea = "d", nay = "d", nv = "d",
-                          absent = "d", total = "d", date_source = "c"),
-  referrals = readr::cols(bill_id = "d", committee_id = "d", chamber = "c",
-                          date = "D", name = "c")
+  votes = c(roll_call_id = "d", people_id = "d", vote = "d", vote_desc = "c"),
+  rollcalls = c(bill_id = "d", roll_call_id = "d", date = "D", chamber = "c",
+                description = "c", yea = "d", nay = "d", nv = "d",
+                absent = "d", total = "d", date_source = "c"),
+  referrals = c(bill_id = "d", committee_id = "d", chamber = "c",
+                date = "D", name = "c")
 )
 
 #' Read one of a session's derived CSVs (bills, sponsors, votes, ...)
 #' @param name CSV name without extension
 #' @param ga General Assembly
 read_ga_csv <- function(name, ga = CURRENT_GA) {
+  types <- DERIVED_COL_TYPES[[name]]
+  if (!is.null(types)) types <- do.call(readr::cols, as.list(types))
   readr::read_csv(ga_csv(name, ga), show_col_types = FALSE, progress = FALSE,
-                  col_types = DERIVED_COL_TYPES[[name]])
+                  col_types = types)
 }
 
 # Sessions on disk ----------------------------------------------------------
