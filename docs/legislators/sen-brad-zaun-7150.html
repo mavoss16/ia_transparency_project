@@ -154,7 +154,7 @@ ul.task-list li input[type="checkbox"] {
 directories the page sits below docs/ (1 for docs/legislators/, 2 for
 docs/legislators/ga91/). -->
 <div class="ia-breadcrumb">
-<p><a href="index.html">Legislators</a> / Brad Zaun</p>
+<p><a href="ga90.html">Legislators</a> / 90th General Assembly / Brad Zaun</p>
 </div>
 <div class="cell">
 <div class="cell-output-display">
@@ -214,8 +214,8 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </div>
 <div class="cell">
 <div class="cell-output-display">
-<div id="htmlwidget-454b897d671a8a20bb63" style="width:100%;height:328px;" class="leaflet html-widget"></div>
-<script type="application/json" data-for="htmlwidget-454b897d671a8a20bb63">{"x":{"options":{"crs":{"crsClass":"L.CRS.EPSG3857","code":null,"proj4def":null,"projectedBounds":null,"options":{}}},"fitBounds":[41.614644,-93.81432599999999,41.753938,-93.60782500000001,[]],"calls":[{"method":"addTiles","args":["https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",null,null,{"minZoom":0,"maxZoom":18,"tileSize":256,"subdomains":"abc","errorTileUrl":"","tms":false,"noWrap":false,"zoomOffset":0,"zoomReverse":false,"opacity":1,"zIndex":1,"detectRetina":false,"attribution":"&copy; <a href=\"https://openstreetmap.org/copyright/\">OpenStreetMap<\/a>,  <a href=\"https://opendatacommons.org/licenses/odbl/\">ODbL<\/a>"}]}]},"evals":[],"jsHooks":{"render":[{"code":"function(el, x, data) {\n  return (\nfunction(el, x, data) {\n  var map = this;\n  var arr = function(v) { return [].concat(v); };\n  var key = arr(data.key)[0];\n  var geo = window.IA_DISTRICTS && window.IA_DISTRICTS[key];\n  if (!geo) {\n    console.error('IA district map: geometry not loaded for ' + key);\n    return;\n  }\n  var d = data.districts;\n  var row = {};\n  arr(d.District).forEach(function(v, i) { row[v] = i; });\n  var val = function(name, i, fallback) {\n    if (i === undefined || d[name] === undefined || d[name] === null) return fallback;\n    var v = arr(d[name])[i];\n    return v === null || v === undefined ? fallback : v;\n  };\n  var front = [];\n  L.geoJSON(geo, {\n    style: function(f) {\n      var i = row[f.properties.District];\n      return {\n        fillColor: val('fill', i, '#CCCCCC'), fillOpacity: val('fill_opacity', i, 0.7),\n        color: val('stroke', i, '#333333'), weight: val('weight', i, 1)\n      };\n    },\n    onEachFeature: function(f, layer) {\n      var i = row[f.properties.District];\n      layer.bindTooltip(val('label', i, 'District ' + f.properties.District));\n      var popup = val('popup', i, null);\n      if (popup) layer.bindPopup(popup);\n      if (val('front', i, false)) front.push(layer);\n      if (data.hover) {\n        var base;\n        layer.on('mouseover', function() {\n          base = { weight: layer.options.weight, fillOpacity: layer.options.fillOpacity };\n          layer.setStyle({ weight: data.hover.weight, fillOpacity: data.hover.fillOpacity });\n          layer.bringToFront();\n        });\n        layer.on('mouseout', function() { if (base) layer.setStyle(base); });\n      }\n    }\n  }).addTo(map);\n  front.forEach(function(layer) { layer.bringToFront(); });\n}\n).call(this.getMap(), el, x, data);\n}","data":{"key":"plan2021_senate","districts":{"District":[1,5,8,4,3,25,43,17,14,13,6,23,21,30,9,20,24,26,22,19,11,18,2,16,12,10,28,50,48,41,49,47,37,40,39,45,29,35,36,33,32,34,7,38,31,15,42,46,27,44],"fill":["#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#A8433A","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC"],"fill_opacity":[0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.6,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2],"stroke":["#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#A8433A","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000"],"weight":[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],"label":["Rocky De Witt (R-SD-001)","Dave Rowley (R-SD-005)","Mark Costello (R-SD-008)","Tim Kraayenbrink (R-SD-004)","Lynn Evans (R-SD-003)","Herman Quirmbach (D-SD-025)","Zach Wahls (D-SD-043)","Izaah Knox (D-SD-017)","Sarah Trone Garriott (D-SD-014)","Cherielynn Westrich (R-SD-013)","Jason Schultz (R-SD-006)","Jack Whitver (R-SD-023)","Mike Bousselot (R-SD-021)","Waylon Brown (R-SD-030)","Tom Shipley (R-SD-009)","Nate Boulton (D-SD-020)","Jesse Green (R-SD-024)","Jeff Edler (R-SD-026)","Brad Zaun - SD-022","Ken Rozenboom (R-SD-019)","Julian Garrett (R-SD-011)","Janet Petersen (D-SD-018)","Jeff Taylor (R-SD-002)","Claire Celsi (D-SD-016)","Amy Sinclair (R-SD-012)","Dan Dawson (R-SD-010)","Dennis Guth (R-SD-028)","Jeff Reichman (R-SD-050)","Mark Lofgren (R-SD-048)","Kerry Gruenhagen (R-SD-041)","Cindy Winckler (D-SD-049)","Scott Webster (R-SD-047)","Molly Donahue (D-SD-037)","Todd Taylor (D-SD-040)","Liz Bennett (D-SD-039)","Janice Weiner (D-SD-045)","Sandy Salmon (R-SD-029)","Chris Cournoyer (R-SD-035)","Pam Jochum (D-SD-036)","Carrie Koelker (R-SD-033)","Mike Klimesh (R-SD-032)","Daniel Zumbach (R-SD-034)","Kevin Alons (R-SD-007)","Eric Giddens (D-SD-038)","William Dotzler (D-SD-031)","Tony Bisignano (D-SD-015)","Charlie McClintock (R-SD-042)","Dawn Driscoll (R-SD-046)","Annette Sweeney (R-SD-027)","Adrian Dickey (R-SD-044)"],"front":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false]},"hover":null}}]}}</script>
+<div id="htmlwidget-7c13c7f94bea5b5c9c56" style="width:100%;height:328px;" class="leaflet html-widget"></div>
+<script type="application/json" data-for="htmlwidget-7c13c7f94bea5b5c9c56">{"x":{"options":{"crs":{"crsClass":"L.CRS.EPSG3857","code":null,"proj4def":null,"projectedBounds":null,"options":{}}},"fitBounds":[41.614644,-93.81432599999999,41.753938,-93.60782500000001,[]],"calls":[{"method":"addTiles","args":["https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",null,null,{"minZoom":0,"maxZoom":18,"tileSize":256,"subdomains":"abc","errorTileUrl":"","tms":false,"noWrap":false,"zoomOffset":0,"zoomReverse":false,"opacity":1,"zIndex":1,"detectRetina":false,"attribution":"&copy; <a href=\"https://openstreetmap.org/copyright/\">OpenStreetMap<\/a>,  <a href=\"https://opendatacommons.org/licenses/odbl/\">ODbL<\/a>"}]}]},"evals":[],"jsHooks":{"render":[{"code":"function(el, x, data) {\n  return (\nfunction(el, x, data) {\n  var map = this;\n  var arr = function(v) { return [].concat(v); };\n  var key = arr(data.key)[0];\n  var geo = window.IA_DISTRICTS && window.IA_DISTRICTS[key];\n  if (!geo) {\n    console.error('IA district map: geometry not loaded for ' + key);\n    return;\n  }\n  var d = data.districts;\n  var row = {};\n  arr(d.District).forEach(function(v, i) { row[v] = i; });\n  var val = function(name, i, fallback) {\n    if (i === undefined || d[name] === undefined || d[name] === null) return fallback;\n    var v = arr(d[name])[i];\n    return v === null || v === undefined ? fallback : v;\n  };\n  var front = [];\n  L.geoJSON(geo, {\n    style: function(f) {\n      var i = row[f.properties.District];\n      return {\n        fillColor: val('fill', i, '#CCCCCC'), fillOpacity: val('fill_opacity', i, 0.7),\n        color: val('stroke', i, '#333333'), weight: val('weight', i, 1)\n      };\n    },\n    onEachFeature: function(f, layer) {\n      var i = row[f.properties.District];\n      layer.bindTooltip(val('label', i, 'District ' + f.properties.District));\n      var popup = val('popup', i, null);\n      if (popup) layer.bindPopup(popup);\n      if (val('front', i, false)) front.push(layer);\n      if (data.hover) {\n        var base;\n        layer.on('mouseover', function() {\n          base = { weight: layer.options.weight, fillOpacity: layer.options.fillOpacity };\n          layer.setStyle({ weight: data.hover.weight, fillOpacity: data.hover.fillOpacity });\n          layer.bringToFront();\n        });\n        layer.on('mouseout', function() { if (base) layer.setStyle(base); });\n      }\n    }\n  }).addTo(map);\n  front.forEach(function(layer) { layer.bringToFront(); });\n}\n).call(this.getMap(), el, x, data);\n}","data":{"key":"plan2021_senate","districts":{"District":[1,5,8,4,3,25,43,17,14,13,6,23,21,30,9,20,24,26,22,19,11,18,2,16,12,10,28,50,48,41,49,47,37,40,39,45,29,35,36,33,32,34,7,38,31,15,42,46,27,44],"fill":["#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#A8433A","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC"],"fill_opacity":[0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.6,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2],"stroke":["#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#A8433A","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000"],"weight":[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],"label":["Rocky De Witt (R-SD-001)","Dave Rowley (R-SD-005)","Mark Costello (R-SD-008)","Tim Kraayenbrink (R-SD-004)","Lynn Evans (R-SD-003)","Herman Quirmbach (D-SD-025)","Zach Wahls (D-SD-043)","Izaah Knox (D-SD-017)","Sarah Trone Garriott (D-SD-014)","Cherielynn Westrich (R-SD-013)","Jason Schultz (R-SD-006)","Jack Whitver (R-SD-023)","Mike Bousselot (R-SD-021)","Waylon Brown (R-SD-030)","Tom Shipley (R-SD-009)","Nate Boulton (D-SD-020)","Jesse Green (R-SD-024)","Jeff Edler (R-SD-026)","Brad Zaun - SD-022","Ken Rozenboom (R-SD-019)","Julian Garrett (R-SD-011)","Janet Petersen (D-SD-018)","Jeff Taylor (R-SD-002)","Claire Celsi (D-SD-016)","Amy Sinclair (R-SD-012)","Dan Dawson (R-SD-010)","Dennis Guth (R-SD-028)","Jeff Reichman (R-SD-050)","Mark Lofgren (R-SD-048)","Kerry Gruenhagen (R-SD-041)","Cindy Winckler (D-SD-049)","Scott Webster (R-SD-047)","Molly Donahue (D-SD-037)","Todd Taylor (D-SD-040)","Liz Bennett (D-SD-039)","Janice Weiner (D-SD-045)","Sandy Salmon (R-SD-029)","Chris Cournoyer (R-SD-035)","Pam Jochum (D-SD-036)","Carrie Koelker (R-SD-033)","Mike Klimesh (R-SD-032)","Daniel Zumbach (R-SD-034)","Kevin Alons (R-SD-007)","Eric Giddens (D-SD-038)","William Dotzler (D-SD-031)","Tony Bisignano (D-SD-015)","Charlie McClintock (R-SD-042)","Dawn Driscoll (R-SD-046)","Annette Sweeney (R-SD-027)","Adrian Dickey (R-SD-044)"],"front":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false]},"hover":null}}]}}</script>
 </div>
 </div>
 <div class="cell">
@@ -251,208 +251,272 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 <th class="ia-nowrap" data-quarto-table-cell-role="th" scope="col">Bill</th>
 <th data-quarto-table-cell-role="th" scope="col">Title</th>
 <th data-quarto-table-cell-role="th" scope="col">Status</th>
-<th class="ia-nowrap" data-quarto-table-cell-role="th" scope="col">Status date</th>
+<th class="ia-nowrap" data-quarto-table-cell-role="th" scope="col">Last action</th>
 <th data-quarto-table-cell-role="th" scope="col">Role</th>
 <th class="ia-num" data-quarto-table-cell-role="th" scope="col">Sponsors</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga90/SR105.html">SR 105</a></td>
+<td>Honoring Caitlin Clark on her extraordinary achievements and the University of Iowa Hawkeyes women's basketball team and coaching staff for their outstanding performance</td>
+<td><span class="ia-pill ia-pill-signed">Adopted</span></td>
+<td class="ia-nowrap">Mar 21, 2024</td>
+<td>Co-sponsor</td>
+<td class="ia-num">42</td>
+</tr>
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SR104.html">SR 104</a></td>
 <td>Supporting increased protections for America's borders</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 11, 2024</td>
 <td>Co-sponsor</td>
 <td class="ia-num">34</td>
 </tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SR105.html">SR 105</a></td>
-<td>Honoring Caitlin Clark on her extraordinary achievements and the University of Iowa Hawkeyes women's basketball team and coaching staff for their outstanding performance</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Mar 11, 2024</td>
-<td>Co-sponsor</td>
-<td class="ia-num">42</td>
-</tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF108.html">SF 108</a></td>
 <td>The employment of unauthorized aliens</td>
-<td>Engrossed</td>
-<td class="ia-nowrap">Feb 28, 2024</td>
+<td><span class="ia-pill ia-pill-progress">Passed one chamber</span></td>
+<td class="ia-nowrap">Mar 5, 2024</td>
 <td>Co-sponsor</td>
 <td class="ia-num">25</td>
 </tr>
 <tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF2215.html">SF 2215</a></td>
-<td>Public retirement systems by allowing for the forfeiture of certain portions of the pension of a public employee who commits felony theft from a public employer</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 5, 2024</td>
+<td class="ia-nowrap"><a href="../legislation/ga90/SF2008.html">SF 2008</a></td>
+<td>Dementia service specialists, and providing an appropriation</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Feb 19, 2024</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF2216.html">SF 2216</a></td>
-<td>Law enforcement officer staffing requirements for cities and counties</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 5, 2024</td>
+<td class="ia-nowrap"><a href="../legislation/ga90/SF2074.html">SF 2074</a></td>
+<td>Operating a motor vehicle after consuming medical cannabidiol</td>
+<td><span class="ia-pill ia-pill-progress">Passed subcommittee</span></td>
+<td class="ia-nowrap">Feb 7, 2024</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF2108.html">SF 2108</a></td>
+<td>The establishment of a transactional currency based on gold and silver held in a bullion depository approved by the treasurer of state, and providing fees</td>
+<td><span class="ia-pill ia-pill-progress">Passed subcommittee</span></td>
+<td class="ia-nowrap">Feb 7, 2024</td>
+<td>Co-sponsor</td>
+<td class="ia-num">15</td>
+</tr>
+<tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF2215.html">SF 2215</a></td>
+<td>Public retirement systems by allowing for the forfeiture of certain portions of the pension of a public employee who commits felony theft from a public employer</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Feb 7, 2024</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF2217.html">SF 2217</a></td>
 <td>Sexual exploitation of a minor</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 5, 2024</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Feb 6, 2024</td>
 <td>Co-sponsor</td>
 <td class="ia-num">3</td>
 </tr>
 <tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SR103.html">SR 103</a></td>
-<td>Affirming the State of Iowa's support for the State of Israel and condemning the Hamas attack on Israel on October 7, 2023</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 1, 2024</td>
-<td>Co-sponsor</td>
-<td class="ia-num">25</td>
-</tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF2108.html">SF 2108</a></td>
-<td>The establishment of a transactional currency based on gold and silver held in a bullion depository approved by the treasurer of state, and providing fees</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 24, 2024</td>
-<td>Co-sponsor</td>
-<td class="ia-num">15</td>
-</tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF2077.html">SF 2077</a></td>
-<td>Making an appropriation to support efforts relating to commissioning the U.S.S. Iowa SSN 797</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 22, 2024</td>
+<td class="ia-nowrap"><a href="../legislation/ga90/SF2216.html">SF 2216</a></td>
+<td>Law enforcement officer staffing requirements for cities and counties</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Feb 5, 2024</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF2074.html">SF 2074</a></td>
-<td>Operating a motor vehicle after consuming medical cannabidiol</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 18, 2024</td>
+<td class="ia-nowrap"><a href="../legislation/ga90/SR103.html">SR 103</a></td>
+<td>Affirming the State of Iowa's support for the State of Israel and condemning the Hamas attack on Israel on October 7, 2023</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Feb 1, 2024</td>
+<td>Co-sponsor</td>
+<td class="ia-num">25</td>
+</tr>
+<tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF2077.html">SF 2077</a></td>
+<td>Making an appropriation to support efforts relating to commissioning the U.S.S. Iowa SSN 797</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 30, 2024</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF2045.html">SF 2045</a></td>
+<td>The work without worry program for employed individuals with disabilities under the Medicaid program</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 23, 2024</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF2048.html">SF 2048</a></td>
 <td>Modifying provisions related to the social studies instruction provided to students enrolled in grades one through twelve in school districts by creating celebrate freedom week</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 17, 2024</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF2044.html">SF 2044</a></td>
-<td>The use of cellular telephones by students in public schools</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 16, 2024</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF2045.html">SF 2045</a></td>
-<td>The work without worry program for employed individuals with disabilities under the Medicaid program</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 16, 2024</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SR102.html">SR 102</a></td>
-<td>To address the stigma around the term mental health by recognizing the term brain health</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 16, 2024</td>
-<td>Co-sponsor</td>
-<td class="ia-num">28</td>
-</tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF2008.html">SF 2008</a></td>
-<td>Dementia service specialists, and providing an appropriation</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 8, 2024</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 18, 2024</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF2020.html">SF 2020</a></td>
 <td>The waiver of undergraduate tuition and mandatory fees charged to certain specified first responders and dependents of such first responders who are enrolled in institutions of higher education under the state board of regents</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 8, 2024</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 17, 2024</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
+</tr>
+<tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF2044.html">SF 2044</a></td>
+<td>The use of cellular telephones by students in public schools</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 17, 2024</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga90/SR102.html">SR 102</a></td>
+<td>To address the stigma around the term mental health by recognizing the term brain health</td>
+<td><span class="ia-pill ia-pill-signed">Adopted</span></td>
+<td class="ia-nowrap">Jan 17, 2024</td>
+<td>Co-sponsor</td>
+<td class="ia-num">28</td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF2022.html">SF 2022</a></td>
 <td>Ensuring the provision of accessible prescription-related measures for persons who are blind, have a visual impairment, or otherwise have print disabilities</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 8, 2024</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 11, 2024</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF21.html">SF 21</a></td>
+<td>The practice of cosmetology and barbering in certain locations</td>
+<td><span class="ia-pill ia-pill-progress">Passed committee</span></td>
+<td class="ia-nowrap">Jun 5, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SR7.html">SR 7</a></td>
 <td>Condemning the federal vaccination mandate for members of the military and urging state and federal authorities to take remedial actions for negatively impacted service members</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 22, 2023</td>
 <td>Co-sponsor</td>
 <td class="ia-num">10</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SR8.html">SR 8</a></td>
 <td>Urging the federal government to investigate and arrest officials in charge of the District of Columbia Jail</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 22, 2023</td>
 <td>Co-sponsor</td>
 <td class="ia-num">6</td>
 </tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF437.html">SF 437</a></td>
-<td>Tenure systems, including modifying provisions related to tenure systems adopted by institutions of higher education governed by the state board of regents and implementing standards for community college tenure systems</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 27, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
 <tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF368.html">SF 368</a></td>
-<td>The work without worry program for employed individuals with disabilities under the Medicaid program</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 22, 2023</td>
+<td class="ia-nowrap"><a href="../legislation/ga90/SF187.html">SF 187</a></td>
+<td>The addition of biological parent information of an adult adopted person through amendment of an original certificate of birth, and providing fees</td>
+<td><span class="ia-pill ia-pill-progress">Passed committee</span></td>
+<td class="ia-nowrap">Mar 6, 2023</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF340.html">SF 340</a></td>
-<td>Providing for a human trafficking task force and providing information in an annual report to the general assembly.(See SF 545.)</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 20, 2023</td>
+<td>Providing for a human trafficking task force and providing information in an annual report to the general assembly</td>
+<td><span class="ia-pill ia-pill-progress">Passed committee</span></td>
+<td class="ia-nowrap">Mar 6, 2023</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF265.html">SF 265</a></td>
-<td>Regulating consumable hemp products, including by providing for in-person, face-to-face sales</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 13, 2023</td>
+<td class="ia-nowrap"><a href="../legislation/ga90/SJR8.html">SJR 8</a></td>
+<td>Proposing an amendment to the Constitution of the State of Iowa providing that the people of the state have a right to hunt, fish, trap, and harvest wildlife</td>
+<td><span class="ia-pill ia-pill-progress">Passed committee</span></td>
+<td class="ia-nowrap">Mar 6, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF221.html">SF 221</a></td>
+<td>Sexual exploitation of a minor</td>
+<td><span class="ia-pill ia-pill-progress">Passed committee</span></td>
+<td class="ia-nowrap">Mar 1, 2023</td>
+<td>Co-sponsor</td>
+<td class="ia-num">12</td>
+</tr>
+<tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF437.html">SF 437</a></td>
+<td>Tenure systems, including modifying provisions related to tenure systems adopted by institutions of higher education governed by the state board of regents and implementing standards for community college tenure systems</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Mar 1, 2023</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF269.html">SF 269</a></td>
 <td>Education, including modifying provisions related to civil liability associated with secondary students participating in work-based learning programs and the career and technical education instruction provided to students enrolled in grades nine through twelve in school districts and charter schools, establishing a career and technical education teachers grant program within the department of education, making appropriations, and requiring the department of education to convene a senior year plus program task force</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 13, 2023</td>
+<td><span class="ia-pill ia-pill-progress">Passed subcommittee</span></td>
+<td class="ia-nowrap">Feb 23, 2023</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SJR8.html">SJR 8</a></td>
-<td>Proposing an amendment to the Constitution of the State of Iowa providing that the people of the state have a right to hunt, fish, trap, and harvest wildlife.(See SJR 12.)</td>
-<td>Introduced</td>
+<td class="ia-nowrap"><a href="../legislation/ga90/SF368.html">SF 368</a></td>
+<td>The work without worry program for employed individuals with disabilities under the Medicaid program</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Feb 23, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF223.html">SF 223</a></td>
+<td>An assault of a pregnant person</td>
+<td><span class="ia-pill ia-pill-progress">Passed committee</span></td>
+<td class="ia-nowrap">Feb 22, 2023</td>
+<td>Co-sponsor</td>
+<td class="ia-num">11</td>
+</tr>
+<tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF14.html">SF 14</a></td>
+<td>Creating a capital murder offense by establishing the penalty of death for murder in the first degree offenses involving kidnapping and sexual abuse offenses against the same victim who is a minor, providing penalties</td>
+<td><span class="ia-pill ia-pill-progress">Passed committee</span></td>
+<td class="ia-nowrap">Feb 21, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF7.html">SF 7</a></td>
+<td>Exempting from the individual income tax the wages of individuals who provide services to disabled individuals</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Feb 20, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF244.html">SF 244</a></td>
+<td>Adopting the psychology interjurisdictional compact</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Feb 14, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF265.html">SF 265</a></td>
+<td>Regulating consumable hemp products, including by providing for in-person, face-to-face sales</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Feb 14, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF69.html">SF 69</a></td>
+<td>Requiring the creation of a medical cannabidiol legal task force for the protection of certain federal funding</td>
+<td><span class="ia-pill ia-pill-progress">Passed subcommittee</span></td>
 <td class="ia-nowrap">Feb 13, 2023</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
@@ -460,232 +524,168 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SR2.html">SR 2</a></td>
 <td>Honoring and congratulating Joan Arnett for her dedicated service to the Iowa General Assembly and the State of Iowa</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 9, 2023</td>
 <td>Co-sponsor</td>
 <td class="ia-num">50</td>
 </tr>
 <tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF244.html">SF 244</a></td>
-<td>Adopting the psychology interjurisdictional compact</td>
-<td>Introduced</td>
+<td class="ia-nowrap"><a href="../legislation/ga90/SF12.html">SF 12</a></td>
+<td>Establishing a limitation on the amount of administrative costs for school districts</td>
+<td><span class="ia-pill ia-pill-progress">Passed committee</span></td>
 <td class="ia-nowrap">Feb 8, 2023</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF221.html">SF 221</a></td>
-<td>Sexual exploitation of a minor.(See SF 470.)</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 7, 2023</td>
+<td class="ia-nowrap"><a href="../legislation/ga90/SF160.html">SF 160</a></td>
+<td>The prescribing and dispensing authority of practitioners</td>
+<td><span class="ia-pill ia-pill-progress">Passed subcommittee</span></td>
+<td class="ia-nowrap">Feb 8, 2023</td>
 <td>Co-sponsor</td>
 <td class="ia-num">12</td>
 </tr>
 <tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF223.html">SF 223</a></td>
-<td>An assault of a pregnant person.(See SF 384.)</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 7, 2023</td>
-<td>Co-sponsor</td>
-<td class="ia-num">11</td>
+<td class="ia-nowrap"><a href="../legislation/ga90/SF9.html">SF 9</a></td>
+<td>Supplemental aid and modified supplemental amounts for certain school districts relating to open enrollment</td>
+<td><span class="ia-pill ia-pill-progress">Passed committee</span></td>
+<td class="ia-nowrap">Feb 8, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
 </tr>
 <tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF187.html">SF 187</a></td>
-<td>The addition of biological parent information of an adult adopted person through amendment of an original certificate of birth, and providing fees.(See SF 517.)</td>
-<td>Introduced</td>
+<td class="ia-nowrap"><a href="../legislation/ga90/SF3.html">SF 3</a></td>
+<td>The treatment of adoptive parent employees</td>
+<td><span class="ia-pill ia-pill-progress">Passed committee</span></td>
 <td class="ia-nowrap">Feb 1, 2023</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF160.html">SF 160</a></td>
-<td>The prescribing and dispensing authority of practitioners</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 26, 2023</td>
-<td>Co-sponsor</td>
-<td class="ia-num">12</td>
-</tr>
-<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF83.html">SF 83</a></td>
 <td>Instruction relating to gender identity in the curriculum provided to students enrolled in kindergarten through grade eight in school districts, accredited nonpublic schools, and charter schools and creating a private cause of action</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 17, 2023</td>
+<td><span class="ia-pill ia-pill-progress">Passed subcommittee</span></td>
+<td class="ia-nowrap">Jan 31, 2023</td>
 <td>Co-sponsor</td>
 <td class="ia-num">16</td>
 </tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF69.html">SF 69</a></td>
-<td>Requiring the creation of a medical cannabidiol legal task force for the protection of certain federal funding</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 12, 2023</td>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF19.html">SF 19</a></td>
+<td>Regarding donated leave by state employees</td>
+<td><span class="ia-pill ia-pill-progress">Passed subcommittee</span></td>
+<td class="ia-nowrap">Jan 18, 2023</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF72.html">SF 72</a></td>
 <td>Animal feeding operations, by providing for certain air and water quality regulations, including when two or more related confinement feeding operations are deemed to be a single operation, making penalties applicable</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 12, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF45.html">SF 45</a></td>
-<td>Prohibiting the labor commissioner from implementing, enforcing, or conforming to certain federal occupational safety and health standards relating to COVID-19</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 11, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SCR1.html">SCR 1</a></td>
-<td>Urging Congress to enact legislation to limit the interest rates collected or imposed by the United States Department of Education for certain federal student college loans</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SCR2.html">SCR 2</a></td>
-<td>Urging the members of the Congress of the United States to propose an amendment to the Constitution of the United States to require that the Supreme Court of the United States be composed of nine justices</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 18, 2023</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF1.html">SF 1</a></td>
 <td>The elimination of the certificate of need process relating to the offering or development of a new or changed institutional health service</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF12.html">SF 12</a></td>
-<td>Establishing a limitation on the amount of administrative costs for school districts.(See SF 251.)</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF14.html">SF 14</a></td>
-<td>Creating a capital murder offense by establishing the penalty of death for murder in the first degree offenses involving kidnapping and sexual abuse offenses against the same victim who is a minor, providing penalties.(See SF 357.)</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF18.html">SF 18</a></td>
-<td>Abolishing county compensation boards</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF19.html">SF 19</a></td>
-<td>Regarding donated leave by state employees</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF2.html">SF 2</a></td>
-<td>The siting and operation of certain wind energy conversion facilities</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF20.html">SF 20</a></td>
-<td>Modifying provisions relating to the additional property tax credit for elderly persons and including applicability provisions</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF21.html">SF 21</a></td>
-<td>The practice of cosmetology and barbering in certain locations</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF22.html">SF 22</a></td>
-<td>Lifetime hunting and fishing licenses available for certain disabled veterans</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF23.html">SF 23</a></td>
-<td>Requiring primary elections for the nomination of candidates for city, school district, and merged area elections, and including applicability provisions</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF3.html">SF 3</a></td>
-<td>The treatment of adoptive parent employees.(See SF 186.)</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 17, 2023</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF4.html">SF 4</a></td>
 <td>The provision of informed consent prior to breast implant surgery, and providing for professional discipline</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 17, 2023</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF45.html">SF 45</a></td>
+<td>Prohibiting the labor commissioner from implementing, enforcing, or conforming to certain federal occupational safety and health standards relating to COVID-19</td>
+<td><span class="ia-pill ia-pill-progress">Passed subcommittee</span></td>
+<td class="ia-nowrap">Jan 17, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF5.html">SF 5</a></td>
 <td>Health care employment agency reporting requirements</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF7.html">SF 7</a></td>
-<td>Exempting from the individual income tax the wages of individuals who provide services to disabled individuals</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF8.html">SF 8</a></td>
-<td>The Iowa core curriculum and to assessment and content standards for school districts and accredited nonpublic schools</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga90/SF9.html">SF 9</a></td>
-<td>Supplemental aid and modified supplemental amounts for certain school districts relating to open enrollment.(See SF 247.)</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 17, 2023</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SJR1.html">SJR 1</a></td>
 <td>Calling for an Article V convention in order to propose amendments to the Constitution of the United States that impose fiscal restraints, limit the power and jurisdiction of the federal government, and impose term limits on federal officials and members of Congress</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 9, 2023</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 17, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF18.html">SF 18</a></td>
+<td>Abolishing county compensation boards</td>
+<td><span class="ia-pill ia-pill-progress">Passed subcommittee</span></td>
+<td class="ia-nowrap">Jan 12, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF22.html">SF 22</a></td>
+<td>Lifetime hunting and fishing licenses available for certain disabled veterans</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 12, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF23.html">SF 23</a></td>
+<td>Requiring primary elections for the nomination of candidates for city, school district, and merged area elections, and including applicability provisions</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 12, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga90/SCR1.html">SCR 1</a></td>
+<td>Urging Congress to enact legislation to limit the interest rates collected or imposed by the United States Department of Education for certain federal student college loans</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 11, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF20.html">SF 20</a></td>
+<td>Modifying provisions relating to the additional property tax credit for elderly persons and including applicability provisions</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 11, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF8.html">SF 8</a></td>
+<td>The Iowa core curriculum and to assessment and content standards for school districts and accredited nonpublic schools</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 11, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga90/SCR2.html">SCR 2</a></td>
+<td>Urging the members of the Congress of the United States to propose an amendment to the Constitution of the United States to require that the Supreme Court of the United States be composed of nine justices</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 10, 2023</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga90/SF2.html">SF 2</a></td>
+<td>The siting and operation of certain wind energy conversion facilities</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Jan 10, 2023</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
@@ -715,14 +715,14 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 <tbody>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF2443.html">SF 2443</a></td>
-<td>State government and finances, including by making, modifying, limiting, or reducing appropriations, distributions, or transfers, authorizing expenditure of unappropriated moneys in special funds, providing for properly related matters including the state government efficiency review committee and teacher salary supplement district cost per pupil calculations, making corrections, and including effective date, applicability, and retroactive applicability provisions. Effective date: Enactment, 05/09/2024, 07/01/2024, 01/01/2025. Conditional applicability date</td>
+<td>State government and finances, including by making, modifying, limiting, or reducing appropriations, distributions, or transfers, authorizing expenditure of unappropriated moneys in special funds, providing for properly related matters including the state government efficiency review committee and teacher salary supplement district cost per pupil calculations, making corrections, and including effective date, applicability, and retroactive applicability provisions. Conditional applicability date</td>
 <td class="ia-nowrap">Apr 19, 2024</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF2442.html">SF 2442</a></td>
-<td>State and local finances by modifying individual and alternate income tax rates, withholding credits, franchise tax deductions, methodologies for determining property taxes, and property tax assessment limitations, changing methods of determining compensation of county officials, making contingent transfers from the taxpayer relief fund, and making corrections. Effective date: Enactment, 05/01/2024, 07/01/2024, 01/01/2025</td>
+<td>State and local finances by modifying individual and alternate income tax rates, withholding credits, franchise tax deductions, methodologies for determining property taxes, and property tax assessment limitations, changing methods of determining compensation of county officials, making contingent transfers from the taxpayer relief fund, and making corrections</td>
 <td class="ia-nowrap">Apr 19, 2024</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -1016,7 +1016,7 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/HF2652.html">HF 2652</a></td>
-<td>School security, including by modifying provisions related to the issuance of school bonds, the secure an advanced vision for education fund, school district use of professional development moneys, and school security equipment and infrastructure, requiring the department of public safety to convene a task force related to the safety and security standards of schools and school infrastructure. Applicability date: Enactment, 07/01/2024</td>
+<td>School security, including by modifying provisions related to the issuance of school bonds, the secure an advanced vision for education fund, school district use of professional development moneys, and school security equipment and infrastructure, requiring the department of public safety to convene a task force related to the safety and security standards of schools and school infrastructure</td>
 <td class="ia-nowrap">Apr 18, 2024</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -1051,7 +1051,7 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/HF2641.html">HF 2641</a></td>
-<td>Agriculture, by providing for the administration of programs and regulations, making appropriations, providing penalties. Effective date: Enactment, 05/17/2024, 07/01/2024, 12/31/2024</td>
+<td>Agriculture, by providing for the administration of programs and regulations, making appropriations, providing penalties</td>
 <td class="ia-nowrap">Apr 17, 2024</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -1905,7 +1905,7 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/HF2326.html">HF 2326</a></td>
-<td>Real estate brokers, the rental or leasing of real estate, and brokerage agreements. Effective date: Enactment, 04/19/2024, 07/01/2024</td>
+<td>Real estate brokers, the rental or leasing of real estate, and brokerage agreements</td>
 <td class="ia-nowrap">Apr 1, 2024</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -4103,14 +4103,14 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF562.html">SF 562</a></td>
-<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions. Effective date: Enactment, 06/01/2023, 06/30/2023, 07/01/2023</td>
+<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions</td>
 <td class="ia-nowrap">May 2, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF562.html">SF 562</a></td>
-<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions. Effective date: Enactment, 06/01/2023, 06/30/2023, 07/01/2023</td>
+<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions</td>
 <td class="ia-nowrap">May 2, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
@@ -4173,21 +4173,21 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF562.html">SF 562</a></td>
-<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions. Effective date: Enactment, 06/01/2023, 06/30/2023, 07/01/2023</td>
+<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions</td>
 <td class="ia-nowrap">May 2, 2023</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF562.html">SF 562</a></td>
-<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions. Effective date: Enactment, 06/01/2023, 06/30/2023, 07/01/2023</td>
+<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions</td>
 <td class="ia-nowrap">May 2, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF562.html">SF 562</a></td>
-<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions. Effective date: Enactment, 06/01/2023, 06/30/2023, 07/01/2023</td>
+<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions</td>
 <td class="ia-nowrap">May 2, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
@@ -4299,14 +4299,14 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF562.html">SF 562</a></td>
-<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions. Effective date: Enactment, 06/01/2023, 06/30/2023, 07/01/2023</td>
+<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions</td>
 <td class="ia-nowrap">May 2, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF562.html">SF 562</a></td>
-<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions. Effective date: Enactment, 06/01/2023, 06/30/2023, 07/01/2023</td>
+<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions</td>
 <td class="ia-nowrap">May 2, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
@@ -4460,21 +4460,21 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF562.html">SF 562</a></td>
-<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions. Effective date: Enactment, 06/01/2023, 06/30/2023, 07/01/2023</td>
+<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions</td>
 <td class="ia-nowrap">May 2, 2023</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF562.html">SF 562</a></td>
-<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions. Effective date: Enactment, 06/01/2023, 06/30/2023, 07/01/2023</td>
+<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions</td>
 <td class="ia-nowrap">May 2, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF562.html">SF 562</a></td>
-<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions. Effective date: Enactment, 06/01/2023, 06/30/2023, 07/01/2023</td>
+<td>And making appropriations to the justice system, including by providing for payments associated with indigent defense and representation, the funding of activities relating to consumer fraud and antitrust, a corrections capital reinvestment fund, an Iowa law enforcement academy study, a human trafficking study, and the funding of peace officer retirement, and including effective date and retroactive applicability provisions</td>
 <td class="ia-nowrap">May 2, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
@@ -5048,7 +5048,7 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/HF644.html">HF 644</a></td>
-<td>Criminal law including depositions, conditional guilty pleas, prosecution witnesses who are minors, and juror qualifications. Effective date: Enactment, 05/26/2023, 07/01/2023</td>
+<td>Criminal law including depositions, conditional guilty pleas, prosecution witnesses who are minors, and juror qualifications</td>
 <td class="ia-nowrap">Apr 25, 2023</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -5118,7 +5118,7 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/HF421.html">HF 421</a></td>
-<td>The Iowa tuition grants program administered by the college student aid commission and including effective date and retroactive applicability provisions. Effective date: Enactment, 05/11/2023, 07/01/2023</td>
+<td>The Iowa tuition grants program administered by the college student aid commission and including effective date and retroactive applicability provisions</td>
 <td class="ia-nowrap">Apr 25, 2023</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -5132,7 +5132,7 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/HF644.html">HF 644</a></td>
-<td>Criminal law including depositions, conditional guilty pleas, prosecution witnesses who are minors, and juror qualifications. Effective date: Enactment, 05/26/2023, 07/01/2023</td>
+<td>Criminal law including depositions, conditional guilty pleas, prosecution witnesses who are minors, and juror qualifications</td>
 <td class="ia-nowrap">Apr 25, 2023</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -5174,7 +5174,7 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/HF644.html">HF 644</a></td>
-<td>Criminal law including depositions, conditional guilty pleas, prosecution witnesses who are minors, and juror qualifications. Effective date: Enactment, 05/26/2023, 07/01/2023</td>
+<td>Criminal law including depositions, conditional guilty pleas, prosecution witnesses who are minors, and juror qualifications</td>
 <td class="ia-nowrap">Apr 25, 2023</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -5258,7 +5258,7 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/HF644.html">HF 644</a></td>
-<td>Criminal law including depositions, conditional guilty pleas, prosecution witnesses who are minors, and juror qualifications. Effective date: Enactment, 05/26/2023, 07/01/2023</td>
+<td>Criminal law including depositions, conditional guilty pleas, prosecution witnesses who are minors, and juror qualifications</td>
 <td class="ia-nowrap">Apr 25, 2023</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -5272,7 +5272,7 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/HF421.html">HF 421</a></td>
-<td>The Iowa tuition grants program administered by the college student aid commission and including effective date and retroactive applicability provisions. Effective date: Enactment, 05/11/2023, 07/01/2023</td>
+<td>The Iowa tuition grants program administered by the college student aid commission and including effective date and retroactive applicability provisions</td>
 <td class="ia-nowrap">Apr 25, 2023</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -7946,42 +7946,42 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -8114,84 +8114,84 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -8296,84 +8296,84 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -9519,7 +9519,7 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -9528,7 +9528,7 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -9537,7 +9537,7 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -9546,7 +9546,7 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga90/SF514.html">SF 514</a></td>
-<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date. Applicability date: Enactment, 07/01/2023</td>
+<td>The organization, structure, and functions of state government, providing for salaries of appointed state officers, providing for penalties, making appropriations, providing Code editor directives and transition provisions, and including applicability and effective date provisions. Contingent effective date</td>
 <td class="ia-nowrap">Mar 7, 2023</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>

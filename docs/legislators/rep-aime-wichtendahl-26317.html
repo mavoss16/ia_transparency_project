@@ -216,8 +216,8 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </div>
 <div class="cell">
 <div class="cell-output-display">
-<div id="htmlwidget-1b6fd5e69f5829123426" style="width:100%;height:328px;" class="leaflet html-widget"></div>
-<script type="application/json" data-for="htmlwidget-1b6fd5e69f5829123426">{"x":{"options":{"crs":{"crsClass":"L.CRS.EPSG3857","code":null,"proj4def":null,"projectedBounds":null,"options":{}}},"fitBounds":[41.981077,-91.74593,42.10953,-91.643443,[]],"calls":[{"method":"addTiles","args":["https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",null,null,{"minZoom":0,"maxZoom":18,"tileSize":256,"subdomains":"abc","errorTileUrl":"","tms":false,"noWrap":false,"zoomOffset":0,"zoomReverse":false,"opacity":1,"zIndex":1,"detectRetina":false,"attribution":"&copy; <a href=\"https://openstreetmap.org/copyright/\">OpenStreetMap<\/a>,  <a href=\"https://opendatacommons.org/licenses/odbl/\">ODbL<\/a>"}]}]},"evals":[],"jsHooks":{"render":[{"code":"function(el, x, data) {\n  return (\nfunction(el, x, data) {\n  var map = this;\n  var arr = function(v) { return [].concat(v); };\n  var key = arr(data.key)[0];\n  var geo = window.IA_DISTRICTS && window.IA_DISTRICTS[key];\n  if (!geo) {\n    console.error('IA district map: geometry not loaded for ' + key);\n    return;\n  }\n  var d = data.districts;\n  var row = {};\n  arr(d.District).forEach(function(v, i) { row[v] = i; });\n  var val = function(name, i, fallback) {\n    if (i === undefined || d[name] === undefined || d[name] === null) return fallback;\n    var v = arr(d[name])[i];\n    return v === null || v === undefined ? fallback : v;\n  };\n  var front = [];\n  L.geoJSON(geo, {\n    style: function(f) {\n      var i = row[f.properties.District];\n      return {\n        fillColor: val('fill', i, '#CCCCCC'), fillOpacity: val('fill_opacity', i, 0.7),\n        color: val('stroke', i, '#333333'), weight: val('weight', i, 1)\n      };\n    },\n    onEachFeature: function(f, layer) {\n      var i = row[f.properties.District];\n      layer.bindTooltip(val('label', i, 'District ' + f.properties.District));\n      var popup = val('popup', i, null);\n      if (popup) layer.bindPopup(popup);\n      if (val('front', i, false)) front.push(layer);\n      if (data.hover) {\n        var base;\n        layer.on('mouseover', function() {\n          base = { weight: layer.options.weight, fillOpacity: layer.options.fillOpacity };\n          layer.setStyle({ weight: data.hover.weight, fillOpacity: data.hover.fillOpacity });\n          layer.bringToFront();\n        });\n        layer.on('mouseout', function() { if (base) layer.setStyle(base); });\n      }\n    }\n  }).addTo(map);\n  front.forEach(function(layer) { layer.bringToFront(); });\n}\n).call(this.getMap(), el, x, data);\n}","data":{"key":"plan2021_house","districts":{"District":[1,10,15,7,7,35,50,5,49,6,33,22,86,34,28,26,27,11,46,42,41,4,17,59,25,48,18,13,39,40,51,23,47,52,60,44,56,12,9,32,37,21,30,36,3,31,24,8,20,55,16,95,100,100,99,66,96,81,98,97,94,93,70,82,73,74,79,80,77,78,78,83,85,89,90,92,58,19,69,57,71,72,65,67,64,68,14,63,76,75,62,61,54,2,43,29,45,84,38,91,53,88,87],"fill":["#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#3F5B93","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC"],"fill_opacity":[0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.6,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2],"stroke":["#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#3F5B93","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000"],"weight":[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],"label":["J.D. Scholten (D-HD-001)","John Wills (R-HD-010)","Matt Windschitl (R-HD-015)","Michael Sexton (R-HD-007)","Wendy Larson (R-HD-007)","Sean Bagniewski (D-HD-035)","Ross Wilburn (D-HD-050)","Zachary Dieken (R-HD-005)","Beth Wessel-Kroeschell (D-HD-049)","Megan Hess Jones (R-HD-006)","Ruth Ann Gaines (D-HD-033)","Samantha Fett (R-HD-022)","Dave Jacoby (D-HD-086)","Rob Johnson (D-HD-034)","David Young (R-HD-028)","Austin Harris (R-HD-026)","Kenan Judge (D-HD-027)","Craig Williams (R-HD-011)","Dan Gehlbach (R-HD-046)","Heather Matson (D-HD-042)","Ryan Weldon (R-HD-041)","Skyler Wheeler (R-HD-004)","Devon Wood (R-HD-017)","Christian Hermanson (R-HD-059)","Hans Wilz (R-HD-025)","Chad Behn (R-HD-048)","Tom Moore (R-HD-018)","Travis Sitzmann (R-HD-013)","Rick Olson (D-HD-039)","Bill Gustoff (R-HD-040)","Brett Barker (R-HD-051)","Ray Sorensen (R-HD-023)","Carter Nordman (R-HD-047)","David Blom (R-HD-052)","Jane Bloomingdale (R-HD-060)","Larry McBurney (D-HD-044)","Mark Thompson (R-HD-056)","Steven Holt (R-HD-012)","Henry Stone (R-HD-009)","Jennifer Konfrst (D-HD-032)","Barb Kniff McCulla (R-HD-037)","Brooke Boden (R-HD-021)","Megan Srinivas (D-HD-030)","Austin Baeth (D-HD-036)","Thomas Jeneary (R-HD-003)","Mary Madison (D-HD-031)","Sam Wengryn (R-HD-024)","Ann Meyer (R-HD-008)","Josh Turek (D-HD-020)","Shannon Latham (R-HD-055)","David Sieck (R-HD-016)","Taylor Collins (R-HD-095)","Martin Graber (R-HD-100)","Blaine Watkins (R-HD-100)","Matthew Rinker (R-HD-099)","Steven Bradley (R-HD-066)","Mark Cisneros (R-HD-096)","Daniel Gosa (D-HD-081)","Monica Kurth (D-HD-098)","Ken Croken (D-HD-097)","Mike Vondran (R-HD-094)","Gary Mohr (R-HD-093)","Norlin Mommsen (R-HD-070)","Bobby Kaufmann (R-HD-082)","Elizabeth Wilson (D-HD-073)","Eric Gjerde (D-HD-074)","Tracy Ehlert (D-HD-079)","Aime Wichtendahl - HD-080","Jeff Cooling (D-HD-077)","Sami Scheetz (D-HD-078)","Angel Ramirez (D-HD-078)","Cindy Golding (R-HD-083)","Amy Nielsen (D-HD-085)","Elinor Levin (D-HD-089)","Adam Zabner (D-HD-090)","Heather Hora (R-HD-092)","Charley Thomson (R-HD-058)","Brent Siegrist (R-HD-019)","Tom Determann (R-HD-069)","Pat Grassley (R-HD-057)","Lindsay James (D-HD-071)","Jennifer Smith (R-HD-072)","Shannon Lundgren (R-HD-065)","Craig Johnson (R-HD-067)","Jason Gearhart (R-HD-064)","Chad Ingels (R-HD-068)","Jacob Bossman (R-HD-014)","Michael Bergan (R-HD-063)","Derek Wulf (R-HD-076)","Bob Kressig (D-HD-075)","Jerome Amos (D-HD-062)","Timi Brown-powers (D-HD-061)","Joshua Meggers (R-HD-054)","Robert Henderson (R-HD-002)","Eddie Andrews (R-HD-043)","Brian Meyer (D-HD-029)","Brian Lohse (R-HD-045)","Thomas Gerhold (R-HD-084)","Jon Dunwell (R-HD-038)","Judd Lawler (R-HD-091)","Dean Fisher (R-HD-053)","Helena Hayes (R-HD-088)","Jeff Shipley (R-HD-087)"],"front":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false]},"hover":null}}]}}</script>
+<div id="htmlwidget-8c25dee8fb0ce3d69d15" style="width:100%;height:328px;" class="leaflet html-widget"></div>
+<script type="application/json" data-for="htmlwidget-8c25dee8fb0ce3d69d15">{"x":{"options":{"crs":{"crsClass":"L.CRS.EPSG3857","code":null,"proj4def":null,"projectedBounds":null,"options":{}}},"fitBounds":[41.981077,-91.74593,42.10953,-91.643443,[]],"calls":[{"method":"addTiles","args":["https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",null,null,{"minZoom":0,"maxZoom":18,"tileSize":256,"subdomains":"abc","errorTileUrl":"","tms":false,"noWrap":false,"zoomOffset":0,"zoomReverse":false,"opacity":1,"zIndex":1,"detectRetina":false,"attribution":"&copy; <a href=\"https://openstreetmap.org/copyright/\">OpenStreetMap<\/a>,  <a href=\"https://opendatacommons.org/licenses/odbl/\">ODbL<\/a>"}]}]},"evals":[],"jsHooks":{"render":[{"code":"function(el, x, data) {\n  return (\nfunction(el, x, data) {\n  var map = this;\n  var arr = function(v) { return [].concat(v); };\n  var key = arr(data.key)[0];\n  var geo = window.IA_DISTRICTS && window.IA_DISTRICTS[key];\n  if (!geo) {\n    console.error('IA district map: geometry not loaded for ' + key);\n    return;\n  }\n  var d = data.districts;\n  var row = {};\n  arr(d.District).forEach(function(v, i) { row[v] = i; });\n  var val = function(name, i, fallback) {\n    if (i === undefined || d[name] === undefined || d[name] === null) return fallback;\n    var v = arr(d[name])[i];\n    return v === null || v === undefined ? fallback : v;\n  };\n  var front = [];\n  L.geoJSON(geo, {\n    style: function(f) {\n      var i = row[f.properties.District];\n      return {\n        fillColor: val('fill', i, '#CCCCCC'), fillOpacity: val('fill_opacity', i, 0.7),\n        color: val('stroke', i, '#333333'), weight: val('weight', i, 1)\n      };\n    },\n    onEachFeature: function(f, layer) {\n      var i = row[f.properties.District];\n      layer.bindTooltip(val('label', i, 'District ' + f.properties.District));\n      var popup = val('popup', i, null);\n      if (popup) layer.bindPopup(popup);\n      if (val('front', i, false)) front.push(layer);\n      if (data.hover) {\n        var base;\n        layer.on('mouseover', function() {\n          base = { weight: layer.options.weight, fillOpacity: layer.options.fillOpacity };\n          layer.setStyle({ weight: data.hover.weight, fillOpacity: data.hover.fillOpacity });\n          layer.bringToFront();\n        });\n        layer.on('mouseout', function() { if (base) layer.setStyle(base); });\n      }\n    }\n  }).addTo(map);\n  front.forEach(function(layer) { layer.bringToFront(); });\n}\n).call(this.getMap(), el, x, data);\n}","data":{"key":"plan2021_house","districts":{"District":[1,10,15,7,7,35,50,5,49,6,33,22,86,34,28,26,27,11,46,42,41,4,17,59,25,48,18,13,39,40,51,23,47,52,60,44,56,12,9,32,37,21,30,36,3,31,24,8,20,55,16,95,100,100,99,66,96,81,98,97,94,93,70,82,73,74,79,80,77,78,78,83,85,89,90,92,58,19,69,57,71,72,65,67,64,68,14,63,76,75,62,61,54,2,43,29,45,84,38,91,53,88,87],"fill":["#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#3F5B93","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC"],"fill_opacity":[0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.6,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2],"stroke":["#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#3F5B93","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000"],"weight":[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],"label":["J.D. Scholten (D-HD-001)","John Wills (R-HD-010)","Matt Windschitl (R-HD-015)","Michael Sexton (R-HD-007)","Wendy Larson (R-HD-007)","Sean Bagniewski (D-HD-035)","Ross Wilburn (D-HD-050)","Zachary Dieken (R-HD-005)","Beth Wessel-Kroeschell (D-HD-049)","Megan Hess Jones (R-HD-006)","Ruth Ann Gaines (D-HD-033)","Samantha Fett (R-HD-022)","Dave Jacoby (D-HD-086)","Rob Johnson (D-HD-034)","David Young (R-HD-028)","Austin Harris (R-HD-026)","Kenan Judge (D-HD-027)","Craig Williams (R-HD-011)","Dan Gehlbach (R-HD-046)","Heather Matson (D-HD-042)","Ryan Weldon (R-HD-041)","Skyler Wheeler (R-HD-004)","Devon Wood (R-HD-017)","Christian Hermanson (R-HD-059)","Hans Wilz (R-HD-025)","Chad Behn (R-HD-048)","Tom Moore (R-HD-018)","Travis Sitzmann (R-HD-013)","Rick Olson (D-HD-039)","Bill Gustoff (R-HD-040)","Brett Barker (R-HD-051)","Ray Sorensen (R-HD-023)","Carter Nordman (R-HD-047)","David Blom (R-HD-052)","Jane Bloomingdale (R-HD-060)","Larry McBurney (D-HD-044)","Mark Thompson (R-HD-056)","Steven Holt (R-HD-012)","Henry Stone (R-HD-009)","Jennifer Konfrst (D-HD-032)","Barb Kniff McCulla (R-HD-037)","Brooke Boden (R-HD-021)","Megan Srinivas (D-HD-030)","Austin Baeth (D-HD-036)","Thomas Jeneary (R-HD-003)","Mary Madison (D-HD-031)","Sam Wengryn (R-HD-024)","Ann Meyer (R-HD-008)","Josh Turek (D-HD-020)","Shannon Latham (R-HD-055)","David Sieck (R-HD-016)","Taylor Collins (R-HD-095)","Martin Graber (R-HD-100)","Blaine Watkins (R-HD-100)","Matthew Rinker (R-HD-099)","Steven Bradley (R-HD-066)","Mark Cisneros (R-HD-096)","Daniel Gosa (D-HD-081)","Monica Kurth (D-HD-098)","Ken Croken (D-HD-097)","Mike Vondran (R-HD-094)","Gary Mohr (R-HD-093)","Norlin Mommsen (R-HD-070)","Bobby Kaufmann (R-HD-082)","Elizabeth Wilson (D-HD-073)","Eric Gjerde (D-HD-074)","Tracy Ehlert (D-HD-079)","Aime Wichtendahl - HD-080","Jeff Cooling (D-HD-077)","Sami Scheetz (D-HD-078)","Angel Ramirez (D-HD-078)","Cindy Golding (R-HD-083)","Amy Nielsen (D-HD-085)","Elinor Levin (D-HD-089)","Adam Zabner (D-HD-090)","Heather Hora (R-HD-092)","Charley Thomson (R-HD-058)","Brent Siegrist (R-HD-019)","Tom Determann (R-HD-069)","Pat Grassley (R-HD-057)","Lindsay James (D-HD-071)","Jennifer Smith (R-HD-072)","Shannon Lundgren (R-HD-065)","Craig Johnson (R-HD-067)","Jason Gearhart (R-HD-064)","Chad Ingels (R-HD-068)","Jacob Bossman (R-HD-014)","Michael Bergan (R-HD-063)","Derek Wulf (R-HD-076)","Bob Kressig (D-HD-075)","Jerome Amos (D-HD-062)","Timi Brown-powers (D-HD-061)","Joshua Meggers (R-HD-054)","Robert Henderson (R-HD-002)","Eddie Andrews (R-HD-043)","Brian Meyer (D-HD-029)","Brian Lohse (R-HD-045)","Thomas Gerhold (R-HD-084)","Jon Dunwell (R-HD-038)","Judd Lawler (R-HD-091)","Dean Fisher (R-HD-053)","Helena Hayes (R-HD-088)","Jeff Shipley (R-HD-087)"],"front":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false]},"hover":null}}]}}</script>
 </div>
 </div>
 <div class="cell">
@@ -257,16 +257,64 @@ Won the 2026 general unopposed.
 <th class="ia-nowrap" data-quarto-table-cell-role="th" scope="col">Bill</th>
 <th data-quarto-table-cell-role="th" scope="col">Title</th>
 <th data-quarto-table-cell-role="th" scope="col">Status</th>
-<th class="ia-nowrap" data-quarto-table-cell-role="th" scope="col">Status date</th>
+<th class="ia-nowrap" data-quarto-table-cell-role="th" scope="col">Last action</th>
 <th data-quarto-table-cell-role="th" scope="col">Role</th>
 <th class="ia-num" data-quarto-table-cell-role="th" scope="col">Sponsors</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga91/HF2378.html">HF 2378</a></td>
+<td>Increasing the state minimum hourly wage and providing for subsequent increases by the same percentage as the increase in federal social security benefits</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Mar 31, 2026</td>
+<td>Co-sponsor</td>
+<td class="ia-num">25</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga91/HF2380.html">HF 2380</a></td>
+<td>Providing for a community-based wage enforcement program for purposes of the state wage payment collection and minimum wage laws</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Mar 31, 2026</td>
+<td>Co-sponsor</td>
+<td class="ia-num">24</td>
+</tr>
+<tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga91/HF2384.html">HF 2384</a></td>
+<td>The maximum amount of unemployment benefits payable during a benefit year</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Mar 31, 2026</td>
+<td>Co-sponsor</td>
+<td class="ia-num">26</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga91/HF2385.html">HF 2385</a></td>
+<td>Prohibiting the misclassification of employees as independent contractors, providing penalties, and including applicability provisions</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Mar 31, 2026</td>
+<td>Co-sponsor</td>
+<td class="ia-num">19</td>
+</tr>
+<tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga91/HF2631.html">HF 2631</a></td>
+<td>A family leave and medical leave insurance program that provides for paid, job-protected leave for certain family leave and medical leave reasons for eligible employees of specified employers</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Mar 31, 2026</td>
+<td>Co-sponsor</td>
+<td class="ia-num">15</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga91/HJR2008.html">HJR 2008</a></td>
+<td>Proposing an amendment to the Constitution of the State of Iowa relating to worker rights</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Mar 31, 2026</td>
+<td>Co-sponsor</td>
+<td class="ia-num">23</td>
+</tr>
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2729.html">HF 2729</a></td>
 <td>Establishing a temporary prohibition on an increase in rates or charges by gas and electric public utilities</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 9, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">16</td>
@@ -274,7 +322,7 @@ Won the 2026 general unopposed.
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2730.html">HF 2730</a></td>
 <td>Unlawful practices for retail pricing</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 9, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">2</td>
@@ -282,7 +330,7 @@ Won the 2026 general unopposed.
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2733.html">HF 2733</a></td>
 <td>Water quality, including a water quality monitoring network and the water quality initiative, an agricultural best management practices tax credit, an Iowa clean water farm program and property tax credit, and water quality practices loans, making appropriations, and including applicability provisions</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 9, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">28</td>
@@ -290,7 +338,7 @@ Won the 2026 general unopposed.
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2735.html">HF 2735</a></td>
 <td>Programs administered by the Iowa finance authority including the firsthome program and home ownership assistance program for military members, making appropriations</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 9, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">14</td>
@@ -298,7 +346,7 @@ Won the 2026 general unopposed.
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2736.html">HF 2736</a></td>
 <td>Modifying provisions related to area education agency funding</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 9, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">19</td>
@@ -306,7 +354,7 @@ Won the 2026 general unopposed.
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2737.html">HF 2737</a></td>
 <td>The education savings account program, including modifying eligibility provisions, providing a future repeal date</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 9, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">16</td>
@@ -314,55 +362,55 @@ Won the 2026 general unopposed.
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2738.html">HF 2738</a></td>
 <td>Establishing a state-based health insurance subsidy, and making an appropriation</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 9, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">16</td>
 </tr>
 <tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga91/HF2223.html">HF 2223</a></td>
+<td>Local and state government finances by modifying provisions relating to homestead property tax credits, providing a residential property tax rebate, modifying provisions relating to retirement systems, making appropriations, and including applicability provisions</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Mar 4, 2026</td>
+<td>Co-sponsor</td>
+<td class="ia-num">17</td>
+</tr>
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2663.html">HF 2663</a></td>
 <td>Cancer research, and making appropriations</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 23, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">15</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2665.html">HF 2665</a></td>
 <td>Radon mitigation requirements and tax credits, including retroactive applicability provisions, and making appropriations</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 23, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">14</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2612.html">HF 2612</a></td>
 <td>Requiring boards of directors of school districts, the authorities in charge of accredited nonpublic schools, and the governing boards of charter schools to adopt policies related to excusing the absences of students enrolled in grades six through twelve for civic or political events</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 19, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">19</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2613.html">HF 2613</a></td>
 <td>Reporting requirements for accredited nonpublic schools and the department of education concerning education savings account funds</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 19, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">11</td>
 </tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga91/HF2631.html">HF 2631</a></td>
-<td>A family leave and medical leave insurance program that provides for paid, job-protected leave for certain family leave and medical leave reasons for eligible employees of specified employers</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 19, 2026</td>
-<td>Co-sponsor</td>
-<td class="ia-num">15</td>
-</tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2632.html">HF 2632</a></td>
 <td>Bond election requirements applicable to school districts</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 19, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">16</td>
@@ -370,15 +418,15 @@ Won the 2026 general unopposed.
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HR106.html">HR 106</a></td>
 <td>Urging the members of Congress to support the Major Richard Star Act to allow medically retired service members to receive full access to their much-deserved retirement pay and benefits</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 17, 2026</td>
+<td><span class="ia-pill ia-pill-signed">Adopted</span></td>
+<td class="ia-nowrap">Feb 18, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">4</td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2455.html">HF 2455</a></td>
 <td>Abortions after detection of a fetal heartbeat</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 16, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">9</td>
@@ -386,7 +434,7 @@ Won the 2026 general unopposed.
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2397.html">HF 2397</a></td>
 <td>Actions of United States immigration and customs enforcement</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 11, 2026</td>
 <td>Primary sponsor</td>
 <td class="ia-num">3</td>
@@ -394,71 +442,39 @@ Won the 2026 general unopposed.
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2407.html">HF 2407</a></td>
 <td>Civil remedies for deprivation of constitutional rights; immigration enforcement limitations in hospitals, licensed child care centers, and public institutions of higher education; and protections against civil arrest at courthouses;</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 11, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">3</td>
 </tr>
 <tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga91/HF263.html">HF 263</a></td>
+<td>Physical activity requirements applicable to students enrolled in public schools and accredited nonpublic schools</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Feb 11, 2026</td>
+<td>Co-sponsor</td>
+<td class="ia-num">17</td>
+</tr>
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2373.html">HF 2373</a></td>
 <td>Establishing a retirement savings plan trust, providing penalties, and including implementation provisions</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 10, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">24</td>
 </tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga91/HF2378.html">HF 2378</a></td>
-<td>Increasing the state minimum hourly wage and providing for subsequent increases by the same percentage as the increase in federal social security benefits</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 10, 2026</td>
-<td>Co-sponsor</td>
-<td class="ia-num">25</td>
-</tr>
 <tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga91/HF2380.html">HF 2380</a></td>
-<td>Providing for a community-based wage enforcement program for purposes of the state wage payment collection and minimum wage laws</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 10, 2026</td>
-<td>Co-sponsor</td>
-<td class="ia-num">24</td>
-</tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga91/HF2384.html">HF 2384</a></td>
-<td>The maximum amount of unemployment benefits payable during a benefit year</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 10, 2026</td>
-<td>Co-sponsor</td>
-<td class="ia-num">26</td>
-</tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga91/HF2385.html">HF 2385</a></td>
-<td>Prohibiting the misclassification of employees as independent contractors, providing penalties, and including applicability provisions</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 10, 2026</td>
-<td>Co-sponsor</td>
-<td class="ia-num">19</td>
-</tr>
-<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2386.html">HF 2386</a></td>
 <td>Related to city regulation of single-family residential property</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 10, 2026</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga91/HJR2008.html">HJR 2008</a></td>
-<td>Proposing an amendment to the Constitution of the State of Iowa relating to worker rights</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 10, 2026</td>
-<td>Co-sponsor</td>
-<td class="ia-num">23</td>
-</tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2320.html">HF 2320</a></td>
 <td>Short-term rental property classification by cities</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 6, 2026</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
@@ -466,7 +482,7 @@ Won the 2026 general unopposed.
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2341.html">HF 2341</a></td>
 <td>Establishing a partial exemption on property taxes for certain residential properties sold in disaster areas</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 6, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">11</td>
@@ -474,103 +490,103 @@ Won the 2026 general unopposed.
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HR105.html">HR 105</a></td>
 <td>Urging the members of Congress to support the Major Richard Star Act to allow medically retired service members to receive full access to their much-deserved retirement pay and benefits</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 4, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">3</td>
 </tr>
 <tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga91/HF2223.html">HF 2223</a></td>
-<td>Local and state government finances by modifying provisions relating to homestead property tax credits, providing a residential property tax rebate, modifying provisions relating to retirement systems, making appropriations, and including applicability provisions</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 30, 2026</td>
-<td>Co-sponsor</td>
-<td class="ia-num">17</td>
-</tr>
-<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2204.html">HF 2204</a></td>
 <td>The requirements for chatbot deployers, including required protocols, limitations on data collection, and requirements for minors to interact with artificial intelligence companions and therapeutic chatbots, and providing civil penalties, punitive penalties, and civil causes of action</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Jan 29, 2026</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2206.html">HF 2206</a></td>
 <td>The manufacture, delivery, and possession of marijuana, the licensure of retail marijuana, providing fees, including excise taxes, establishing funds, providing penalties</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Jan 29, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">15</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2150.html">HF 2150</a></td>
 <td>The use of artificial intelligence for purposes associated with elections, ballot issues, and public officials, providing penalties</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Jan 26, 2026</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2151.html">HF 2151</a></td>
 <td>Making appropriations to the department of education for the therapeutic classroom incentive grant program</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Jan 26, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">21</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2152.html">HF 2152</a></td>
 <td>Repealing the school tuition organization tax credit available against the individual and corporate income taxes</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Jan 26, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">18</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2153.html">HF 2153</a></td>
 <td>Requiring community colleges, school districts, and institutions under the control of the state board of regents to adopt policies related to the use of artificial intelligence by students and employees</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Jan 26, 2026</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2156.html">HF 2156</a></td>
 <td>The eligibility of certain individuals employed by educational institutions for unemployment insurance benefits between two successive academic years or terms</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Jan 26, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">22</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HR101.html">HR 101</a></td>
 <td>Honoring Staff Sergeant William Nathaniel Howard, Staff Sergeant Edgar Brian Torres-Tovar, and their families</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 14, 2026</td>
+<td><span class="ia-pill ia-pill-signed">Adopted</span></td>
+<td class="ia-nowrap">Jan 15, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">100</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HR16.html">HR 16</a></td>
 <td>Recognizing and commending the National Conference of State Legislatures on its fiftieth anniversary</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Mar 31, 2025</td>
+<td><span class="ia-pill ia-pill-signed">Adopted</span></td>
+<td class="ia-nowrap">Apr 2, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">72</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HR14.html">HR 14</a></td>
 <td>Calling upon the President of the United States and the United States Congress to support efforts to naturalize certain legally adopted children who were born outside the United States</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Mar 26, 2025</td>
+<td><span class="ia-pill ia-pill-signed">Adopted</span></td>
+<td class="ia-nowrap">Mar 27, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">24</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga91/HF614.html">HF 614</a></td>
+<td>Requiring the state transportation commission to prioritize the improvement of United States highway 30</td>
+<td><span class="ia-pill ia-pill-progress">Passed committee</span></td>
+<td class="ia-nowrap">Mar 21, 2025</td>
+<td>Co-sponsor</td>
+<td class="ia-num">7</td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HCR7.html">HCR 7</a></td>
 <td>Calling upon the President of the United States and the United States Congress to support efforts to naturalize certain legally adopted children who were born outside the United States</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 12, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">24</td>
@@ -578,7 +594,7 @@ Won the 2026 general unopposed.
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF914.html">HF 914</a></td>
 <td>Education, including by modifying provisions related to the duties and powers of area education agencies, the department of education, and area education agency funding</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 11, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">14</td>
@@ -586,7 +602,7 @@ Won the 2026 general unopposed.
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF811.html">HF 811</a></td>
 <td>Repealing the school tuition organization tax credit available against the individual and corporate income taxes</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 6, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">6</td>
@@ -594,263 +610,263 @@ Won the 2026 general unopposed.
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF812.html">HF 812</a></td>
 <td>Requesting that the legislative council establish an interim study committee to plan an Iowa education summit to be held in 2026</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 6, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">38</td>
 </tr>
 <tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga91/HF406.html">HF 406</a></td>
+<td>Restrictions on the use of artificial intelligence, and creating a civil cause of action</td>
+<td><span class="ia-pill ia-pill-progress">Passed subcommittee</span></td>
+<td class="ia-nowrap">Mar 5, 2025</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF740.html">HF 740</a></td>
 <td>Rent increases under residential landlord and tenant rental agreements and in manufactured home communities and mobile home parks</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 5, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">21</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF743.html">HF 743</a></td>
 <td>Concerning city regulation of single-family residential property</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Mar 5, 2025</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga91/HF744.html">HF 744</a></td>
-<td>Concerning local government processes and forms</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 5, 2025</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga91/HF746.html">HF 746</a></td>
-<td>The Iowa law enforcement academy including the renaming of the academy for use in communication with the public, in signage, and in other forms of communication</td>
-<td>Introduced</td>
+<td class="ia-nowrap"><a href="../legislation/ga91/HF744.html">HF 744</a></td>
+<td>Concerning local government processes and forms</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Mar 5, 2025</td>
 <td>Sole sponsor</td>
 <td class="ia-num">1</td>
 </tr>
 <tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga91/HF746.html">HF 746</a></td>
+<td>The Iowa law enforcement academy including the renaming of the academy for use in communication with the public, in signage, and in other forms of communication</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Mar 5, 2025</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HR8.html">HR 8</a></td>
 <td>To recognize Archie and Nancy Martin and the contributions of the Martin family to the education of Black students in Iowa</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Mar 3, 2025</td>
+<td><span class="ia-pill ia-pill-signed">Adopted</span></td>
+<td class="ia-nowrap">Mar 4, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">40</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF659.html">HF 659</a></td>
 <td>Housing in the state by establishing an Iowa housing tax credit program, establishing a neighborhood renovation grant program, and increasing first-time homebuyer tax incentives</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 28, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">23</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF661.html">HF 661</a></td>
 <td>Child care, including the child and dependent care tax credit, a child care workforce matching grant program, a small business child care tax credit, and state child care assistance, and including applicability provisions</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 28, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">29</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF662.html">HF 662</a></td>
 <td>Appropriating moneys to the department of health and human services for refugee resettlement assistance</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 28, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">31</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF663.html">HF 663</a></td>
 <td>Provision of the state family planning services under the Medicaid program, and including effective date and repeal provisions</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 28, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">22</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF665.html">HF 665</a></td>
 <td>Mental health services at public institutions of higher education</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 28, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">14</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF671.html">HF 671</a></td>
 <td>Eligible parties to a valid marriage</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 28, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">33</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF684.html">HF 684</a></td>
 <td>The purchase of steel by state agencies</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Feb 28, 2025</td>
+<td>Co-sponsor</td>
+<td class="ia-num">25</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga91/HF685.html">HF 685</a></td>
+<td>State agency contracts involving steel</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 28, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">25</td>
 </tr>
 <tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga91/HF685.html">HF 685</a></td>
-<td>State agency contracts involving steel</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 28, 2025</td>
-<td>Co-sponsor</td>
-<td class="ia-num">25</td>
-</tr>
-<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF687.html">HF 687</a></td>
 <td>Projects involving state moneys or tax credits</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 28, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">22</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF688.html">HF 688</a></td>
 <td>Products and materials purchased by state agencies</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 28, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">24</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HJR10.html">HJR 10</a></td>
 <td>Proposing an amendment to the Constitution of the State of Iowa relating to the right to reproductive care</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 28, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">22</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF605.html">HF 605</a></td>
 <td>The prescribing and dispensing of self-administered hormonal contraceptives</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 26, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">21</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF607.html">HF 607</a></td>
 <td>Eligibility of pregnant women and infants for the Medicaid program</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 26, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">23</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF611.html">HF 611</a></td>
 <td>Providing for increased wage rates for required work on certain holidays and making penalties and remedies applicable</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 26, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">12</td>
 </tr>
-<tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga91/HF614.html">HF 614</a></td>
-<td>Requiring the state transportation commission to prioritize the improvement of United States highway 30.(See HF 886.)</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 26, 2025</td>
-<td>Co-sponsor</td>
-<td class="ia-num">7</td>
-</tr>
 <tr class="odd">
+<td class="ia-nowrap"><a href="../legislation/ga91/HF336.html">HF 336</a></td>
+<td>Providing for education on the holocaust for students and teachers in school districts</td>
+<td><span class="ia-pill ia-pill-progress">Passed subcommittee</span></td>
+<td class="ia-nowrap">Feb 24, 2025</td>
+<td>Co-sponsor</td>
+<td class="ia-num">12</td>
+</tr>
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF554.html">HF 554</a></td>
 <td>Public schools, including by modifying provisions related to school district library programs and requests to remove educational materials from classrooms and school libraries</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 24, 2025</td>
 <td>Primary sponsor</td>
 <td class="ia-num">12</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF560.html">HF 560</a></td>
 <td>The rights of parents, guardians, and minors including those relating to gender transition procedure-related activities for minors, and providing effective date and retroactive applicability provisions</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 24, 2025</td>
 <td>Primary sponsor</td>
 <td class="ia-num">9</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF504.html">HF 504</a></td>
 <td>Robotics, including by establishing a robotics grant program within the science, technology, engineering, and mathematics collaborative initiative and requiring the university of northern Iowa to develop a public-private partnership to support robotics competitions, and making appropriations</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 20, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">20</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF462.html">HF 462</a></td>
 <td>Modifying the periods of time to bring civil actions by victims of sexual abuse</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 19, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">13</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF444.html">HF 444</a></td>
 <td>Property assessment and property taxation by creating a recreational class of real property for golf courses</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 18, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">7</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF455.html">HF 455</a></td>
 <td>The maximum amount of unemployment benefits payable during a benefit year</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 18, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">16</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF431.html">HF 431</a></td>
 <td>Modifying the periods of time to bring civil actions by victims of sexual abuse, human trafficking, or sexual exploitation</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 17, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">8</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF368.html">HF 368</a></td>
 <td>Water quality standards, including by providing for the regulation of animal feeding operations, providing penalties</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 13, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">10</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF376.html">HF 376</a></td>
 <td>Limiting campaign contributions to certain candidates</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 13, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">9</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF403.html">HF 403</a></td>
 <td>Testimony by certain witnesses by two-way closed-circuit equipment</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 13, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">8</td>
 </tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga91/HF406.html">HF 406</a></td>
-<td>Restrictions on the use of artificial intelligence, and creating a civil cause of action</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 13, 2025</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF410.html">HF 410</a></td>
 <td>State child care assistance program reimbursements to certain child care providers</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 13, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">21</td>
@@ -858,7 +874,7 @@ Won the 2026 general unopposed.
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF411.html">HF 411</a></td>
 <td>State child care assistance program copayments for unhoused persons</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 13, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">19</td>
@@ -866,7 +882,7 @@ Won the 2026 general unopposed.
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF412.html">HF 412</a></td>
 <td>Unhoused persons participating in the state child care assistance program</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 13, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">21</td>
@@ -874,127 +890,111 @@ Won the 2026 general unopposed.
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF333.html">HF 333</a></td>
 <td>Providing for access to feminine hygiene products in public school restrooms and making an appropriation</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 12, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">21</td>
 </tr>
 <tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga91/HF336.html">HF 336</a></td>
-<td>Providing for education on the holocaust for students and teachers in school districts</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 12, 2025</td>
-<td>Co-sponsor</td>
-<td class="ia-num">12</td>
-</tr>
-<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF338.html">HF 338</a></td>
 <td>The administration of local anesthesia by dental assistants</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 12, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">10</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF341.html">HF 341</a></td>
 <td>State child care assistance payments</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 12, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">9</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF324.html">HF 324</a></td>
 <td>Domestic abuse threat evaluation and deterrence</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 11, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">15</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF275.html">HF 275</a></td>
 <td>Modifying provisions related to the enrollment of eligible children in the statewide preschool program</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 10, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">16</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF282.html">HF 282</a></td>
 <td>Eligibility for unemployment benefits for participants in strikes or other labor disputes</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 10, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">10</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF283.html">HF 283</a></td>
 <td>Increasing the state minimum hourly wage and providing for subsequent increases by the same percentage as the increase in federal social security benefits</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 10, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">19</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF214.html">HF 214</a></td>
 <td>Funding of approved local preschool programs and including applicability provisions</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 6, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">8</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF216.html">HF 216</a></td>
 <td>Professional liability insurance and child care centers employing unsupervised child care workers under eighteen years of age</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 6, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">9</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF217.html">HF 217</a></td>
 <td>Prior authorization requirements for the treatment of cancer</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 6, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">8</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF218.html">HF 218</a></td>
 <td>To designate March 3 of each year as Triple Negative Breast Cancer Action and Awareness Day</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 6, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">19</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF243.html">HF 243</a></td>
 <td>Fees for attorneys appointed to provide indigent defense</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 6, 2025</td>
 <td>Primary sponsor</td>
 <td class="ia-num">14</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF251.html">HF 251</a></td>
 <td>Requiring the state board of education to publish information related to nonpublic schools that are accredited by an approved independent accrediting agency</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 6, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">33</td>
 </tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga91/HF263.html">HF 263</a></td>
-<td>Physical activity requirements applicable to students enrolled in public schools and accredited nonpublic schools</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 6, 2025</td>
-<td>Co-sponsor</td>
-<td class="ia-num">17</td>
-</tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF266.html">HF 266</a></td>
 <td>Application fees charged by landlords to prospective tenants</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 6, 2025</td>
 <td>Primary sponsor</td>
 <td class="ia-num">14</td>
@@ -1002,7 +1002,7 @@ Won the 2026 general unopposed.
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF267.html">HF 267</a></td>
 <td>Concerning benefits associated with cancer diagnoses of members of certain public retirement systems</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 6, 2025</td>
 <td>Primary sponsor</td>
 <td class="ia-num">17</td>
@@ -1010,7 +1010,7 @@ Won the 2026 general unopposed.
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF207.html">HF 207</a></td>
 <td>Certain involuntary hospitalization reporting requirements</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Feb 5, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">12</td>
@@ -1018,7 +1018,7 @@ Won the 2026 general unopposed.
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF151.html">HF 151</a></td>
 <td>Surface water quality by requiring the establishment and maintenance of riparian protection measures, providing for financing</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Jan 30, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">11</td>
@@ -1026,7 +1026,7 @@ Won the 2026 general unopposed.
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF152.html">HF 152</a></td>
 <td>The federal summer electronic benefits transfer for children program, making an appropriation, and including effective date and retroactive applicability provisions</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Jan 30, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">33</td>
@@ -1034,7 +1034,7 @@ Won the 2026 general unopposed.
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF183.html">HF 183</a></td>
 <td>The ordering, administering, and dispensing of point-of-care HIV-related tests and prophylaxis drugs by a pharmacist</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Jan 30, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">10</td>
@@ -1042,7 +1042,7 @@ Won the 2026 general unopposed.
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF184.html">HF 184</a></td>
 <td>Civil liability for employers of minors</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Jan 30, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">6</td>
@@ -1050,7 +1050,7 @@ Won the 2026 general unopposed.
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF185.html">HF 185</a></td>
 <td>Requiring the consideration of project labor agreements for certain state construction projects</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Jan 30, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">3</td>
@@ -1058,7 +1058,7 @@ Won the 2026 general unopposed.
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF188.html">HF 188</a></td>
 <td>The automatic mailing of ballots, and including applicability provisions</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Jan 30, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">5</td>
@@ -1066,7 +1066,7 @@ Won the 2026 general unopposed.
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HJR3.html">HJR 3</a></td>
 <td>Proposing an amendment to the Constitution of the State of Iowa relating to the right of the people to a clean environment</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Jan 30, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">9</td>
@@ -1074,7 +1074,7 @@ Won the 2026 general unopposed.
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HJR5.html">HJR 5</a></td>
 <td>Proposing an amendment to the Constitution of the State of Iowa relating to citizen initiatives to amend the Constitution of the State of Iowa and the Iowa Code and referendums to approve certain bills passed by the general assembly</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">Jan 30, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">26</td>
@@ -1280,7 +1280,7 @@ Won the 2026 general unopposed.
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2771.html">HF 2771</a></td>
-<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions. Effective Date: Conditional, 07/01/2026</td>
+<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions</td>
 <td class="ia-nowrap">May 2, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
@@ -1483,21 +1483,21 @@ Won the 2026 general unopposed.
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2771.html">HF 2771</a></td>
-<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions. Effective Date: Conditional, 07/01/2026</td>
+<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions</td>
 <td class="ia-nowrap">May 1, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2771.html">HF 2771</a></td>
-<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions. Effective Date: Conditional, 07/01/2026</td>
+<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions</td>
 <td class="ia-nowrap">May 1, 2026</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2771.html">HF 2771</a></td>
-<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions. Effective Date: Conditional, 07/01/2026</td>
+<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions</td>
 <td class="ia-nowrap">May 1, 2026</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -1840,7 +1840,7 @@ Won the 2026 general unopposed.
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2562.html">HF 2562</a></td>
-<td>Care facility placement decisions for certain adults. Effective Date: Conditional, 07/01/2026</td>
+<td>Care facility placement decisions for certain adults</td>
 <td class="ia-nowrap">Apr 22, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -1980,14 +1980,14 @@ Won the 2026 general unopposed.
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Apr 20, 2026</td>
 <td>Rule Suspension</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Apr 20, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
@@ -2099,7 +2099,7 @@ Won the 2026 general unopposed.
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/SF2426.html">SF 2426</a></td>
-<td>Sufficient English language proficiency requirements for commercial drivers, providing penalties, and including applicability provisions. Applicability date: Conditional</td>
+<td>Sufficient English language proficiency requirements for commercial drivers, providing penalties, and including applicability provisions</td>
 <td class="ia-nowrap">Apr 15, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
@@ -2127,7 +2127,7 @@ Won the 2026 general unopposed.
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/SF2187.html">SF 2187</a></td>
-<td>The verification of citizenship and immigration status of persons who apply for or renew a driver's license or nonoperator's identification card, and including applicability provisions. Applicability date: Conditional</td>
+<td>The verification of citizenship and immigration status of persons who apply for or renew a driver's license or nonoperator's identification card, and including applicability provisions</td>
 <td class="ia-nowrap">Apr 15, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -2554,14 +2554,14 @@ Won the 2026 general unopposed.
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/SF2426.html">SF 2426</a></td>
-<td>Sufficient English language proficiency requirements for commercial drivers, providing penalties, and including applicability provisions. Applicability date: Conditional</td>
+<td>Sufficient English language proficiency requirements for commercial drivers, providing penalties, and including applicability provisions</td>
 <td class="ia-nowrap">Mar 31, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/SF2426.html">SF 2426</a></td>
-<td>Sufficient English language proficiency requirements for commercial drivers, providing penalties, and including applicability provisions. Applicability date: Conditional</td>
+<td>Sufficient English language proficiency requirements for commercial drivers, providing penalties, and including applicability provisions</td>
 <td class="ia-nowrap">Mar 31, 2026</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
@@ -3135,7 +3135,7 @@ Won the 2026 general unopposed.
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/SF2088.html">SF 2088</a></td>
-<td>Transportation, including the administration and regulation of matters associated with the operation, registration, and titling of motor vehicles and the Mississippi river parkway commission, making penalties applicable, and including applicability provisions. Applicability date: Conditional</td>
+<td>Transportation, including the administration and regulation of matters associated with the operation, registration, and titling of motor vehicles and the Mississippi river parkway commission, making penalties applicable, and including applicability provisions</td>
 <td class="ia-nowrap">Mar 5, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -3282,7 +3282,7 @@ Won the 2026 general unopposed.
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2598.html">HF 2598</a></td>
-<td>A required course of instruction regarding human trafficking prevention for persons applying for the initial issuance of certain commercial driver's licenses, and including applicability provisions. Applicability date: Conditional</td>
+<td>A required course of instruction regarding human trafficking prevention for persons applying for the initial issuance of certain commercial driver's licenses, and including applicability provisions</td>
 <td class="ia-nowrap">Mar 4, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -3632,42 +3632,42 @@ Won the 2026 general unopposed.
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Mar 3, 2026</td>
 <td>Rule Suspension</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Mar 3, 2026</td>
 <td>Rule Suspension</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Mar 3, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Mar 3, 2026</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Mar 3, 2026</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Mar 3, 2026</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
@@ -3842,7 +3842,7 @@ Won the 2026 general unopposed.
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2562.html">HF 2562</a></td>
-<td>Care facility placement decisions for certain adults. Effective Date: Conditional, 07/01/2026</td>
+<td>Care facility placement decisions for certain adults</td>
 <td class="ia-nowrap">Feb 26, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -4633,7 +4633,7 @@ Won the 2026 general unopposed.
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF593.html">HF 593</a></td>
-<td>Groundwater hazard statement requirements.(See HF 825.)</td>
+<td>Groundwater hazard statement requirements</td>
 <td class="ia-nowrap">May 12, 2025</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-absent">Absent</span></td>
@@ -4787,7 +4787,7 @@ Won the 2026 general unopposed.
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF644.html">HF 644</a></td>
-<td>The delegation of custodial rights and duties with respect to a child. Effective Date: Conditional, 07/01/2025</td>
+<td>The delegation of custodial rights and duties with respect to a child</td>
 <td class="ia-nowrap">Apr 24, 2025</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -5151,7 +5151,7 @@ Won the 2026 general unopposed.
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/SF619.html">SF 619</a></td>
-<td>The natural hazard mitigation financing program, the disaster recovery housing assistance program, the disaster recovery new housing program, post-loss assignment of benefits, the licensing and regulation of adjusters, appraisers, and umpires, and the Iowa economic emergency fund, making appropriations. Applicability date: Conditional, 01/01/2024</td>
+<td>The natural hazard mitigation financing program, the disaster recovery housing assistance program, the disaster recovery new housing program, post-loss assignment of benefits, the licensing and regulation of adjusters, appraisers, and umpires, and the Iowa economic emergency fund, making appropriations</td>
 <td class="ia-nowrap">Apr 17, 2025</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -6285,14 +6285,14 @@ Won the 2026 general unopposed.
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF644.html">HF 644</a></td>
-<td>The delegation of custodial rights and duties with respect to a child. Effective Date: Conditional, 07/01/2025</td>
+<td>The delegation of custodial rights and duties with respect to a child</td>
 <td class="ia-nowrap">Mar 13, 2025</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-absent">Absent</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF644.html">HF 644</a></td>
-<td>The delegation of custodial rights and duties with respect to a child. Effective Date: Conditional, 07/01/2025</td>
+<td>The delegation of custodial rights and duties with respect to a child</td>
 <td class="ia-nowrap">Mar 13, 2025</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-absent">Absent</span></td>
@@ -7698,7 +7698,7 @@ Source: Iowa Secretary of State (<a href="https://electionresults.iowa.gov/IA/12
 </div>
 </div>
 <div class="ia-sources">
-<p>Profile generated from LegiScan data for the Iowa Legislature; election results from the Iowa Secretary of State. Last updated December 12, 2026</p>
+<p>Profile generated from LegiScan data for the Iowa Legislature; election results from the Iowa Secretary of State. Last updated December 13, 2026</p>
 </div>
 
 

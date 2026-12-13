@@ -215,8 +215,8 @@ plus `district_extra` (tags shown under the map, or NULL). -->
 </div>
 <div class="cell">
 <div class="cell-output-display">
-<div id="htmlwidget-3848ea6fb001b2626fa4" style="width:100%;height:328px;" class="leaflet html-widget"></div>
-<script type="application/json" data-for="htmlwidget-3848ea6fb001b2626fa4">{"x":{"options":{"crs":{"crsClass":"L.CRS.EPSG3857","code":null,"proj4def":null,"projectedBounds":null,"options":{}}},"fitBounds":[40.37544,-91.71878700000001,40.813873,-91.256128,[]],"calls":[{"method":"addTiles","args":["https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",null,null,{"minZoom":0,"maxZoom":18,"tileSize":256,"subdomains":"abc","errorTileUrl":"","tms":false,"noWrap":false,"zoomOffset":0,"zoomReverse":false,"opacity":1,"zIndex":1,"detectRetina":false,"attribution":"&copy; <a href=\"https://openstreetmap.org/copyright/\">OpenStreetMap<\/a>,  <a href=\"https://opendatacommons.org/licenses/odbl/\">ODbL<\/a>"}]}]},"evals":[],"jsHooks":{"render":[{"code":"function(el, x, data) {\n  return (\nfunction(el, x, data) {\n  var map = this;\n  var arr = function(v) { return [].concat(v); };\n  var key = arr(data.key)[0];\n  var geo = window.IA_DISTRICTS && window.IA_DISTRICTS[key];\n  if (!geo) {\n    console.error('IA district map: geometry not loaded for ' + key);\n    return;\n  }\n  var d = data.districts;\n  var row = {};\n  arr(d.District).forEach(function(v, i) { row[v] = i; });\n  var val = function(name, i, fallback) {\n    if (i === undefined || d[name] === undefined || d[name] === null) return fallback;\n    var v = arr(d[name])[i];\n    return v === null || v === undefined ? fallback : v;\n  };\n  var front = [];\n  L.geoJSON(geo, {\n    style: function(f) {\n      var i = row[f.properties.District];\n      return {\n        fillColor: val('fill', i, '#CCCCCC'), fillOpacity: val('fill_opacity', i, 0.7),\n        color: val('stroke', i, '#333333'), weight: val('weight', i, 1)\n      };\n    },\n    onEachFeature: function(f, layer) {\n      var i = row[f.properties.District];\n      layer.bindTooltip(val('label', i, 'District ' + f.properties.District));\n      var popup = val('popup', i, null);\n      if (popup) layer.bindPopup(popup);\n      if (val('front', i, false)) front.push(layer);\n      if (data.hover) {\n        var base;\n        layer.on('mouseover', function() {\n          base = { weight: layer.options.weight, fillOpacity: layer.options.fillOpacity };\n          layer.setStyle({ weight: data.hover.weight, fillOpacity: data.hover.fillOpacity });\n          layer.bringToFront();\n        });\n        layer.on('mouseout', function() { if (base) layer.setStyle(base); });\n      }\n    }\n  }).addTo(map);\n  front.forEach(function(layer) { layer.bringToFront(); });\n}\n).call(this.getMap(), el, x, data);\n}","data":{"key":"plan2021_house","districts":{"District":[1,10,15,7,7,35,50,5,49,6,33,22,86,34,28,26,27,11,46,42,41,4,17,59,25,48,18,13,39,40,51,23,47,52,60,44,56,12,9,32,37,21,30,36,3,31,24,8,20,55,16,95,100,100,99,66,96,81,98,97,94,93,70,82,73,74,79,80,77,78,78,83,85,89,90,92,58,19,69,57,71,72,65,67,64,68,14,63,76,75,62,61,54,2,43,29,45,84,38,91,53,88,87],"fill":["#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#A8433A","#A8433A","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC"],"fill_opacity":[0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.6,0.6,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2],"stroke":["#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#A8433A","#A8433A","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000"],"weight":[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],"label":["J.D. Scholten (D-HD-001)","John Wills (R-HD-010)","Matt Windschitl (R-HD-015)","Michael Sexton (R-HD-007)","Wendy Larson (R-HD-007)","Sean Bagniewski (D-HD-035)","Ross Wilburn (D-HD-050)","Zachary Dieken (R-HD-005)","Beth Wessel-Kroeschell (D-HD-049)","Megan Hess Jones (R-HD-006)","Ruth Ann Gaines (D-HD-033)","Samantha Fett (R-HD-022)","Dave Jacoby (D-HD-086)","Rob Johnson (D-HD-034)","David Young (R-HD-028)","Austin Harris (R-HD-026)","Kenan Judge (D-HD-027)","Craig Williams (R-HD-011)","Dan Gehlbach (R-HD-046)","Heather Matson (D-HD-042)","Ryan Weldon (R-HD-041)","Skyler Wheeler (R-HD-004)","Devon Wood (R-HD-017)","Christian Hermanson (R-HD-059)","Hans Wilz (R-HD-025)","Chad Behn (R-HD-048)","Tom Moore (R-HD-018)","Travis Sitzmann (R-HD-013)","Rick Olson (D-HD-039)","Bill Gustoff (R-HD-040)","Brett Barker (R-HD-051)","Ray Sorensen (R-HD-023)","Carter Nordman (R-HD-047)","David Blom (R-HD-052)","Jane Bloomingdale (R-HD-060)","Larry McBurney (D-HD-044)","Mark Thompson (R-HD-056)","Steven Holt (R-HD-012)","Henry Stone (R-HD-009)","Jennifer Konfrst (D-HD-032)","Barb Kniff McCulla (R-HD-037)","Brooke Boden (R-HD-021)","Megan Srinivas (D-HD-030)","Austin Baeth (D-HD-036)","Thomas Jeneary (R-HD-003)","Mary Madison (D-HD-031)","Sam Wengryn (R-HD-024)","Ann Meyer (R-HD-008)","Josh Turek (D-HD-020)","Shannon Latham (R-HD-055)","David Sieck (R-HD-016)","Taylor Collins (R-HD-095)","Blaine Watkins - HD-100","Blaine Watkins - HD-100","Matthew Rinker (R-HD-099)","Steven Bradley (R-HD-066)","Mark Cisneros (R-HD-096)","Daniel Gosa (D-HD-081)","Monica Kurth (D-HD-098)","Ken Croken (D-HD-097)","Mike Vondran (R-HD-094)","Gary Mohr (R-HD-093)","Norlin Mommsen (R-HD-070)","Bobby Kaufmann (R-HD-082)","Elizabeth Wilson (D-HD-073)","Eric Gjerde (D-HD-074)","Tracy Ehlert (D-HD-079)","Aime Wichtendahl (D-HD-080)","Jeff Cooling (D-HD-077)","Sami Scheetz (D-HD-078)","Angel Ramirez (D-HD-078)","Cindy Golding (R-HD-083)","Amy Nielsen (D-HD-085)","Elinor Levin (D-HD-089)","Adam Zabner (D-HD-090)","Heather Hora (R-HD-092)","Charley Thomson (R-HD-058)","Brent Siegrist (R-HD-019)","Tom Determann (R-HD-069)","Pat Grassley (R-HD-057)","Lindsay James (D-HD-071)","Jennifer Smith (R-HD-072)","Shannon Lundgren (R-HD-065)","Craig Johnson (R-HD-067)","Jason Gearhart (R-HD-064)","Chad Ingels (R-HD-068)","Jacob Bossman (R-HD-014)","Michael Bergan (R-HD-063)","Derek Wulf (R-HD-076)","Bob Kressig (D-HD-075)","Jerome Amos (D-HD-062)","Timi Brown-powers (D-HD-061)","Joshua Meggers (R-HD-054)","Robert Henderson (R-HD-002)","Eddie Andrews (R-HD-043)","Brian Meyer (D-HD-029)","Brian Lohse (R-HD-045)","Thomas Gerhold (R-HD-084)","Jon Dunwell (R-HD-038)","Judd Lawler (R-HD-091)","Dean Fisher (R-HD-053)","Helena Hayes (R-HD-088)","Jeff Shipley (R-HD-087)"],"front":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true,true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false]},"hover":null}}]}}</script>
+<div id="htmlwidget-fc97ebe9692125c524b0" style="width:100%;height:328px;" class="leaflet html-widget"></div>
+<script type="application/json" data-for="htmlwidget-fc97ebe9692125c524b0">{"x":{"options":{"crs":{"crsClass":"L.CRS.EPSG3857","code":null,"proj4def":null,"projectedBounds":null,"options":{}}},"fitBounds":[40.37544,-91.71878700000001,40.813873,-91.256128,[]],"calls":[{"method":"addTiles","args":["https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",null,null,{"minZoom":0,"maxZoom":18,"tileSize":256,"subdomains":"abc","errorTileUrl":"","tms":false,"noWrap":false,"zoomOffset":0,"zoomReverse":false,"opacity":1,"zIndex":1,"detectRetina":false,"attribution":"&copy; <a href=\"https://openstreetmap.org/copyright/\">OpenStreetMap<\/a>,  <a href=\"https://opendatacommons.org/licenses/odbl/\">ODbL<\/a>"}]}]},"evals":[],"jsHooks":{"render":[{"code":"function(el, x, data) {\n  return (\nfunction(el, x, data) {\n  var map = this;\n  var arr = function(v) { return [].concat(v); };\n  var key = arr(data.key)[0];\n  var geo = window.IA_DISTRICTS && window.IA_DISTRICTS[key];\n  if (!geo) {\n    console.error('IA district map: geometry not loaded for ' + key);\n    return;\n  }\n  var d = data.districts;\n  var row = {};\n  arr(d.District).forEach(function(v, i) { row[v] = i; });\n  var val = function(name, i, fallback) {\n    if (i === undefined || d[name] === undefined || d[name] === null) return fallback;\n    var v = arr(d[name])[i];\n    return v === null || v === undefined ? fallback : v;\n  };\n  var front = [];\n  L.geoJSON(geo, {\n    style: function(f) {\n      var i = row[f.properties.District];\n      return {\n        fillColor: val('fill', i, '#CCCCCC'), fillOpacity: val('fill_opacity', i, 0.7),\n        color: val('stroke', i, '#333333'), weight: val('weight', i, 1)\n      };\n    },\n    onEachFeature: function(f, layer) {\n      var i = row[f.properties.District];\n      layer.bindTooltip(val('label', i, 'District ' + f.properties.District));\n      var popup = val('popup', i, null);\n      if (popup) layer.bindPopup(popup);\n      if (val('front', i, false)) front.push(layer);\n      if (data.hover) {\n        var base;\n        layer.on('mouseover', function() {\n          base = { weight: layer.options.weight, fillOpacity: layer.options.fillOpacity };\n          layer.setStyle({ weight: data.hover.weight, fillOpacity: data.hover.fillOpacity });\n          layer.bringToFront();\n        });\n        layer.on('mouseout', function() { if (base) layer.setStyle(base); });\n      }\n    }\n  }).addTo(map);\n  front.forEach(function(layer) { layer.bringToFront(); });\n}\n).call(this.getMap(), el, x, data);\n}","data":{"key":"plan2021_house","districts":{"District":[1,10,15,7,7,35,50,5,49,6,33,22,86,34,28,26,27,11,46,42,41,4,17,59,25,48,18,13,39,40,51,23,47,52,60,44,56,12,9,32,37,21,30,36,3,31,24,8,20,55,16,95,100,100,99,66,96,81,98,97,94,93,70,82,73,74,79,80,77,78,78,83,85,89,90,92,58,19,69,57,71,72,65,67,64,68,14,63,76,75,62,61,54,2,43,29,45,84,38,91,53,88,87],"fill":["#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#A8433A","#A8433A","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC","#CCCCCC"],"fill_opacity":[0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.6,0.6,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2],"stroke":["#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#A8433A","#A8433A","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000","#000000"],"weight":[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],"label":["J.D. Scholten (D-HD-001)","John Wills (R-HD-010)","Matt Windschitl (R-HD-015)","Michael Sexton (R-HD-007)","Wendy Larson (R-HD-007)","Sean Bagniewski (D-HD-035)","Ross Wilburn (D-HD-050)","Zachary Dieken (R-HD-005)","Beth Wessel-Kroeschell (D-HD-049)","Megan Hess Jones (R-HD-006)","Ruth Ann Gaines (D-HD-033)","Samantha Fett (R-HD-022)","Dave Jacoby (D-HD-086)","Rob Johnson (D-HD-034)","David Young (R-HD-028)","Austin Harris (R-HD-026)","Kenan Judge (D-HD-027)","Craig Williams (R-HD-011)","Dan Gehlbach (R-HD-046)","Heather Matson (D-HD-042)","Ryan Weldon (R-HD-041)","Skyler Wheeler (R-HD-004)","Devon Wood (R-HD-017)","Christian Hermanson (R-HD-059)","Hans Wilz (R-HD-025)","Chad Behn (R-HD-048)","Tom Moore (R-HD-018)","Travis Sitzmann (R-HD-013)","Rick Olson (D-HD-039)","Bill Gustoff (R-HD-040)","Brett Barker (R-HD-051)","Ray Sorensen (R-HD-023)","Carter Nordman (R-HD-047)","David Blom (R-HD-052)","Jane Bloomingdale (R-HD-060)","Larry McBurney (D-HD-044)","Mark Thompson (R-HD-056)","Steven Holt (R-HD-012)","Henry Stone (R-HD-009)","Jennifer Konfrst (D-HD-032)","Barb Kniff McCulla (R-HD-037)","Brooke Boden (R-HD-021)","Megan Srinivas (D-HD-030)","Austin Baeth (D-HD-036)","Thomas Jeneary (R-HD-003)","Mary Madison (D-HD-031)","Sam Wengryn (R-HD-024)","Ann Meyer (R-HD-008)","Josh Turek (D-HD-020)","Shannon Latham (R-HD-055)","David Sieck (R-HD-016)","Taylor Collins (R-HD-095)","Blaine Watkins - HD-100","Blaine Watkins - HD-100","Matthew Rinker (R-HD-099)","Steven Bradley (R-HD-066)","Mark Cisneros (R-HD-096)","Daniel Gosa (D-HD-081)","Monica Kurth (D-HD-098)","Ken Croken (D-HD-097)","Mike Vondran (R-HD-094)","Gary Mohr (R-HD-093)","Norlin Mommsen (R-HD-070)","Bobby Kaufmann (R-HD-082)","Elizabeth Wilson (D-HD-073)","Eric Gjerde (D-HD-074)","Tracy Ehlert (D-HD-079)","Aime Wichtendahl (D-HD-080)","Jeff Cooling (D-HD-077)","Sami Scheetz (D-HD-078)","Angel Ramirez (D-HD-078)","Cindy Golding (R-HD-083)","Amy Nielsen (D-HD-085)","Elinor Levin (D-HD-089)","Adam Zabner (D-HD-090)","Heather Hora (R-HD-092)","Charley Thomson (R-HD-058)","Brent Siegrist (R-HD-019)","Tom Determann (R-HD-069)","Pat Grassley (R-HD-057)","Lindsay James (D-HD-071)","Jennifer Smith (R-HD-072)","Shannon Lundgren (R-HD-065)","Craig Johnson (R-HD-067)","Jason Gearhart (R-HD-064)","Chad Ingels (R-HD-068)","Jacob Bossman (R-HD-014)","Michael Bergan (R-HD-063)","Derek Wulf (R-HD-076)","Bob Kressig (D-HD-075)","Jerome Amos (D-HD-062)","Timi Brown-powers (D-HD-061)","Joshua Meggers (R-HD-054)","Robert Henderson (R-HD-002)","Eddie Andrews (R-HD-043)","Brian Meyer (D-HD-029)","Brian Lohse (R-HD-045)","Thomas Gerhold (R-HD-084)","Jon Dunwell (R-HD-038)","Judd Lawler (R-HD-091)","Dean Fisher (R-HD-053)","Helena Hayes (R-HD-088)","Jeff Shipley (R-HD-087)"],"front":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,true,true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false]},"hover":null}}]}}</script>
 </div>
 </div>
 <div class="cell">
@@ -256,7 +256,7 @@ Won the 2026 general with 54.5% of the vote.
 <th class="ia-nowrap" data-quarto-table-cell-role="th" scope="col">Bill</th>
 <th data-quarto-table-cell-role="th" scope="col">Title</th>
 <th data-quarto-table-cell-role="th" scope="col">Status</th>
-<th class="ia-nowrap" data-quarto-table-cell-role="th" scope="col">Status date</th>
+<th class="ia-nowrap" data-quarto-table-cell-role="th" scope="col">Last action</th>
 <th data-quarto-table-cell-role="th" scope="col">Role</th>
 <th class="ia-num" data-quarto-table-cell-role="th" scope="col">Sponsors</th>
 </tr>
@@ -264,64 +264,64 @@ Won the 2026 general with 54.5% of the vote.
 <tbody>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2728.html">HF 2728</a></td>
-<td>Obstructing first responders.(See HF 2751.)</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Mar 2, 2026</td>
+<td>Obstructing first responders</td>
+<td><span class="ia-pill ia-pill-progress">Passed committee</span></td>
+<td class="ia-nowrap">Apr 9, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">32</td>
 </tr>
 <tr class="even">
-<td class="ia-nowrap"><a href="../legislation/ga91/HF2427.html">HF 2427</a></td>
-<td>The request for redaction of personally identifiable information from electronic documents displayed for public access by county assessors and county recorders</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 12, 2026</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="odd">
-<td class="ia-nowrap"><a href="../legislation/ga91/HF2404.html">HF 2404</a></td>
-<td>The timing of school district bond elections</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Feb 11, 2026</td>
-<td>Sole sponsor</td>
-<td class="ia-num">1</td>
-</tr>
-<tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2209.html">HF 2209</a></td>
 <td>Providing for the admission of students to the Iowa state university of science and technology college of veterinary medicine</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 29, 2026</td>
+<td><span class="ia-pill ia-pill-progress">Passed subcommittee</span></td>
+<td class="ia-nowrap">Apr 1, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">37</td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2145.html">HF 2145</a></td>
-<td>The regulation of places and practices of worship by the governor.(See HF 2694.)</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 21, 2026</td>
+<td>The regulation of places and practices of worship by the governor</td>
+<td><span class="ia-pill ia-pill-progress">Passed committee</span></td>
+<td class="ia-nowrap">Mar 16, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">30</td>
 </tr>
 <tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga91/HF2427.html">HF 2427</a></td>
+<td>The request for redaction of personally identifiable information from electronic documents displayed for public access by county assessors and county recorders</td>
+<td><span class="ia-pill ia-pill-progress">Passed subcommittee</span></td>
+<td class="ia-nowrap">Feb 18, 2026</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
+</tr>
+<tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2077.html">HF 2077</a></td>
 <td>Authorizing the expenditure of funding from the secure an advanced vision for education fund for certain insurance costs</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 15, 2026</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Feb 12, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">14</td>
+</tr>
+<tr class="even">
+<td class="ia-nowrap"><a href="../legislation/ga91/HF2404.html">HF 2404</a></td>
+<td>The timing of school district bond elections</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
+<td class="ia-nowrap">Feb 11, 2026</td>
+<td>Sole sponsor</td>
+<td class="ia-num">1</td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HR101.html">HR 101</a></td>
 <td>Honoring Staff Sergeant William Nathaniel Howard, Staff Sergeant Edgar Brian Torres-Tovar, and their families</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Jan 14, 2026</td>
+<td><span class="ia-pill ia-pill-signed">Adopted</span></td>
+<td class="ia-nowrap">Jan 15, 2026</td>
 <td>Co-sponsor</td>
 <td class="ia-num">100</td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HR22.html">HR 22</a></td>
 <td>Recognizing and congratulating the Kirkwood Community College women's basketball team on its historic performance in the 2025 basketball season</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">May 14, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">8</td>
@@ -329,7 +329,7 @@ Won the 2026 general with 54.5% of the vote.
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HR23.html">HR 23</a></td>
 <td>Recognizing and congratulating the Kirkwood Community College men's basketball team on winning the 2025 National Junior College Athletic Association Division II national basketball tournament</td>
-<td>Introduced</td>
+<td><span class="ia-pill ia-pill-neutral">Introduced</span></td>
 <td class="ia-nowrap">May 14, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">8</td>
@@ -337,8 +337,8 @@ Won the 2026 general with 54.5% of the vote.
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HR16.html">HR 16</a></td>
 <td>Recognizing and commending the National Conference of State Legislatures on its fiftieth anniversary</td>
-<td>Introduced</td>
-<td class="ia-nowrap">Mar 31, 2025</td>
+<td><span class="ia-pill ia-pill-signed">Adopted</span></td>
+<td class="ia-nowrap">Apr 2, 2025</td>
 <td>Co-sponsor</td>
 <td class="ia-num">72</td>
 </tr>
@@ -543,7 +543,7 @@ Won the 2026 general with 54.5% of the vote.
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2771.html">HF 2771</a></td>
-<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions. Effective Date: Conditional, 07/01/2026</td>
+<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions</td>
 <td class="ia-nowrap">May 2, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -746,21 +746,21 @@ Won the 2026 general with 54.5% of the vote.
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2771.html">HF 2771</a></td>
-<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions. Effective Date: Conditional, 07/01/2026</td>
+<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions</td>
 <td class="ia-nowrap">May 1, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2771.html">HF 2771</a></td>
-<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions. Effective Date: Conditional, 07/01/2026</td>
+<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions</td>
 <td class="ia-nowrap">May 1, 2026</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2771.html">HF 2771</a></td>
-<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions. Effective Date: Conditional, 07/01/2026</td>
+<td>And making appropriations involving state government entities associated with agriculture, natural resources, and environmental protection, and including contingent effective date provisions</td>
 <td class="ia-nowrap">May 1, 2026</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -1103,7 +1103,7 @@ Won the 2026 general with 54.5% of the vote.
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2562.html">HF 2562</a></td>
-<td>Care facility placement decisions for certain adults. Effective Date: Conditional, 07/01/2026</td>
+<td>Care facility placement decisions for certain adults</td>
 <td class="ia-nowrap">Apr 22, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -1243,14 +1243,14 @@ Won the 2026 general with 54.5% of the vote.
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Apr 20, 2026</td>
 <td>Rule Suspension</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Apr 20, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -1362,7 +1362,7 @@ Won the 2026 general with 54.5% of the vote.
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/SF2426.html">SF 2426</a></td>
-<td>Sufficient English language proficiency requirements for commercial drivers, providing penalties, and including applicability provisions. Applicability date: Conditional</td>
+<td>Sufficient English language proficiency requirements for commercial drivers, providing penalties, and including applicability provisions</td>
 <td class="ia-nowrap">Apr 15, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -1390,7 +1390,7 @@ Won the 2026 general with 54.5% of the vote.
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/SF2187.html">SF 2187</a></td>
-<td>The verification of citizenship and immigration status of persons who apply for or renew a driver's license or nonoperator's identification card, and including applicability provisions. Applicability date: Conditional</td>
+<td>The verification of citizenship and immigration status of persons who apply for or renew a driver's license or nonoperator's identification card, and including applicability provisions</td>
 <td class="ia-nowrap">Apr 15, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -1817,14 +1817,14 @@ Won the 2026 general with 54.5% of the vote.
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/SF2426.html">SF 2426</a></td>
-<td>Sufficient English language proficiency requirements for commercial drivers, providing penalties, and including applicability provisions. Applicability date: Conditional</td>
+<td>Sufficient English language proficiency requirements for commercial drivers, providing penalties, and including applicability provisions</td>
 <td class="ia-nowrap">Mar 31, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/SF2426.html">SF 2426</a></td>
-<td>Sufficient English language proficiency requirements for commercial drivers, providing penalties, and including applicability provisions. Applicability date: Conditional</td>
+<td>Sufficient English language proficiency requirements for commercial drivers, providing penalties, and including applicability provisions</td>
 <td class="ia-nowrap">Mar 31, 2026</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -2398,7 +2398,7 @@ Won the 2026 general with 54.5% of the vote.
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/SF2088.html">SF 2088</a></td>
-<td>Transportation, including the administration and regulation of matters associated with the operation, registration, and titling of motor vehicles and the Mississippi river parkway commission, making penalties applicable, and including applicability provisions. Applicability date: Conditional</td>
+<td>Transportation, including the administration and regulation of matters associated with the operation, registration, and titling of motor vehicles and the Mississippi river parkway commission, making penalties applicable, and including applicability provisions</td>
 <td class="ia-nowrap">Mar 5, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -2545,7 +2545,7 @@ Won the 2026 general with 54.5% of the vote.
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2598.html">HF 2598</a></td>
-<td>A required course of instruction regarding human trafficking prevention for persons applying for the initial issuance of certain commercial driver's licenses, and including applicability provisions. Applicability date: Conditional</td>
+<td>A required course of instruction regarding human trafficking prevention for persons applying for the initial issuance of certain commercial driver's licenses, and including applicability provisions</td>
 <td class="ia-nowrap">Mar 4, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -2895,42 +2895,42 @@ Won the 2026 general with 54.5% of the vote.
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Mar 3, 2026</td>
 <td>Rule Suspension</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Mar 3, 2026</td>
 <td>Rule Suspension</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Mar 3, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Mar 3, 2026</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-nay">Nay</span></td>
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Mar 3, 2026</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2676.html">HF 2676</a></td>
-<td>Health-related matters, including health-related professions, nutrition, medication, and education. Effective Date: Conditional, 07/01/2026</td>
+<td>Health-related matters, including health-related professions, nutrition, medication, and education</td>
 <td class="ia-nowrap">Mar 3, 2026</td>
 <td>Amendment</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -3105,7 +3105,7 @@ Won the 2026 general with 54.5% of the vote.
 </tr>
 <tr class="even">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF2562.html">HF 2562</a></td>
-<td>Care facility placement decisions for certain adults. Effective Date: Conditional, 07/01/2026</td>
+<td>Care facility placement decisions for certain adults</td>
 <td class="ia-nowrap">Feb 26, 2026</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -3896,7 +3896,7 @@ Won the 2026 general with 54.5% of the vote.
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF593.html">HF 593</a></td>
-<td>Groundwater hazard statement requirements.(See HF 825.)</td>
+<td>Groundwater hazard statement requirements</td>
 <td class="ia-nowrap">May 12, 2025</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -4050,7 +4050,7 @@ Won the 2026 general with 54.5% of the vote.
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/HF644.html">HF 644</a></td>
-<td>The delegation of custodial rights and duties with respect to a child. Effective Date: Conditional, 07/01/2025</td>
+<td>The delegation of custodial rights and duties with respect to a child</td>
 <td class="ia-nowrap">Apr 24, 2025</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -4414,7 +4414,7 @@ Won the 2026 general with 54.5% of the vote.
 </tr>
 <tr class="odd">
 <td class="ia-nowrap"><a href="../legislation/ga91/SF619.html">SF 619</a></td>
-<td>The natural hazard mitigation financing program, the disaster recovery housing assistance program, the disaster recovery new housing program, post-loss assignment of benefits, the licensing and regulation of adjusters, appraisers, and umpires, and the Iowa economic emergency fund, making appropriations. Applicability date: Conditional, 01/01/2024</td>
+<td>The natural hazard mitigation financing program, the disaster recovery housing assistance program, the disaster recovery new housing program, post-loss assignment of benefits, the licensing and regulation of adjusters, appraisers, and umpires, and the Iowa economic emergency fund, making appropriations</td>
 <td class="ia-nowrap">Apr 17, 2025</td>
 <td>Floor Passage</td>
 <td><span class="ia-pill ia-pill-yea">Yea</span></td>
@@ -5534,7 +5534,7 @@ Source: Iowa Secretary of State (<a href="https://sos.iowa.gov/sites/default/fil
 </div>
 </div>
 <div class="ia-sources">
-<p>Profile generated from LegiScan data for the Iowa Legislature; election results from the Iowa Secretary of State. Last updated December 12, 2026</p>
+<p>Profile generated from LegiScan data for the Iowa Legislature; election results from the Iowa Secretary of State. Last updated December 13, 2026</p>
 </div>
 
 
