@@ -1,0 +1,23 @@
+name: Publish site
+description: Commit docs/ (a checkout of gh-pages) and force-push it as the branch's single commit. See publish.sh.
+
+# The calling job checks gh-pages out into docs/ before rendering, with
+#   - uses: actions/checkout@v4
+#     with: { ref: gh-pages, path: docs }
+# and needs `contents: write`. Run this before committing render_manifest.csv
+# to main, and commit the manifest only if this step succeeded: a manifest that
+# lists pages gh-pages doesn't have would keep them from ever re-rendering.
+
+inputs:
+  message:
+    description: Commit message for the gh-pages commit
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - name: Publish docs/ to gh-pages
+      shell: bash
+      env:
+        MESSAGE: ${{ inputs.message }}
+      run: bash "$GITHUB_ACTION_PATH/publish.sh" "$MESSAGE"

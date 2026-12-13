@@ -27,7 +27,7 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: write  # the final step pushes data/, docs/ and the manifest back to main
+  contents: write  # pushes the site to gh-pages, and the manifest to main
 
 jobs:
   scrape-and-render:
@@ -40,6 +40,14 @@ jobs:
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+
+      # The published site, which incremental rendering adds to
+      # (.github/actions/publish-site/)
+      - name: Check out the site
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: docs
 
       - name: Set up R, Quarto and renv
         uses: ./.github/actions/setup-site
@@ -78,12 +86,27 @@ jobs:
           path: logs/
           retention-days: 7
 
-      - name: Commit and push updates
+      - name: Publish site
+        id: publish
         if: always()  # keep scrape and render progress even if a later step failed
+        uses: ./.github/actions/publish-site
+        with:
+          message: Lobbying update${{ inputs.ga && format(' (GA {0})', inputs.ga) || '' }} ${{ github.run_id }}
+
+      - name: Commit and push updates
+        if: always()
+        env:
+          PUBLISHED: ${{ steps.publish.outcome }}
         run: |
+          # The manifest describes the pages on gh-pages; if they didn't get
+          # there, keep main's copy so the next run renders them again
+          if [ "$PUBLISHED" != "success" ]; then
+            echo "::warning::Site not published; leaving render_manifest.csv as it was."
+            git checkout -- render_manifest.csv
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/legislature/ docs/ render_manifest.csv
+          git add data/legislature/ render_manifest.csv
           git diff --staged --quiet || \
             git commit -m "chore: lobbying update${{ inputs.ga && format(' (GA {0})', inputs.ga) || '' }} $(date -u +%Y-%m-%d)"
           # Main may have moved during the run (a push by hand; the other
@@ -92,10 +115,10 @@ jobs:
           git pull --rebase -X theirs
           git push
 
-      # The runner reads .github/actions/setup-site again for its post step. If
-      # the pull above brought in a changed version (pushed mid-run), the post
-      # step fails on the mismatched step list, so put back the run's own copy.
-      - name: Restore setup action for post steps
+      # The runner reads the local actions again for their post steps. If the
+      # pull above brought in a changed version (pushed mid-run), a post step
+      # fails on the mismatched step list, so put back the run's own copy.
+      - name: Restore local actions for post steps
         if: always()
         shell: bash
-        run: git checkout "$GITHUB_SHA" -- .github/actions/setup-site || true
+        run: git checkout "$GITHUB_SHA" -- .github/actions || true

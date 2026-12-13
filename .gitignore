@@ -11,7 +11,11 @@
 renv/library/
 renv/staging/
 
-# Quarto local render artifacts under site/ (docs/ is the published GH Pages output and IS tracked)
+# Rendered site: published on the gh-pages branch, not main. Locally docs/ is
+# a worktree of gh-pages (notes/site/2026-12-13_gh-pages-deploy.md)
+/docs/
+
+# Quarto local render artifacts under site/
 site/**/*.html
 # ...except header includes, which renders need (see _quarto.yml)
 !site/_analytics.html

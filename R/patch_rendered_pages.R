@@ -9,7 +9,8 @@
 #
 # Usage:
 #   source("R/patch_rendered_pages.R")
-#   patch_rendered_pages()        # all patches; then commit docs/
+#   patch_rendered_pages()        # all patches; then publish docs/ (see
+#                                 # .github/actions/publish-site/publish.sh)
 
 library(here)
 source(here("R/legislature/session.R"))  # ga_label(), ga_years(), ga_slug()
