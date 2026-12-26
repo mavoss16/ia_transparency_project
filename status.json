@@ -1,0 +1,24 @@
+{
+  "last_render": "2026-12-26T13:02:54Z",
+  "session": "ga91",
+  "bills": {
+    "rendered": 0,
+    "failed": 0,
+    "failed_items": []
+  },
+  "legislators": {
+    "rendered": 0,
+    "failed": 0,
+    "failed_items": []
+  },
+  "committees": {
+    "rendered": 0,
+    "failed": 0,
+    "failed_items": []
+  },
+  "weeks": {
+    "rendered": 0,
+    "failed": 0,
+    "failed_items": []
+  }
+}
